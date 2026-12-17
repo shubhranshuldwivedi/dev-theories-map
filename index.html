@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Developmental Theories: One Interactive Map</title>
+<meta name="description" content="An interactive study guide that puts the major theories of human development on one lifespan map, with key concepts, classic studies and diagrams.">
+<meta name="author" content="Shubhranshul Dwivedi">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Developmental Theories: One Interactive Map">
+<meta property="og:description" content="Pick an age and see what Erikson, Freud, Piaget, Kohlberg, Bowlby, Mahler, Kegan and others say about it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ccircle cx='32' cy='20' r='8' fill='%23FFF'/%3E%3Crect x='24' y='31' width='16' height='22' rx='6' fill='%23FFF'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#FFFFFF;
+    --ink:#000000;
+    --card:#FFFFFF;
+    --gold:#000000;
+    --muted:rgba(0,0,0,.58);
+    --line:rgba(0,0,0,.14);
+    --soft:rgba(0,0,0,.04);
+    --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:64px}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-feature-settings:"cv11","ss01";
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--ink)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .skip{position:absolute;left:-999px;top:0;background:#000;color:#fff;padding:8px 12px;z-index:50}
+  .skip:focus{left:8px}
+
+  nav{position:sticky;top:0;z-index:30;background:#000}
+  .navbar{display:flex;align-items:center;gap:4px;padding-top:10px;padding-bottom:10px;position:relative}
+  nav .brand{color:#fff;text-decoration:none;font-family:var(--serif);font-style:italic;font-weight:700;margin-right:18px;font-size:18px;white-space:nowrap}
+  .menu{display:flex;flex-wrap:wrap;gap:2px}
+  .menu a{color:rgba(255,255,255,.72);text-decoration:none;font-size:14px;padding:6px 10px;border-radius:6px;letter-spacing:.01em;white-space:nowrap}
+  .menu a:hover,.menu a:focus-visible{color:#fff;background:rgba(255,255,255,.1);outline:none}
+  .menu-btn{display:none;margin-left:auto;align-items:center;gap:10px;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;letter-spacing:.04em;min-height:40px}
+  .menu-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  .chev{width:8px;height:8px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+  .menu-btn[aria-expanded=true] .chev{transform:rotate(-135deg) translateY(-1px)}
+  @media (max-width:820px){
+    .menu-btn{display:inline-flex}
+    nav .brand{font-size:16px;margin-right:10px}
+    .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;flex-wrap:nowrap;gap:0;background:#000;
+      border-top:1px solid rgba(255,255,255,.15);padding:6px 20px 14px;box-shadow:0 18px 30px rgba(0,0,0,.25)}
+    .menu.open{display:flex}
+    .menu a{font-size:17px;padding:14px 4px;border-radius:0;border-bottom:1px solid rgba(255,255,255,.1);color:#fff}
+    .menu a:last-child{border-bottom:none}
+    .menu a:hover,.menu a:focus-visible{background:none;text-decoration:underline;text-underline-offset:4px}
+  }
+  header.hero{padding:96px 0 56px;border-bottom:1px solid #000}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  h1{font-family:var(--serif);font-size:clamp(38px,6vw,68px);line-height:1.02;margin:0 0 20px;letter-spacing:-.015em;font-weight:700}
+  h1 mark{background:none;color:var(--ink);font-style:italic;font-weight:600}
+  .lede{font-size:19px;max-width:660px;color:var(--muted);margin:0}
+  section{padding:56px 0;border-top:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 900px}
+  section#explorer,section#finder{content-visibility:visible}
+  section#finder{padding:40px 0 44px}
+  h2{font-family:var(--serif);font-size:34px;font-weight:700;line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 28px;max-width:700px}
+  h3{font-size:18px;margin:0 0 6px;line-height:1.3}
+  .card{background:var(--card);border-radius:12px;padding:22px;border:1px solid var(--line)}
+  .note{font-size:14px;color:var(--muted)}
+  .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--ink)}
+  .tag.gold{background:#000;color:#fff}
+  button{font:inherit;cursor:pointer;color:var(--ink)}
+
+  .explore-top{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:stretch}
+  .figure-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column}
+  .figure-card svg{width:100%;height:auto;display:block}
+  .figure-card .cap{font-size:12px;color:var(--muted);text-align:center;margin-top:2px}
+  .age-readout{display:flex;align-items:baseline;gap:10px}
+  .age-big{font-family:var(--serif);font-size:72px;font-weight:700;line-height:.95;letter-spacing:-.02em}
+  .age-unit{font-size:18px;color:var(--muted)}
+  input[type=range]{width:100%;accent-color:var(--ink);height:28px;cursor:pointer;margin:6px 0 0}
+  .presets{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 18px}
+  .chip{border:1px solid var(--line);background:var(--card);font-size:13px;padding:5px 11px;border-radius:999px}
+  .chip:hover,.chip:focus-visible{border-color:var(--ink);outline:none}
+  .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .milestones h3{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .milestones ul{list-style:none;margin:0;padding:0}
+  .milestones li{padding:8px 10px 8px 14px;border-left:3px solid var(--gold);margin-bottom:6px;background:var(--card);border-radius:0 8px 8px 0;font-size:15px}
+  .milestones li small{display:block;color:var(--muted);font-size:12px;font-weight:600}
+
+  .strip-box{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 8px;overflow-x:auto}
+  #strip{display:block;min-width:700px;width:100%;height:auto}
+  .timeline-box{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 8px 6px;overflow-x:auto}
+  #timeline{display:block;min-width:740px;width:100%;height:auto}
+  .seg,.hit{cursor:pointer}
+  .seg:focus,.hit:focus{outline:none}
+  .seg:hover rect,.seg:focus rect{opacity:.82}
+  .tip{position:fixed;z-index:40;left:0;top:0;pointer-events:none;background:#000;color:#fff;border-radius:8px;padding:8px 12px;font-size:13px;line-height:1.35;max-width:260px;
+    box-shadow:0 8px 24px rgba(0,0,0,.18);opacity:0;transform:translate(-50%,calc(-100% - 10px)) scale(.97);transition:opacity .12s,transform .12s}
+  .tip.show{opacity:1;transform:translate(-50%,calc(-100% - 10px)) scale(1)}
+  .tip::after{content:"";position:absolute;left:var(--ax,50%);bottom:-5px;width:10px;height:10px;background:#000;transform:translateX(-50%) rotate(45deg)}
+  .tip .t-who{display:block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
+  .tip .t-name{display:block;font-family:var(--serif);font-size:16px;font-weight:700}
+  .tip .t-age{display:block;opacity:.8}
+  #timeline .handle,#timeline .rail{cursor:grab;touch-action:none;outline:none}
+  #timeline.dragging,#timeline.dragging *{cursor:grabbing!important;user-select:none}
+  #timeline .handle:focus-visible circle:nth-child(1){fill:rgba(0,0,0,.12)}
+  .hint{font-size:13px;color:var(--muted);margin:8px 4px 0}
+
+  .now-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:18px}
+  .now{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:10px;padding:14px 16px;text-align:left}
+  .now .who{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .now .what{font-family:var(--serif);font-size:19px;font-weight:700;margin:2px 0 4px;line-height:1.3}
+  .now p{margin:0;font-size:14px;color:var(--muted)}
+  .now.off{opacity:.5;border-left-color:var(--line)}
+  button.now:hover,button.now:focus-visible{border-color:var(--ink);outline:none}
+
+  .detail{margin-top:18px;border-left:4px solid var(--gold)}
+  .detail[hidden]{display:none}
+  .detail dl{display:grid;grid-template-columns:160px 1fr;gap:6px 16px;margin:14px 0 0}
+  .detail dt{font-weight:700;font-size:14px}
+  .detail dd{margin:0;font-size:15px}
+  .close{float:right;border:none;background:var(--soft);border-radius:6px;padding:4px 10px;font-size:13px}
+  .concepts{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:16px}
+  .concept{background:var(--soft);border-radius:10px;padding:12px 14px}
+  .concept b{display:block;font-size:15px}
+  .concept p{margin:4px 0 0;font-size:14px}
+  .concept .study{font-size:12.5px;color:var(--muted);margin-top:6px}
+  .concept .study::before{content:"Classic study · ";font-weight:700;color:var(--ink)}
+  .concept .caveat{font-size:12.5px;margin-top:6px;border-left:3px solid var(--gold);padding-left:8px}
+
+  .theories{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;align-items:start}
+  details.theory{background:var(--card);border:1px solid var(--line);border-radius:12px}
+  details.theory>summary{list-style:none;cursor:pointer;padding:18px 20px}
+  details.theory>summary h3{font-family:var(--serif);font-size:21px;font-weight:700}
+  #dName{font-family:var(--serif);font-weight:700}
+  .card,.figure-card,.strip-box,.timeline-box,.diagram,details.theory,.now,.cell,.tab,.chip{border-color:rgba(0,0,0,.16)}
+  details summary::-webkit-details-marker{display:none}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .plus{font-size:22px;line-height:1;color:var(--muted);transition:transform .2s}
+  details[open]>summary .plus{transform:rotate(45deg);color:var(--ink)}
+  .focus{font-size:14px;color:var(--muted);margin:6px 0 0}
+  details.theory .body{padding:0 20px 18px}
+  details.stage{border-top:1px solid var(--line)}
+  details.stage>summary{list-style:none;cursor:pointer;padding:10px 0;font-size:14px}
+  details.stage>summary b{font-size:15px}
+  details.stage .ages{display:block;font-size:12px;color:var(--muted);font-weight:600}
+  details.stage .concepts{grid-template-columns:1fr;margin:0 0 12px}
+
+  .finder input{width:100%;font:inherit;font-size:17px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+  .finder input::-webkit-search-cancel-button{filter:grayscale(1) brightness(0);cursor:pointer}
+  .finder input:focus{outline:2px solid #000;outline-offset:1px}
+  .results{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;margin-top:14px}
+  .results .concept{background:var(--card);border:1px solid var(--line)}
+  .results .src{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  mark.hl{background:#000;color:#fff;border-radius:2px;padding:0 2px}
+
+  .two{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start}
+  .diagram{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+  .diagram svg{display:block;width:100%;height:auto}
+  .info p{margin:6px 0 0}
+
+  .marcia{display:grid;grid-template-columns:78px 1fr 1fr;gap:8px}
+  .marcia .ax{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center}
+  .marcia .ax.v{justify-content:flex-end;text-align:right;line-height:1.3}
+  .cell{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:16px;text-align:left;min-height:92px}
+  .cell b{display:block;font-size:16px}
+  .cell span{font-size:13px;color:var(--muted)}
+  .cell:hover,.cell:focus-visible{border-color:var(--ink);outline:none}
+  .cell[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .cell[aria-pressed=true] span{color:rgba(255,255,255,.75)}
+  .cell[aria-pressed=true] b{color:#fff}
+
+
+  .limits{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+  .limits .card h3{font-size:16px}
+  .limits .card p{margin:0;font-size:14px;color:var(--muted)}
+  .refs{font-size:14px;padding-left:18px;columns:2;column-gap:32px}
+  .refs li{margin-bottom:6px;break-inside:avoid}
+
+  footer{background:#000;color:rgba(255,255,255,.8);padding:28px 0;font-size:14px}
+  .byline{margin:28px 0 0;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .byline span{color:var(--ink);font-family:var(--serif);font-style:italic;font-size:17px;letter-spacing:0;text-transform:none;margin-left:6px}
+  footer .copy{display:inline-block;margin-top:8px;font-size:12.5px;opacity:.7}
+  footer b{color:#fff;font-family:var(--serif);font-style:italic;font-size:16px}
+
+  .swipe{display:none}
+  @media (max-width:820px){
+    .explore-top,.two{grid-template-columns:1fr}
+    .explore-top{gap:12px}
+    .explore-top .controls{display:contents}
+    .age-readout{order:1}
+    .age-label{order:2}
+    #age{order:3;height:44px}
+    .figure-card{order:4;max-width:none}
+    .figure-card svg{max-height:230px}
+    .presets{order:5;margin:0}
+    .milestones{order:6}
+    .chip{padding:9px 14px;font-size:14px}
+    .swipe{display:block;font-size:12.5px;color:var(--muted);margin:18px 2px -10px;font-weight:600}
+    #timeline{min-width:900px}
+    #strip{min-width:760px}
+    .age-big{font-size:60px}
+    h2{font-size:28px}
+    section{padding:44px 0}
+    .detail dl{grid-template-columns:1fr}
+    .refs{columns:1}
+    header.hero{padding:48px 0 28px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+  @media print{nav,.presets,input[type=range],.finder{display:none}section{content-visibility:visible;break-inside:avoid}body{background:#fff}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tip" id="tip" role="tooltip" aria-hidden="true"></div>
+
+<nav aria-label="Sections">
+  <div class="wrap navbar">
+    <a class="brand" href="#main">Developmental Theories</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuList">
+      <span class="menu-label">Menu</span><span class="chev" aria-hidden="true"></span>
+    </button>
+    <div class="menu" id="menuList">
+      <a href="#finder">Concept finder</a>
+      <a href="#explorer">Age explorer</a>
+      <a href="#theories">Theories</a>
+      <a href="#links">Connections</a>
+      <a href="#context">Context</a>
+      <a href="#identity">Identity &amp; learning</a>
+      <a href="#limits">Limits</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Child Developement &amp; Study guide</p>
+    <h1>Theories of development, <mark>one map</mark>.</h1>
+    <p class="lede">Move through a lifetime and see what each major theory says at every age. Open any stage to find its key concepts and the classic studies behind them.</p>
+    <p class="byline">Created by <span>Shubhranshul Dwivedi</span></p>
+  </div>
+</header>
+
+<main id="main">
+
+<section id="finder">
+  <div class="wrap finder">
+    <h2>Concept finder</h2>
+    <p class="sub">Type a term, such as "conservation", "secure base" or "scaffolding", to find where it sits.</p>
+    <label for="q" class="note">Search all concepts</label>
+    <input id="q" type="search" placeholder="e.g. object permanence" autocomplete="off">
+    <p class="note" id="qCount" aria-live="polite"></p>
+    <div class="results" id="results"></div>
+  </div>
+</section>
+
+<section id="explorer">
+  <div class="wrap">
+    <h2>Age explorer</h2>
+    <p class="sub">Drag the slider, pick an age, or click a figure in the growth strip. Drag the black handle on the timeline to change age, or click any bar to open that stage's concepts.</p>
+
+    <div class="explore-top">
+      <div class="figure-card">
+        <svg id="figure" viewBox="0 0 300 320" role="img" aria-label="Figure of a person at the selected age"></svg>
+        <div class="cap" id="figCap"></div>
+      </div>
+      <div class="controls">
+        <div class="age-readout" aria-live="polite">
+          <span class="age-big" id="ageNum">4</span><span class="age-unit" id="ageUnit">years</span>
+        </div>
+        <label for="age" class="note age-label">Age (the scale gives the early years more room)</label>
+        <input type="range" id="age" min="0" max="1000" step="1" value="217">
+        <div class="presets" id="presets" role="group" aria-label="Preset ages"></div>
+        <div class="milestones">
+          <h3>Around this age</h3>
+          <ul id="milestones"></ul>
+        </div>
+      </div>
+    </div>
+
+    <p class="swipe">Swipe sideways to see the full lifespan →</p>
+    <div class="strip-box">
+      <svg id="strip" viewBox="0 0 1000 160" role="img" aria-label="A person growing from infancy to old age; click a figure to jump to that age"></svg>
+    </div>
+
+    <p class="swipe">Swipe the timeline sideways; tap a card below it for full details →</p>
+    <div class="timeline-box">
+      <svg id="timeline" viewBox="0 0 1000 494" role="img" aria-label="Timeline of developmental stages by theory, from birth to old age. Drag the handle to change age."></svg>
+    </div>
+    <p class="hint">Ages are approximate and vary across sources. Erikson himself did not fix strict age limits. The chart stops at 85, so a bar that reaches the right edge means "and onward". The figure's proportions are illustrative, not a growth chart.</p>
+
+    <div class="now-grid" id="nowGrid"></div>
+
+    <div class="card detail" id="detail" hidden tabindex="-1">
+      <button class="close" id="closeDetail" aria-label="Close stage details">Close</button>
+      <span class="tag" id="dTheory"></span>
+      <h3 id="dName" style="font-size:24px;margin-top:8px"></h3>
+      <div class="note" id="dAges"></div>
+      <dl id="dList"></dl>
+      <div id="dConcepts"></div>
+    </div>
+  </div>
+</section>
+
+<section id="theories">
+  <div class="wrap">
+    <h2>The theories, stage by stage</h2>
+    <p class="sub">Open a theory, then open a stage to see its key concepts. The first group has age-based stages. The second group explains how development happens at any age.</p>
+    <h3 style="margin-top:8px">Stage theories</h3>
+    <div class="theories" id="stageCards"></div>
+    <h3 style="margin-top:28px">Process and context theories</h3>
+    <div class="theories" id="processCards"></div>
+  </div>
+</section>
+
+<section id="links">
+  <div class="wrap">
+    <h2>How the theories connect</h2>
+    <p class="sub">None of these theories stands alone. Click a line or a name to see what one theorist took from, tested in, or argued against another.</p>
+    <div class="two">
+      <div class="diagram"><svg id="net" viewBox="0 0 720 560" role="img" aria-label="Network diagram of how the theories relate"></svg></div>
+      <div class="card info" id="netInfo" aria-live="polite">
+        <span class="tag gold">Start here</span>
+        <h3>Three family lines</h3>
+        <p><b>Psychoanalytic:</b> Freud → Erikson → Marcia, with Mahler and Bowlby studying the early bond.</p>
+        <p><b>Cognitive:</b> Piaget → Kohlberg → Kegan, with Theory of Mind research testing Piaget's claims about young children.</p>
+        <p><b>Learning:</b> behaviourism → Bandura, with Vygotsky adding culture and guided learning.</p>
+        <p class="note">Click a connection for details.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="context">
+  <div class="wrap">
+    <h2>Context: Bronfenbrenner's ecological systems</h2>
+    <p class="sub">Every stage on the map happens inside these nested systems. Click a ring.</p>
+    <div class="two">
+      <div class="diagram"><svg id="eco" viewBox="0 0 440 440" role="img" aria-label="Concentric circles of Bronfenbrenner's ecological systems"></svg></div>
+      <div class="card info" id="ecoInfo" aria-live="polite">
+        <span class="tag">Bronfenbrenner, 1979</span>
+        <h3>The child sits at the centre</h3>
+        <p>Development comes from the child interacting with the settings around them, not from the child alone. Later versions of the model (the bioecological model) put the child's own traits and the passage of time inside the theory too.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="identity">
+  <div class="wrap">
+    <h2>Identity and learning: two working diagrams</h2>
+    <p class="sub">Marcia makes Erikson's identity stage measurable. Vygotsky explains how adults help a child move forward.</p>
+    <div class="two">
+      <div>
+        <h3>Marcia's identity statuses</h3>
+        <p class="note" style="margin-top:0">Two questions: has the young person <b>explored</b> options, and have they <b>committed</b> to one?</p>
+        <div class="marcia" role="group" aria-label="Marcia's identity status grid">
+          <div></div><div class="ax">Explored</div><div class="ax">Not explored</div>
+          <div class="ax v">Committed</div>
+          <button class="cell" data-m="achievement"><b>Achievement</b><span>Explored, then committed</span></button>
+          <button class="cell" data-m="foreclosure"><b>Foreclosure</b><span>Committed without exploring</span></button>
+          <div class="ax v">Not committed</div>
+          <button class="cell" data-m="moratorium"><b>Moratorium</b><span>Exploring now, not yet committed</span></button>
+          <button class="cell" data-m="diffusion"><b>Diffusion</b><span>Neither exploring nor committed</span></button>
+        </div>
+        <div class="card" id="marciaInfo" style="margin-top:12px" aria-live="polite">
+          <p class="note" style="margin:0">Click a status to see what it looks like and how a counsellor might respond.</p>
+        </div>
+      </div>
+      <div>
+        <h3>Vygotsky's zone of proximal development</h3>
+        <p class="note" style="margin-top:0">Move the slider to see how support moves a task from "can't yet" to "can do alone".</p>
+        <div class="diagram"><svg id="zpd" viewBox="0 0 400 300" role="img" aria-label="Zone of proximal development diagram"></svg></div>
+        <label for="scaf" class="note">Support from an adult or a more skilled peer</label>
+        <input type="range" id="scaf" min="0" max="3" step="1" value="0">
+        <div class="card" id="zpdInfo" style="margin-top:10px" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap">
+    <h2>Use with care</h2>
+    <p class="sub">Stage theories describe broad patterns. They are not checklists for judging an individual child.</p>
+    <div class="limits">
+      <div class="card"><h3>Not a screening tool</h3><p>This guide teaches theory. To check whether a child's development is on track, use a validated screening tool or refer to a paediatrician. In India, RBSK District Early Intervention Centres serve children aged 0–6.</p></div>
+      <div class="card"><h3>Ages are approximate</h3><p>Erikson described periods, not fixed ages. Piaget's ages are averages, and later research (on object permanence and theory of mind, for example) showed infants and young children can do more than his tasks suggested.</p></div>
+      <div class="card"><h3>Revised and abandoned ideas</h3><p>Mahler later dropped her "normal autistic" phase after infant research showed newborns respond to the world from birth. Kohlberg doubted that stage 6 could be measured.</p></div>
+      <div class="card"><h3>Weak evidence for Freud</h3><p>The psychosexual stages are hard to test and have little empirical support. They are included because Erikson and Mahler built on them.</p></div>
+      <div class="card"><h3>Sample and cultural bias</h3><p>Most theories came from Western, often middle-class samples. Kohlberg's first study followed only boys, and Gilligan argued it underrated an ethic of care. "Autonomy" carries different weight in families that value interdependence.</p></div>
+      <div class="card"><h3>Ethics of classic studies</h3><p>Watson's "Little Albert" study conditioned fear in an infant and would not be allowed today. Teach it as history, not as a model.</p></div>
+      <div class="card"><h3>Attachment is not destiny</h3><p>Early attachment shapes later relationships, but later caregiving and life events can change it.</p></div>
+      <div class="card"><h3>Popular figures need checking</h3><p>Percentages often quoted for Kegan's orders come from secondary sources and vary between studies. Treat them as rough, not fixed.</p></div>
+    </div>
+
+    <h3 style="margin-top:36px">Key sources</h3>
+    <ol class="refs">
+      <li>Erikson, E. H. (1950/1963). <i>Childhood and Society</i>. Norton.</li>
+      <li>Orenstein, G. A., &amp; Lewis, L. (2022). Erikson's Stages of Psychosocial Development. <i>StatPearls</i>, NBK556096.</li>
+      <li>Freud, S. (1905). <i>Three Essays on the Theory of Sexuality</i>.</li>
+      <li>Piaget, J., &amp; Inhelder, B. (1969). <i>The Psychology of the Child</i>. Basic Books.</li>
+      <li>Baillargeon, R. (1987). Object permanence in 3½- and 4½-month-old infants. <i>Developmental Psychology, 23</i>, 655–664.</li>
+      <li>Elkind, D. (1967). Egocentrism in adolescence. <i>Child Development, 38</i>, 1025–1034.</li>
+      <li>Kohlberg, L. (1984). <i>The Psychology of Moral Development</i>. Harper &amp; Row.</li>
+      <li>Gilligan, C. (1982). <i>In a Different Voice</i>. Harvard University Press.</li>
+      <li>Bowlby, J. (1969). <i>Attachment and Loss, Vol. 1</i>. Basic Books.</li>
+      <li>Robertson, J., &amp; Bowlby, J. (1952). Responses of young children to separation from their mothers. <i>Courrier du Centre International de l'Enfance, 2</i>, 131–142.</li>
+      <li>Robertson, J., &amp; Robertson, J. (1971). Young children in brief separation: A fresh look. <i>Psychoanalytic Study of the Child, 26</i>, 264–315.</li>
+      <li>Ainsworth, M. D. S., et al. (1978). <i>Patterns of Attachment</i>. Erlbaum.</li>
+      <li>Main, M., &amp; Solomon, J. (1990). Procedures for identifying disorganized/disoriented infants.</li>
+      <li>Mahler, M. S., Pine, F., &amp; Bergman, A. (1975). <i>The Psychological Birth of the Human Infant</i>. Basic Books.</li>
+      <li>Wimmer, H., &amp; Perner, J. (1983). Beliefs about beliefs. <i>Cognition, 13</i>, 103–128.</li>
+      <li>Baron-Cohen, S., Leslie, A. M., &amp; Frith, U. (1985). Does the autistic child have a "theory of mind"? <i>Cognition, 21</i>, 37–46.</li>
+      <li>Repacholi, B. M., &amp; Gopnik, A. (1997). Early reasoning about desires. <i>Developmental Psychology, 33</i>, 12–21.</li>
+      <li>Wellman, H. M., &amp; Liu, D. (2004). Scaling of theory-of-mind tasks. <i>Child Development, 75</i>, 523–541.</li>
+      <li>Marcia, J. E. (1966). Development and validation of ego-identity status. <i>JPSP, 3</i>, 551–558.</li>
+      <li>Stephen, J., Fraser, E., &amp; Marcia, J. E. (1992). Moratorium-achievement (Mama) cycles in lifespan identity development. <i>Journal of Adolescence, 15</i>, 283–300.</li>
+      <li>Freud, S. (1931). Female Sexuality. <i>Standard Edition, 21</i>.</li>
+      <li>Kegan, R. (1982). <i>The Evolving Self</i>; (1994). <i>In Over Our Heads</i>. Harvard University Press.</li>
+      <li>Vygotsky, L. S. (1978). <i>Mind in Society</i>. Harvard University Press.</li>
+      <li>Wood, D., Bruner, J. S., &amp; Ross, G. (1976). The role of tutoring in problem solving. <i>JCPP, 17</i>, 89–100.</li>
+      <li>Bronfenbrenner, U. (1979). <i>The Ecology of Human Development</i>. Harvard University Press.</li>
+      <li>Bandura, A., Ross, D., &amp; Ross, S. A. (1961). Transmission of aggression through imitation. <i>JASP, 63</i>, 575–582.</li>
+      <li>Bandura, A. (1977). Self-efficacy. <i>Psychological Review, 84</i>, 191–215.</li>
+      <li>Watson, J. B., &amp; Rayner, R. (1920). Conditioned emotional reactions. <i>JEP, 3</i>, 1–14.</li>
+      <li>Skinner, B. F. (1938). <i>The Behavior of Organisms</i>. Appleton-Century.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Developmental Theories: One Map.</b> Created by Shubhranshul Dwivedi. For learning only; it does not assess any child.<br><span class="copy">© 2026 Shubhranshul Dwivedi</span>
+  </div>
+</footer>
+
+<script>
+(() => {
+"use strict";
+const INK="#000000", INK2="#000000", GOLD="#000000", BG="#FFFFFF", CARD="#FFFFFF";
+const C = (t, x, s, c) => ({t, x, s, c});
+
+/* ===== STAGE THEORIES (on the timeline). Concepts: C(term, text, classic study, caveat) ===== */
+const THEORIES = [
+{ id:"erikson", name:"Erikson", full:"Erik Erikson · psychosocial stages", focus:"The social conflict a person must resolve at each period of life. Each resolution adds a 'virtue' (ego strength).",
+  stages:[
+  {from:0,to:1.5,name:"Trust vs Mistrust",ages:"Birth – ~18 months",core:"Can I rely on the people who care for me?",virtue:"Hope",rel:"Mother or primary caregiver",look:"Settles when comforted; begins to expect that needs will be met.",help:"Respond to cues consistently: feeding, soothing, eye contact.",
+   concepts:[C("Basic trust","A felt sense that the world and its people are dependable, built through consistent, sensitive care."),C("Feeding as the key event","Feeding is the infant's first daily test of whether needs are met reliably."),C("A healthy ratio","Erikson wanted a balance weighted toward trust, not zero mistrust. Some mistrust protects against danger."),C("Link to attachment","Secure attachment (Bowlby, Ainsworth) is the research counterpart of basic trust.")]},
+  {from:1.5,to:3,name:"Autonomy vs Shame & Doubt",ages:"~18 months – 3 years",core:"Can I do things myself?",virtue:"Will",rel:"Parents",look:"'Me do it!'; wants to choose; toilet training begins.",help:"Offer small choices; allow safe attempts; never shame accidents.",
+   concepts:[C("Holding on and letting go","Erikson's description of this stage's tension, seen in toilet training and in grabbing and dropping objects."),C("Shame","A feeling of being exposed and judged, from harsh control or ridicule of failures."),C("Doubt","Uncertainty about one's own ability, when adults do everything for the child."),C("Limited choices","'Red cup or blue cup?' gives control within safe limits.")]},
+  {from:3,to:5,name:"Initiative vs Guilt",ages:"~3 – 5 years",core:"Is it OK for me to plan and do things?",virtue:"Purpose",rel:"Family",look:"Pretend play, endless questions, starting games and projects.",help:"Encourage play and questions; set limits without ridicule.",
+   concepts:[C("Initiative","Planning and starting activities: leading a game, building, asking 'why'."),C("Guilt","Feeling one's wishes are bad, when initiative is punished or mocked."),C("Play as work","Pretend play is how children practise adult roles and test their plans."),C("Conscience forming","Overlaps with Freud's phallic stage, when the superego develops.")]},
+  {from:5,to:12,name:"Industry vs Inferiority",ages:"~5 – 12 years",core:"Can I make it in the world of people and things?",virtue:"Competence",rel:"Neighbourhood and school",look:"Learns school skills; compares self with peers.",help:"Praise effort and specific progress; avoid constant ranking.",
+   concepts:[C("Industry","Pleasure in finishing work and mastering skills that the culture values."),C("Inferiority","A sense of being less capable than others, from repeated failure or constant comparison."),C("Teachers matter","School becomes a main setting; teachers' feedback shapes self-belief."),C("Link to self-efficacy","Bandura's self-efficacy explains the same process in learning terms.")]},
+  {from:12,to:18,name:"Identity vs Role Confusion",ages:"~12 – 18 years",core:"Who am I, and what can I be?",virtue:"Fidelity",rel:"Peers and role models",look:"Tries out roles, values, friend groups and career ideas.",help:"Allow exploration; discuss values; don't force early career choices.",
+   concepts:[C("Identity crisis","Erikson's term for the active search for a coherent sense of self; a normal turning point, not a breakdown."),C("Psychosocial moratorium","A socially allowed period to experiment before adult commitments."),C("Role confusion","Uncertainty about who one is and where one fits; may show as drifting or overidentifying with groups."),C("Fidelity","The ability to stay loyal to chosen values and people."),C("Measured by Marcia","Marcia's identity statuses turned this stage into an interview-based measure.")]},
+  {from:18,to:40,name:"Intimacy vs Isolation",ages:"~18 – 40 years",core:"Can I love and be loved?",virtue:"Love",rel:"Friends and partners",look:"Forms close friendships and partnerships.",help:"Support relationships that respect the person's identity.",
+   concepts:[C("Intimacy","Closeness and commitment without losing one's own identity."),C("Isolation","Avoiding closeness, often from fear of losing the self.")]},
+  {from:40,to:65,name:"Generativity vs Stagnation",ages:"~40 – 65 years",core:"Can I make my life count for others?",virtue:"Care",rel:"Household and workmates",look:"Raising children, mentoring, work that contributes.",help:"Provide roles in which the person can guide others.",
+   concepts:[C("Generativity","Concern for guiding the next generation, through parenting, teaching or work."),C("Stagnation","Self-absorption and a sense of going nowhere.")]},
+  {from:65,to:85,name:"Ego Integrity vs Despair",ages:"65 years onward",core:"Has my life been meaningful?",virtue:"Wisdom",rel:"Humankind",look:"Reviews life; accepts it or regrets it.",help:"Invite life stories; value what elders know.",
+   concepts:[C("Life review","Looking back on one's life and making sense of it."),C("Despair","Regret and fear of death when life feels wasted."),C("A ninth stage","Joan Erikson later described a ninth stage for very old age, when earlier conflicts return.")]}
+  ]},
+{ id:"freud", name:"Freud", full:"Sigmund Freud · psychosexual stages", focus:"Where the child's pleasure-seeking energy (libido) is focused, and what happens if a stage goes wrong.",
+  stages:[
+  {from:0,to:1,name:"Oral",ages:"Birth – 1 year",core:"Pleasure centres on the mouth.",look:"Sucking, feeding, mouthing objects.",help:"Key event in theory: weaning.",
+   concepts:[C("Id","The part of personality present from birth; seeks immediate pleasure (the pleasure principle)."),C("Oral fixation","Freud claimed too much or too little gratification leaves traits such as dependency."),C("Weaning","The conflict of this stage: giving up the breast or bottle.")]},
+  {from:1,to:3,name:"Anal",ages:"1 – 3 years",core:"Pleasure and conflict centre on bowel control.",look:"Toilet training; struggles over control.",help:"Freud warned against harsh or overly lax toilet training.",
+   concepts:[C("Ego","Develops to balance the id's wishes against reality (the reality principle)."),C("Anal-retentive","Said to come from harsh training: orderliness, stubbornness."),C("Anal-expulsive","Said to come from lax training: messiness, carelessness.")]},
+  {from:3,to:6,name:"Phallic",ages:"3 – 6 years",core:"Awareness of the body and gender differences.",look:"Identifies with the same-sex parent.",help:"Seen as the root of conscience.",
+   concepts:[C("Oedipus complex","A boy's rivalry with his father for his mother, resolved by identifying with the father."),C("Electra complex","The parallel for girls. Jung coined the term in 1913. Freud explicitly rejected it, holding that the Oedipus complex applies strictly only to boys; he described girls' development separately as the 'feminine Oedipus attitude'.","Freud (1931), Female Sexuality."),C("Superego","Conscience and ideals, formed by taking in the parents' standards."),C("Identification","Becoming like the same-sex parent to resolve the conflict.")]},
+  {from:6,to:12,name:"Latency",ages:"6 years – puberty",core:"Sexual drives are dormant.",look:"Energy goes to school, skills and same-sex friendships.",help:"A calm period in Freud's account.",
+   concepts:[C("Sublimation","Redirecting drives into acceptable activities, like learning and sport."),C("Defence mechanisms","Unconscious strategies (repression, denial, projection) that protect the ego from anxiety. Anna Freud developed this idea.")]},
+  {from:12,to:85,name:"Genital",ages:"Puberty onward",core:"Mature sexual interest in others.",look:"Adult relationships.",help:"Healthy if earlier stages were resolved.",
+   concepts:[C("Love and work","Freud's measure of health: the ability to love and to work."),C("Fixation","Unresolved earlier conflicts can resurface in adult personality.")]}
+  ]},
+{ id:"piaget", name:"Piaget", full:"Jean Piaget · cognitive stages", focus:"How the child thinks. Children actively build knowledge by acting on the world.",
+  stages:[
+  {from:0,to:2,name:"Sensorimotor",ages:"Birth – 2 years",core:"Learns through the senses and movement.",look:"Grasps, mouths, drops and searches for objects.",help:"Offer safe objects to touch, drop, hide and find.",
+   concepts:[C("Schema","An organised pattern of action or thought (sucking, grasping) used to understand the world."),C("Assimilation and accommodation","Fitting new things into an existing schema, or changing the schema to fit them. Their balance is equilibration."),C("Circular reactions and substages","Piaget's six substages: reflexes (0–1 month); primary circular reactions, repeating actions on the body (1–4 months); secondary circular reactions, repeating actions on objects (4–8 months); coordination of secondary schemes, combining actions to reach a goal, such as moving a cushion to get a toy (8–12 months); tertiary circular reactions, experimenting with variations (12–18 months); mental representation (18–24 months)."),C("Object permanence","Knowing an object still exists when out of sight. Piaget saw searching for hidden objects around 8 months.","Piaget's hidden-toy tasks; Baillargeon (1987) used looking time and found signs of it at 3½–4½ months.","Later research suggests Piaget underestimated infants."),C("A-not-B error","At 8–12 months, after finding a toy at A, the infant searches at A again even after watching it hidden at B."),C("Deferred imitation","Copying an action seen earlier, around 18–24 months. Shows mental representation.")]},
+  {from:2,to:7,name:"Preoperational",ages:"2 – 7 years",core:"Uses symbols and language, but thinking is egocentric and intuitive.",look:"Pretend play; fails conservation tasks.",help:"Use concrete examples; expect one-sided reasoning.",
+   concepts:[C("Symbolic function","Using one thing to stand for another: words, drawings, a stick as a horse."),C("Egocentrism","Difficulty taking another's viewpoint, not selfishness.","Three mountains task (Piaget & Inhelder, 1956): children pick their own view when asked what a doll sees.","Simpler tasks show perspective-taking earlier (e.g. Hughes' policeman task)."),C("Centration","Focusing on one feature (height of the water) and ignoring others (width of the glass)."),C("Irreversibility","Not mentally undoing an action, such as pouring water back."),C("Lack of conservation","Believing amount changes when appearance changes.","Conservation of liquid: equal water poured into a tall thin glass 'has more'."),C("Animism","Giving life to objects: 'The sun is following me.'")]},
+  {from:7,to:11,name:"Concrete operational",ages:"7 – 11 years",core:"Logical thinking about real, concrete things.",look:"Understands conservation, classifying and ordering.",help:"Hands-on materials; real-world problems.",
+   concepts:[C("Conservation","Understanding amount stays the same despite changes in appearance."),C("Horizontal décalage","Conservation appears unevenly: roughly number (~6–7), mass (~7–8), weight (~9–10), volume (~11–12)."),C("Reversibility","Mentally undoing an operation: 3 + 2 = 5 means 5 − 2 = 3."),C("Decentration","Considering several features at once."),C("Seriation","Arranging items in order, such as sticks by length."),C("Classification and class inclusion","Grouping by type, and understanding a class can contain subclasses (more flowers than roses)."),C("Transitivity","If A > B and B > C, then A > C.")]},
+  {from:11,to:85,name:"Formal operational",ages:"11–12 years onward",core:"Abstract and hypothetical reasoning.",look:"'What if…' thinking; testing ideas systematically.",help:"Debates, hypotheses, discussion of values.",
+   concepts:[C("Hypothetico-deductive reasoning","Forming hypotheses and testing them one variable at a time.","Pendulum task (Inhelder & Piaget, 1958): finding what sets a pendulum's speed."),C("Abstract thought","Reasoning about ideas such as justice and freedom, not just objects."),C("Adolescent egocentrism","Elkind (1967): the imaginary audience (feeling watched) and the personal fable (feeling unique and invulnerable)."),C("Not universal","Many adults do not use formal reasoning in every area; schooling and expertise affect it.")]}
+  ]},
+{ id:"kohlberg", name:"Kohlberg", full:"Lawrence Kohlberg · moral reasoning", focus:"Why a person judges an act right or wrong. He scored the reasoning, not the answer.",
+  stages:[
+  {from:3,to:9,name:"Preconventional",ages:"Mostly up to ~9 years",core:"Morality is defined by consequences to oneself.",look:"'It's wrong because you get punished.'",help:"Explain the reasons behind rules, not just the consequences.",
+   concepts:[C("Stage 1: Obedience and punishment","Right is what avoids punishment; authority is obeyed because it is powerful."),C("Stage 2: Individualism and exchange","Right is what serves one's interests; fairness means a fair deal ('you help me, I help you')."),C("Heinz dilemma","Should Heinz steal a drug he cannot afford to save his dying wife? Kohlberg scored the reasoning behind the answer.","Kohlberg's 1958 doctoral study of 72 boys in Chicago, later followed for about 20 years.")]},
+  {from:9,to:20,name:"Conventional",ages:"Most adolescents and many adults",core:"Morality means following social expectations and law.",look:"'Good children obey'; 'rules keep society running.'",help:"Discuss dilemmas; present reasoning one stage above (Kohlberg's +1 method).",
+   concepts:[C("Stage 3: Good interpersonal relationships","Being 'good' in the eyes of others; loyalty, approval, trust."),C("Stage 4: Maintaining social order","Obeying laws and doing one's duty keeps society working."),C("+1 convention","Exposure to reasoning one stage higher can prompt development.")]},
+  {from:20,to:85,name:"Postconventional",ages:"Reached by a minority of adults",core:"Morality is based on principles that can override laws.",look:"Laws judged against principles of justice.",help:"Kohlberg later questioned whether stage 6 can be measured.",
+   concepts:[C("Stage 5: Social contract and rights","Laws are agreements that should protect rights; unjust laws can be changed."),C("Stage 6: Universal principles","Following self-chosen principles of justice and dignity, even against the law. Rarely observed."),C("Ethic of care","Gilligan (1982) argued that reasoning based on care and relationships was underrated by Kohlberg's justice focus.")]}
+  ]},
+{ id:"bowlby", name:"Bowlby", full:"John Bowlby · phases of attachment", focus:"How the bond with a caregiver forms. Attachment is an evolved system that keeps infants close to protection.",
+  stages:[
+  {from:0,to:0.12,name:"Pre-attachment",ages:"Birth – ~6 weeks",core:"Crying and grasping bring adults close.",look:"Does not yet mind who comforts them.",help:"Prompt, warm responses.",
+   concepts:[C("Social releasers","Built-in signals (crying, smiling, cooing) that draw care."),C("Evolutionary function","Staying close to an adult improved survival, so attachment behaviour evolved.")]},
+  {from:0.12,to:0.58,name:"Attachment-in-the-making",ages:"~6 weeks – 7 months",core:"Prefers familiar people.",look:"Smiles more at known people; still accepts strangers.",help:"Consistent caregivers.",
+   concepts:[C("Social smile","Smiling at faces appears in the early weeks and becomes more selective."),C("Preference without protest","Responds more to familiar people but does not protest separation yet.")]},
+  {from:0.58,to:2,name:"Clear-cut attachment",ages:"~7 – 24 months",core:"Clear bond with the main caregivers.",look:"Separation anxiety; uses the caregiver as a secure base.",help:"Predictable goodbyes and returns.",
+   concepts:[C("Secure base","The infant explores from the caregiver and returns for safety."),C("Separation anxiety","Distress when the caregiver leaves."),C("Stranger anxiety","Wariness of unfamiliar adults, common from around 8 months."),C("Protest–despair–detachment","Three phases seen in young children separated from their parents: crying and searching (protest), then hopelessness (despair), then apparent indifference (detachment).","Robertson & Bowlby (1952), from James Robertson's hospital observations and his film 'A Two-Year-Old Goes to Hospital'.","In their later series 'Young Children in Brief Separation' (1967–73), James and Joyce Robertson fostered children themselves and kept the children's home routines. With this sensitive substitute care, the children showed far less distress, so the sequence is not inevitable."),C("Monotropy","Bowlby's claim of one main attachment figure. Later research shows multiple attachments are normal.")]},
+  {from:2,to:6,name:"Goal-corrected partnership",ages:"~2 years onward",core:"Understands the caregiver's plans and goals.",look:"Can negotiate ('Come back after lunch?').",help:"Explain separations in words.",
+   concepts:[C("Internal working model","A mental model of self and others built from early care, guiding later relationships."),C("Sensitive period","Bowlby first argued for a critical period; it is now seen as sensitive, not fixed."),C("Maternal deprivation","Bowlby's early claim that long separation harms development.","'Forty-four juvenile thieves' (Bowlby, 1944).","Rutter later distinguished deprivation (losing a bond) from privation (never forming one).")]}
+  ]},
+{ id:"mahler", name:"Mahler", full:"Margaret Mahler · separation–individuation", focus:"How an infant's psychological self is 'born' by separating from the caregiver. A psychoanalytic theory based on observation.",
+  stages:[
+  {from:0,to:0.12,name:"Normal autism",ages:"First weeks (later abandoned)",core:"Mahler first thought newborns were closed off from the world.",look:"Mostly sleeping and feeding.",help:"Mahler later dropped this phase.",
+   concepts:[C("Why it was dropped","Infant research showed newborns attend to faces, voices and their surroundings from birth, so Mahler abandoned this phase.",null,"Do not teach this phase as current theory.")]},
+  {from:0.12,to:0.42,name:"Symbiosis",ages:"~1 – 5 months",core:"Infant and caregiver are experienced as one unit.",look:"Responds to the caregiver as part of itself.",help:"Warm, attuned care.",
+   concepts:[C("Dual unity","The infant feels fused with the caregiver, not yet a separate self.")]},
+  {from:0.42,to:0.83,name:"Differentiation",ages:"~5 – 10 months",core:"Starts to notice it is separate.",look:"Explores the caregiver's face; 'checks back' to compare.",help:"Allow exploration close by.",
+   concepts:[C("Hatching","Mahler's term for the infant becoming more alert and outward-looking."),C("Checking back","Comparing the caregiver with others; linked to stranger reactions.")]},
+  {from:0.83,to:1.33,name:"Practicing",ages:"~10 – 16 months",core:"Delights in moving away and exploring.",look:"Crawls and walks off, returns to 'refuel'.",help:"Be available as a home base.",
+   concepts:[C("Emotional refuelling","Brief returns to the caregiver to recharge before exploring again."),C("Love affair with the world","Mahler's phrase for the toddler's elation in new mobility.")]},
+  {from:1.33,to:2,name:"Rapprochement",ages:"~16 – 24 months",core:"Realises separateness; wants closeness and independence at once.",look:"Clinging, then pushing away; tantrums.",help:"Stay calm and available through mixed signals.",
+   concepts:[C("Rapprochement crisis","Conflict between wanting the caregiver and wanting independence."),C("Shadowing and darting","Following the caregiver closely, then running off to be chased.")]},
+  {from:2,to:3,name:"Object constancy",ages:"~2 – 3 years and beyond",core:"Holds a stable inner image of the caregiver.",look:"Tolerates separations better.",help:"Reliable routines.",
+   concepts:[C("Libidinal object constancy","Keeping a steady, positive inner picture of the caregiver even when absent or frustrating."),C("Not the same as object permanence","Piaget's object permanence is cognitive (objects exist); Mahler's constancy is emotional (the loved person stays good in mind).")]}
+  ]},
+{ id:"tom", name:"Theory of Mind", full:"Theory of Mind · understanding minds", focus:"A research area, not one theorist: how children learn that others have desires, beliefs and feelings different from their own.",
+  stages:[
+  {from:0.75,to:1.5,name:"Precursors",ages:"~9 – 18 months",core:"Sharing attention and reading others' reactions.",look:"Points, follows gaze, checks a parent's face before acting.",help:"Name what you both look at.",
+   concepts:[C("Joint attention","Child and adult attend to the same thing and both know it, around 9–12 months."),C("Social referencing","Using an adult's emotional reaction to decide how to respond to something new.")]},
+  {from:1.5,to:3,name:"Desires and pretence",ages:"~18 months – 3 years",core:"Others can want different things.",look:"Pretend play; talks about wants.",help:"Talk about what different people like.",
+   concepts:[C("Diverse desires","Understanding that people want different things. It is the easiest step on the Wellman & Liu scale.","Repacholi & Gopnik (1997): 18-month-olds gave an adult broccoli when she showed she preferred it, though they preferred crackers."),C("Pretend play","Treating a banana as a phone shows an early grasp of representation.")]},
+  {from:3,to:4,name:"Beliefs and knowledge",ages:"~3 – 4 years",core:"Others can think differently, and seeing leads to knowing.",look:"'She doesn't know, she didn't see.'",help:"Ask 'What does he think?'",
+   concepts:[C("Diverse beliefs","Different people can hold different beliefs about the same thing."),C("Knowledge access","Understanding that someone who didn't see something doesn't know it."),C("A fixed order","Wellman & Liu (2004): diverse desires, then diverse beliefs, knowledge access, false belief and hidden emotion. The order holds across many cultures, though pace varies.")]},
+  {from:4,to:5,name:"False belief",ages:"~4 – 5 years",core:"Others can believe something untrue.",look:"Can trick and keep secrets.",help:"Hide-and-seek and surprise games.",
+   concepts:[C("False-belief understanding","Predicting what someone will do based on a belief that is wrong.","Sally–Anne task (Baron-Cohen, Leslie & Frith, 1985); Maxi and the chocolate (Wimmer & Perner, 1983)."),C("Unexpected contents task","Children who see pencils in a sweets tube often say others will think it holds pencils, until about age 4."),C("Autism research","Many autistic children were found to struggle with false-belief tasks; the interpretation is still debated.")]},
+  {from:5,to:7,name:"Hidden emotion & second-order",ages:"~5 – 7 years",core:"Feelings can be hidden; people think about others' thoughts.",look:"Understands polite lies; 'He thinks that she thinks…'.",help:"Discuss characters' feelings in stories.",
+   concepts:[C("Hidden emotion","Understanding a person can feel one thing and show another; the hardest step on the Wellman & Liu scale."),C("Second-order false belief","Reasoning about what one person thinks another person believes.")]},
+  {from:7,to:12,name:"Advanced social understanding",ages:"~7 – 12 years",core:"Understands sarcasm, irony and social mistakes.",look:"Spots when someone 'put their foot in it'.",help:"Talk through social mix-ups.",
+   concepts:[C("Faux pas recognition","Noticing when someone says something they shouldn't have, typically by 9–11 years."),C("Sarcasm","Understanding that words can mean the opposite; added as a further step to the scale.")]}
+  ]},
+{ id:"marcia", name:"Marcia", full:"James Marcia · identity statuses", focus:"Measures Erikson's identity stage by exploration and commitment. The statuses are states, not a fixed sequence.",
+  stages:[
+  {from:12,to:25,name:"Identity statuses",ages:"~12 – 25 years",core:"Diffusion, foreclosure, moratorium, achievement.",look:"A person can be in different statuses for career, religion or relationships.",help:"See the identity grid further down the page.",
+   concepts:[C("Exploration (crisis)","Actively considering alternatives."),C("Commitment","A firm choice and investment in it."),C("Identity status interview","A semi-structured interview on occupation, religion and politics.","Marcia (1966) with 86 male college students."),C("Not a ladder","People can move back and forth, for example from achievement back to moratorium after a life change, then to a new achievement. These are called 'MAMA cycles'.","Stephen, Fraser & Marcia (1992).")]}
+  ]},
+{ id:"kegan", name:"Kegan", full:"Robert Kegan · orders of consciousness", focus:"How the way a person makes meaning changes. Each order makes what the self was 'subject to' into something it can look at ('object').",
+  stages:[
+  {from:0,to:2,name:"Incorporative (order 0)",ages:"Infancy",core:"The infant is its reflexes and sensations.",look:"No separation of self from sensations.",help:"Responsive care.",
+   concepts:[C("Subject–object shift","Development happens when what you are embedded in becomes something you can reflect on.")]},
+  {from:2,to:7,name:"Impulsive mind (order 1)",ages:"~2 – 6/7 years",core:"Ruled by impulses and perceptions.",look:"Feelings feel like facts; things are what they look like.",help:"Name feelings; help the child wait.",
+   concepts:[C("Embedded in impulses","The child cannot yet step back from an impulse; they are the impulse."),C("Parallels","Matches Piaget's preoperational thinking.")]},
+  {from:7,to:14,name:"Imperial mind (order 2)",ages:"Older children, adolescents, some adults",core:"Organised around own needs and interests.",look:"Relationships are transactional; rules followed for gain.",help:"Help the child see others' viewpoints.",
+   concepts:[C("Durable categories","Can hold stable needs and roles, and control impulses."),C("Others as means","Other people are seen through what they can do for me, like Kohlberg's stage 2.")]},
+  {from:14,to:25,name:"Socialised mind (order 3)",ages:"From adolescence; many adults stay here",core:"Shaped by relationships, roles and shared values.",look:"Identity comes from belonging; others' views are taken in as one's own.",help:"Support relationships while encouraging own reasons.",
+   concepts:[C("Interpersonal","Can hold others' feelings alongside one's own; loyal to group and relationships."),C("Limit","Conflicts between important others can feel like being torn apart.")]},
+  {from:25,to:85,name:"Self-authoring & self-transforming (orders 4–5)",ages:"Some adults; order 5 is rare",core:"Writes one's own values; later, holds several systems at once.",look:"Order 4: an internal compass. Order 5: questions even that compass.",help:"Kegan argued adult life demands order 4 more than most people have.",
+   concepts:[C("Self-authoring mind","Uses an internal, self-chosen value system to weigh others' views."),C("Self-transforming mind","Sees the limits of any one system, including one's own; rarely before midlife."),C("In Over Our Heads (1994)","Kegan's argument that modern work and parenting ask for more complexity than many adults have reached.")]}
+  ]}
+];
+
+const OUTSIDE = {
+  bowlby:"After early childhood: the internal working model built in infancy shapes later relationships.",
+  kohlberg:"Before ~3 years: no moral reasoning in Kohlberg's sense yet.",
+  marcia:"Marcia's statuses apply mainly to adolescence and young adulthood.",
+  mahler:"Mahler's phases cover the first three years.",
+  tom:"Before ~9 months: precursors such as attention to faces. After childhood, understanding of minds keeps refining but has no stages here."
+};
+
+/* ===== PROCESS & CONTEXT THEORIES (no age stages) ===== */
+const PROCESS = [
+ { id:"ainsworth", name:"Ainsworth", full:"Mary Ainsworth · attachment patterns", focus:"Measured Bowlby's ideas with the Strange Situation at 12–18 months.",
+   concepts:[C("Strange Situation","Eight short episodes: caregiver and infant in a playroom, a stranger enters, the caregiver leaves and returns twice. The reunion matters most.","Ainsworth et al. (1978), Baltimore study; earlier field work in Uganda."),C("Secure (Type B)","Upset when the caregiver leaves, comforted quickly on return, then goes back to play."),C("Insecure-avoidant (Type A)","Shows little distress and ignores or avoids the caregiver on return."),C("Insecure-ambivalent/resistant (Type C)","Very distressed; seeks comfort but resists it, hard to settle."),C("Disorganised (Type D)","Confused or contradictory behaviour; added by Main & Solomon (1990)."),C("Maternal sensitivity","Ainsworth linked secure attachment to caregivers who notice and respond to signals promptly and appropriately."),C("Cross-cultural differences","Proportions of each pattern differ between countries; the procedure may not mean the same everywhere.")]},
+ { id:"vygotsky", name:"Vygotsky", full:"Lev Vygotsky · sociocultural theory", focus:"Not a stage theory. Learning with others, through language and cultural tools, drives development.",
+   concepts:[C("Zone of proximal development","The gap between what a child can do alone and what they can do with guidance."),C("More knowledgeable other","Anyone with more skill for the task: parent, teacher, older sibling or peer."),C("Scaffolding","Support adjusted to the learner and removed as skill grows.","Wood, Bruner & Ross (1976) coined the term studying tutoring with blocks."),C("Private speech","Children talk aloud to guide themselves; it becomes inner speech. Piaget saw it as egocentric, Vygotsky as a thinking tool."),C("Internalisation","Skills first done with others are taken in and done alone."),C("Cultural tools","Language, number systems and writing shape how children think.")]},
+ { id:"bronfenbrenner", name:"Bronfenbrenner", full:"Urie Bronfenbrenner · ecological systems", focus:"Not a stage theory. Describes the settings that shape every stage.",
+   concepts:[C("Microsystem","Settings with direct contact: family, school, peers."),C("Mesosystem","Links between microsystems, such as home–school communication."),C("Exosystem","Settings that affect the child indirectly, such as a parent's workplace."),C("Macrosystem","Culture, values, laws and economic conditions."),C("Chronosystem","Change over time, in the child and in history."),C("Bioecological model (PPCT)","The later model: Process, Person, Context and Time. Proximal processes, everyday interactions, drive development.")]},
+ { id:"bandura", name:"Bandura", full:"Albert Bandura · social learning", focus:"People learn by watching others, not only by their own rewards and punishments. Applies at every age.",
+   concepts:[C("Observational learning","Learning by watching a model.","Bobo doll study (Bandura, Ross & Ross, 1961): children who watched an adult hit a doll copied the aggression."),C("Four processes","Attention, retention, reproduction and motivation must all be present for modelling to work."),C("Vicarious reinforcement","Seeing a model rewarded or punished changes whether the child copies.","Bandura (1965): children copied less when the model was punished, but could still do it when offered a reward."),C("Self-efficacy","Belief in one's ability to succeed at a task; built by mastery, modelling, persuasion and managing stress.","Bandura (1977)."),C("Reciprocal determinism","Person, behaviour and environment influence each other.")]},
+ { id:"behaviour", name:"Behaviourism", full:"Watson & Skinner · behaviourism", focus:"Behaviour is learned through its associations and consequences. Applies at every age.",
+   concepts:[C("Classical conditioning","A neutral stimulus paired with one that causes a response comes to cause it too (Pavlov's dogs and the bell)."),C("Little Albert","Watson & Rayner paired a white rat with a loud noise until an infant feared the rat.","Watson & Rayner (1920).","Ethically unacceptable today; the child was never deconditioned."),C("Operant conditioning","Behaviour changes with its consequences (Skinner)."),C("Reinforcement and punishment","Positive means adding something, negative means removing it. Reinforcement increases a behaviour; punishment decreases it."),C("Schedules of reinforcement","Variable-ratio rewards (unpredictable) produce behaviour that is hardest to extinguish."),C("Shaping","Rewarding steps closer and closer to a target behaviour."),C("Extinction","A behaviour fades when it is no longer reinforced; it often gets worse briefly first (extinction burst)."),C("In practice","Token economies, time-out and praise charts used in classrooms and parenting.")]}
+];
+
+/* ===== MILESTONES for "Around this age" ===== */
+const MILESTONES = [
+ [0,0.12,"Reflexes: sucking, grasping, rooting","Piaget · substage 1"],
+ [0,0.12,"Crying and grasping bring adults close","Bowlby · pre-attachment"],
+ [0.12,0.35,"Repeats actions on own body, such as thumb sucking","Piaget · primary circular reactions"],
+ [0.12,0.58,"Smiles more at familiar people","Bowlby · attachment-in-the-making"],
+ [0.33,0.67,"Repeats actions for an effect, such as shaking a rattle","Piaget · secondary circular reactions"],
+ [0.42,0.83,"'Hatching': more alert, compares caregiver with others","Mahler · differentiation"],
+ [0.67,1.0,"Searches for a hidden toy; A-not-B error","Piaget · object permanence"],
+ [0.6,1.3,"Stranger and separation anxiety; secure base","Bowlby · clear-cut attachment"],
+ [0.75,1.25,"Joint attention: points and follows gaze","Theory of Mind · precursors"],
+ [1,1.5,"Experiments with objects: 'little scientist'","Piaget · tertiary circular reactions"],
+ [0.83,1.33,"Walks off to explore, returns to 'refuel'","Mahler · practicing"],
+ [1.33,2,"Clings, then pushes away: rapprochement crisis","Mahler · rapprochement"],
+ [1.5,2.2,"Deferred imitation and first pretend play","Piaget · mental representation"],
+ [1.5,3,"Understands others can want different things","Theory of Mind · diverse desires"],
+ [1.5,3,"'Me do it!' and 'No!'","Erikson · autonomy"],
+ [1.5,3,"Toilet training","Freud · anal stage"],
+ [2,3,"Keeps a steady inner image of the caregiver","Mahler · object constancy"],
+ [2,4,"Symbolic play; animism ('the sun is following me')","Piaget · preoperational"],
+ [3,5,"Endless 'why?' questions; plans games","Erikson · initiative"],
+ [3,6,"Egocentrism: the three mountains task","Piaget · preoperational"],
+ [3,4,"'She didn't see, so she doesn't know'","Theory of Mind · knowledge access"],
+ [4,5,"Passes false-belief tasks (Sally–Anne)","Theory of Mind · false belief"],
+ [4,7,"Right = what avoids punishment","Kohlberg · stage 1"],
+ [5,7,"Understands hidden emotions and polite lies","Theory of Mind · hidden emotion"],
+ [6,7.5,"Conserves number","Piaget · horizontal décalage"],
+ [7,8.5,"Conserves mass; seriation and classification","Piaget · concrete operational"],
+ [5,12,"Pride in skills; compares self with peers","Erikson · industry"],
+ [7,10,"Fair deals: 'you help me, I help you'","Kohlberg · stage 2"],
+ [9,10.5,"Conserves weight","Piaget · horizontal décalage"],
+ [9,11,"Recognises a social faux pas","Theory of Mind · advanced"],
+ [9,14,"'Good children' reasoning: approval matters","Kohlberg · stage 3"],
+ [11,12.5,"Conserves volume; abstract thought begins","Piaget · formal operational"],
+ [12,16,"Imaginary audience and personal fable","Elkind · adolescent egocentrism"],
+ [12,18,"Tries out roles and values","Erikson · identity"],
+ [13,22,"Exploring options: moratorium is common","Marcia · identity statuses"],
+ [14,25,"Identity shaped by belonging and roles","Kegan · socialised mind"],
+ [15,30,"'Laws keep society running'","Kohlberg · stage 4"],
+ [18,40,"Close relationships without losing self","Erikson · intimacy"],
+ [25,60,"Some adults build an internal value system","Kegan · self-authoring"],
+ [40,65,"Guiding the next generation","Erikson · generativity"],
+ [65,86,"Life review: integrity or despair","Erikson · integrity"]
+];
+
+/* ===== AGE SCALE + HELPERS ===== */
+const MAXA = 85;
+const posToAge = p => Math.pow(p/1000*Math.sqrt(MAXA),2);
+const ageToPos = a => Math.round(Math.sqrt(a)/Math.sqrt(MAXA)*1000);
+const fmtAge = a => { if (a < 2){ const m=Math.round(a*12); return [String(m), m===1?"month":"months"]; } const y=Math.floor(a); return [String(y), y===1?"year":"years"]; };
+const svgNS = "http://www.w3.org/2000/svg";
+const el = (tag, attrs={}, parent) => { const n=document.createElementNS(svgNS,tag); for(const k in attrs) n.setAttribute(k,attrs[k]); if(parent) parent.appendChild(n); return n; };
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const onKey = (node, fn) => node.addEventListener("keydown", e => { if(e.key==="Enter"||e.key===" "){ e.preventDefault(); fn(); } });
+const interp = (tbl, a) => { if (a<=tbl[0][0]) return tbl[0][1]; for (let i=1;i<tbl.length;i++){ if (a<=tbl[i][0]){ const [a0,v0]=tbl[i-1],[a1,v1]=tbl[i]; return v0+(v1-v0)*(a-a0)/(a1-a0);} } return tbl[tbl.length-1][1]; };
+
+/* ===== GROWING PERSON (parametric figure) ===== */
+const HEIGHT = [[0,50],[0.5,67],[1,75],[2,87],[3,96],[4,103],[5,110],[6,116],[8,128],[10,139],[12,151],[14,162],[16,168],[18,170],[60,170],[75,166],[85,163]];
+const HEAD   = [[0,.25],[2,.2],[6,.167],[12,.143],[18,.133],[85,.133]];
+const LEGS   = [[1,.32],[3,.38],[6,.42],[12,.46],[18,.47],[85,.47]];
+const WIDTH  = [[1,.30],[3,.27],[8,.24],[18,.23],[85,.24]];
+
+function personSVG(a, x, gy, k){
+  const H = interp(HEIGHT,a)*k, r = H*interp(HEAD,a)/2, lw = Math.max(H*0.055, 2.2), old = a >= 62;
+  const L = (x1,y1,x2,y2,w,col=INK) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+  let s = "";
+  if (a < 0.55){                                   // lying infant
+    const hx = x - H/2 + r;
+    s += L(hx+r*1.6, gy-r*0.6, x+H/2-lw/2, gy-r*0.35, lw*1.4);
+    s += `<ellipse cx="${hx+r+H*0.17}" cy="${gy-r*0.85}" rx="${H*0.2}" ry="${r*0.85}" fill="${BG}" stroke="${INK}" stroke-width="${Math.max(lw*0.55,1.2)}"/>`;
+    s += L(hx+r*1.5, gy-r*1.3, hx+r*2.1, gy-r*2.1, lw*1.2);
+    s += `<circle cx="${hx}" cy="${gy-r}" r="${r}" fill="${INK}"/>`;
+  } else if (a < 1){                               // sitting
+    const tl = H*0.34, w = H*0.3;
+    s += L(x, gy-lw*0.8, x+H*0.34, gy-lw*0.8, lw*1.5);
+    s += `<rect x="${x-w/2}" y="${gy-tl}" width="${w}" height="${tl}" rx="${w*0.4}" fill="${BG}" stroke="${INK}" stroke-width="${Math.max(lw*0.55,1.2)}"/>`;
+    s += L(x+w*0.3, gy-tl*0.8, x+w*0.95, gy-tl*0.35, lw*1.1);
+    s += `<circle cx="${x}" cy="${gy-tl-r*0.9}" r="${r}" fill="${INK}"/>`;
+  } else {                                         // standing
+    const legL = H*interp(LEGS,a), torso = H - legL - 2.05*r, sw = H*interp(WIDTH,a);
+    const hip = gy - legL, sh = hip - torso + H*0.03, armL = torso*1.05;
+    s += L(x-sw*0.22, hip, x-sw*0.28, gy-lw/2, lw*1.15) + L(x+sw*0.22, hip, x+sw*0.28, gy-lw/2, lw*1.15);
+    s += `<g${old?` transform="rotate(7 ${x} ${hip})"`:""}>`;
+    s += L(x-sw*0.45, sh, x-sw*0.62, sh+armL, lw) + L(x+sw*0.45, sh, x+sw*0.62, sh+armL, lw);
+    s += `<rect x="${x-sw/2}" y="${hip-torso}" width="${sw}" height="${torso+H*0.04}" rx="${sw*0.32}" fill="${BG}" stroke="${INK}" stroke-width="${Math.max(lw*0.55,1.2)}"/>`;
+    const hy = hip - torso - r*1.05;
+    s += `<circle cx="${x}" cy="${hy}" r="${r}" fill="${INK}"/>`;
+    if (old) s += `<path d="M${x-r*0.9} ${hy-r*0.35} A${r} ${r} 0 0 1 ${x+r*0.9} ${hy-r*0.35}" fill="none" stroke="#FFFFFF" stroke-width="${Math.max(r*0.35,1.5)}" stroke-linecap="round"/>`;
+    s += `</g>`;
+    if (a >= 70) s += L(x+sw*0.75, sh+armL, x+sw*0.85, gy, Math.max(lw*0.5,1.2), INK2);
+  }
+  return s;
+}
+
+const fig = document.getElementById("figure");
+const FIG = {gy:300, k:1.5, x:170};
+function drawFigureFrame(){
+  let s = `<line x1="20" y1="${FIG.gy}" x2="290" y2="${FIG.gy}" stroke="${INK}" stroke-opacity=".25" stroke-width="2"/>`;
+  [50,100,150].forEach(cm=>{ const y = FIG.gy - cm*FIG.k;
+    s += `<line x1="36" y1="${y}" x2="290" y2="${y}" stroke="${INK}" stroke-opacity=".07"/><text x="32" y="${y+4}" text-anchor="end" font-size="11" fill="${INK}" fill-opacity=".5">${cm}</text>`; });
+  s += `<text x="32" y="${FIG.gy-170*FIG.k-12}" text-anchor="end" font-size="10" fill="${INK}" fill-opacity=".45">cm</text><g id="person"></g>`;
+  fig.innerHTML = s;
+}
+function updateFigure(a){
+  document.getElementById("person").innerHTML = personSVG(a, FIG.x, FIG.gy, FIG.k);
+  const pose = a<0.55?"lying":a<1?"sitting":"standing";
+  document.getElementById("figCap").textContent = `≈ ${Math.round(interp(HEIGHT,a))} cm · ${pose} · head ≈ 1/${Math.round(1/interp(HEAD,a))} of height`;
+}
+
+const strip = document.getElementById("strip");
+const STRIP_AGES = [0.25,0.75,1.5,3,5,8,11,14,18,30,50,78];
+function drawStrip(){
+  const gy = 128, k = 0.62, x0 = 50, dx = 900/(STRIP_AGES.length-1);
+  let s = `<line x1="16" y1="${gy}" x2="984" y2="${gy}" stroke="${INK}" stroke-opacity=".2" stroke-width="2"/>`;
+  STRIP_AGES.forEach(a=>{
+    const i = STRIP_AGES.indexOf(a), x = x0 + i*dx, [n,u] = fmtAge(a);
+    s += `<g class="hit" tabindex="0" role="button" aria-label="Jump to age ${n} ${u}" data-a="${a}">
+      <rect x="${x-dx/2+4}" y="24" width="${dx-8}" height="${gy-2}" rx="8" fill="${INK}" fill-opacity="0" data-bg="1"/>
+      ${personSVG(a, x, gy, k)}
+      <text x="${x}" y="${gy+20}" text-anchor="middle" font-size="12" fill="${INK}" fill-opacity=".7">${a<2?n+" mo":n+" yr"}</text></g>`;
+  });
+  s += `<text x="16" y="18" font-size="11" fill="${INK}" fill-opacity=".5" font-weight="700" letter-spacing="1">GROWING UP · CLICK A FIGURE</text>`;
+  strip.innerHTML = s;
+  strip.querySelectorAll("g.hit").forEach(g=>{ const go = ()=>{ slider.value = ageToPos(+g.dataset.a); update(); }; g.addEventListener("click", go); onKey(g, go); });
+}
+function updateStrip(a){
+  let best = 0, bd = 1e9;
+  STRIP_AGES.forEach((s,i)=>{ const d = Math.abs(Math.sqrt(s)-Math.sqrt(a)); if (d<bd){bd=d;best=i;} });
+  strip.querySelectorAll("[data-bg]").forEach((bg,i)=>{ bg.setAttribute("fill", INK); bg.setAttribute("fill-opacity", i===best?.07:0); bg.setAttribute("stroke", i===best?INK:"none"); });
+}
+
+/* ===== TOOLTIP for timeline bars ===== */
+const tip = document.getElementById("tip");
+let tipFor = null;
+function showTip(node, th, st){
+  if (tl.classList.contains("dragging")) return;
+  tipFor = node;
+  tip.innerHTML = `<span class="t-who">${esc(th.name)}</span><span class="t-name">${esc(st.name)}</span><span class="t-age">${esc(st.ages)}</span>`;
+  const r = node.getBoundingClientRect();
+  const cx = r.left + r.width/2, half = tip.offsetWidth/2, m = 8;
+  const left = Math.min(Math.max(cx, half + m), innerWidth - half - m);
+  tip.style.left = left + "px";
+  tip.style.top = r.top + "px";
+  tip.style.setProperty("--ax", `${Math.min(Math.max(cx - left + half, 12), half*2 - 12)}px`);
+  tip.classList.add("show");
+}
+function hideTip(){ tipFor = null; tip.classList.remove("show"); }
+addEventListener("scroll", hideTip, {passive:true});
+
+/* ===== TIMELINE ===== */
+const TL = { x0:130, x1:985, top:40, rowH:44, rail:17 };
+const ax = a => TL.x0 + (TL.x1-TL.x0) * Math.sqrt(a)/Math.sqrt(MAXA);
+const tl = document.getElementById("timeline");
+function drawTimeline(){
+  const ticks=[0,1,2,3,5,7,12,18,25,40,65,85], h = TL.top + THEORIES.length*TL.rowH;
+  ticks.forEach(t=>{
+    el("line",{x1:ax(t),x2:ax(t),y1:TL.top-6,y2:h,stroke:INK,"stroke-opacity":.07},tl);
+    el("text",{x:ax(t),y:h+20,"text-anchor":"middle","font-size":12,fill:INK,"fill-opacity":.6},tl).textContent = t===0?"birth":t;
+  });
+  el("text",{x:TL.x1,y:h+40,"text-anchor":"end","font-size":11,fill:INK,"fill-opacity":.5},tl).textContent = "age in years";
+  THEORIES.forEach((th,i)=>{
+    const y = TL.top + i*TL.rowH;
+    el("text",{x:10,y:y+25,"font-size":13.5,"font-weight":700,fill:INK},tl).textContent = th.name;
+    th.stages.forEach((s,j)=>{
+      const g = el("g",{class:"seg",tabindex:0,role:"button","aria-label":`${th.name}: ${s.name}, ${s.ages}`},tl);
+      const x = ax(s.from), w = Math.max(ax(s.to)-ax(s.from)-2, 3), dropped = th.id==="mahler" && j===0;
+      el("rect",{x,y:y+6,width:w,height:TL.rowH-14,rx:5,fill:BG,stroke:INK,"stroke-opacity":dropped?.35:1,"stroke-width":1,"stroke-dasharray":dropped?"3 3":"none","data-k":`${th.id}-${j}`},g);
+      if (w > 46){
+        let label = s.name; const max = Math.floor((w-14)/6.3);
+        if (label.length > max) label = label.slice(0, Math.max(max-1,1))+"…";
+        el("text",{x:x+8,y:y+26,"font-size":11.5,fill:INK,"fill-opacity":dropped?.45:1,"pointer-events":"none","data-t":`${th.id}-${j}`},g).textContent = label;
+      }
+      const open = ()=>{ hideTip(); showDetail(th,s); };
+      g.addEventListener("click",open); onKey(g,open);
+      g.addEventListener("pointerenter",()=>showTip(g,th,s));
+      g.addEventListener("pointerleave",hideTip);
+      g.addEventListener("focus",()=>showTip(g,th,s));
+      g.addEventListener("blur",hideTip);
+    });
+  });
+  // drag rail + handle
+  el("rect",{class:"rail",x:TL.x0-10,y:TL.rail-11,width:TL.x1-TL.x0+20,height:22,rx:11,fill:INK,"fill-opacity":.05},tl);
+  el("line",{x1:TL.x0,x2:TL.x1,y1:TL.rail,y2:TL.rail,stroke:INK,"stroke-opacity":.25,"stroke-width":2,"pointer-events":"none"},tl);
+  el("text",{x:10,y:TL.rail+4,"font-size":11,"font-weight":700,fill:INK,"fill-opacity":.55,"letter-spacing":".06em"},tl).textContent = "DRAG AGE ⇆";
+  el("line",{id:"cursor",x1:0,x2:0,y1:TL.rail,y2:h+4,stroke:INK,"stroke-width":1.5,"stroke-dasharray":"4 3","pointer-events":"none"},tl);
+  const hd = el("g",{id:"cursorDot",class:"handle",tabindex:0,role:"slider","aria-label":"Age","aria-valuemin":0,"aria-valuemax":85},tl);
+  el("circle",{cx:0,cy:TL.rail,r:20,fill:"transparent"},hd);
+  el("circle",{cx:0,cy:TL.rail,r:10,fill:INK,stroke:BG,"stroke-width":2.5},hd);
+  el("rect",{x:-3.5,y:TL.rail-1,width:7,height:2,rx:1,fill:BG},hd);
+  // keyboard on handle
+  hd.addEventListener("keydown",e=>{
+    const step = e.shiftKey ? 100 : 25;
+    if (e.key==="ArrowRight"||e.key==="ArrowUp"){ e.preventDefault(); slider.value = Math.min(1000,+slider.value+step); update(); }
+    if (e.key==="ArrowLeft"||e.key==="ArrowDown"){ e.preventDefault(); slider.value = Math.max(0,+slider.value-step); update(); }
+  });
+  // pointer dragging: handle/rail start at once; elsewhere (mouse) after a 5px move, so clicks on bars still open details
+  const toAge = clientX => {
+    const pt = tl.createSVGPoint(); pt.x = clientX; pt.y = 0;
+    const x = pt.matrixTransform(tl.getScreenCTM().inverse()).x;
+    const f = Math.min(1, Math.max(0, (x - TL.x0) / (TL.x1 - TL.x0)));
+    return f * f * MAXA;
+  };
+  let drag = null, suppress = false;
+  const setFrom = cx => { slider.value = ageToPos(toAge(cx)); update(); };
+  tl.addEventListener("pointerdown", e => {
+    const onHandle = e.target.closest(".handle,.rail");
+    if (!onHandle && e.pointerType !== "mouse") return;      // touch on bars: keep native scroll + tap
+    drag = { id:e.pointerId, x:e.clientX, live:!!onHandle };
+    if (onHandle){ hideTip(); tl.setPointerCapture(e.pointerId); tl.classList.add("dragging"); setFrom(e.clientX); e.preventDefault(); }
+  });
+  tl.addEventListener("pointermove", e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    if (!drag.live && Math.abs(e.clientX - drag.x) > 5){ hideTip(); drag.live = true; tl.setPointerCapture(e.pointerId); tl.classList.add("dragging"); }
+    if (drag.live){ cancelAnimationFrame(raf); const cx = e.clientX; raf = requestAnimationFrame(()=>setFrom(cx)); }
+  });
+  const end = e => { if (!drag || e.pointerId !== drag.id) return; if (drag.live) suppress = true; drag = null; tl.classList.remove("dragging"); setTimeout(()=>suppress=false, 0); };
+  tl.addEventListener("pointerup", end); tl.addEventListener("pointercancel", end);
+  tl.addEventListener("click", e => { if (suppress){ e.stopPropagation(); e.preventDefault(); } }, true);
+}
+
+/* ===== UPDATE ON AGE CHANGE ===== */
+const slider = document.getElementById("age"), nowGrid = document.getElementById("nowGrid");
+const stageAt = (th,a) => th.stages.find(s => a >= s.from && (a < s.to || (s.to===MAXA && a<=MAXA)));
+function update(){
+  const a = posToAge(+slider.value), [n,u] = fmtAge(a);
+  document.getElementById("ageNum").textContent = n;
+  document.getElementById("ageUnit").textContent = u;
+  const x = ax(a), c = document.getElementById("cursor");
+  c.setAttribute("x1",x); c.setAttribute("x2",x);
+  const hd = document.getElementById("cursorDot"); hd.setAttribute("transform",`translate(${x} 0)`); hd.setAttribute("aria-valuenow", Math.round(a)); hd.setAttribute("aria-valuetext", `${n} ${u}`);
+  updateFigure(a); updateStrip(a);
+
+  const ms = MILESTONES.filter(m => a >= m[0] && a < m[1]).slice(0,5);
+  document.getElementById("milestones").innerHTML = ms.length
+    ? ms.map(m=>`<li>${esc(m[2])}<small>${esc(m[3])}</small></li>`).join("")
+    : `<li>No specific milestone listed for this exact age. Try a nearby preset.<small>Tip</small></li>`;
+
+  tl.querySelectorAll("rect[data-k]").forEach(r=>r.setAttribute("fill",BG)); tl.querySelectorAll("text[data-t]").forEach(t=>t.setAttribute("fill",INK));
+  const frag = document.createDocumentFragment();
+  THEORIES.forEach(th=>{
+    const s = stageAt(th,a);
+    if (s){
+      const r = tl.querySelector(`rect[data-k="${th.id}-${th.stages.indexOf(s)}"]`);
+      if (r){ r.setAttribute("fill",INK); const tt = tl.querySelector(`text[data-t="${r.dataset.k}"]`); if (tt) tt.setAttribute("fill",BG); }
+      const b = document.createElement("button");
+      b.className = "now";
+      b.innerHTML = `<div class="who">${esc(th.name)}</div><div class="what">${esc(s.name)}</div><p>${esc(s.core)}</p>`;
+      b.addEventListener("click",()=>showDetail(th,s));
+      frag.appendChild(b);
+    } else {
+      const d = document.createElement("div");
+      d.className = "now off";
+      d.innerHTML = `<div class="who">${esc(th.name)}</div><div class="what">Outside this theory's range</div><p>${esc(OUTSIDE[th.id]||"")}</p>`;
+      frag.appendChild(d);
+    }
+  });
+  nowGrid.replaceChildren(frag);
+  document.querySelectorAll("#presets .chip").forEach(b=>b.setAttribute("aria-pressed", String(Math.abs(+b.dataset.p - +slider.value) < 3)));
+}
+const PRESETS = [["3 mo",.25],["9 mo",.75],["18 mo",1.5],["2 yrs",2],["4 yrs",4],["6 yrs",6],["9 yrs",9],["14 yrs",14],["20 yrs",20],["45 yrs",45],["70 yrs",70]];
+const presetBox = document.getElementById("presets");
+PRESETS.forEach(([l,a])=>{
+  const b = document.createElement("button"); b.className="chip"; b.textContent=l; b.dataset.p = ageToPos(a);
+  b.addEventListener("click",()=>{ slider.value = ageToPos(a); update(); });
+  presetBox.appendChild(b);
+});
+let raf = 0;
+slider.addEventListener("input", ()=>{ cancelAnimationFrame(raf); raf = requestAnimationFrame(update); });
+
+/* ===== DETAIL PANEL ===== */
+const conceptHTML = (c, hl, src) => { const h = hl || esc;
+  return `<div class="concept">${src?`<div class="src">${esc(src)}</div>`:""}<b>${h(c.t)}</b><p>${h(c.x)}</p>${c.s?`<div class="study">${h(c.s)}</div>`:""}${c.c?`<div class="caveat">${h(c.c)}</div>`:""}</div>`; };
+const detail = document.getElementById("detail");
+function showDetail(th, s){
+  document.getElementById("dTheory").textContent = th.full;
+  document.getElementById("dName").textContent = s.name;
+  document.getElementById("dAges").textContent = s.ages;
+  const rows = [["Core question", s.core]];
+  if (s.virtue) rows.push(["Virtue if resolved", s.virtue]);
+  if (s.rel) rows.push(["Key relationships", s.rel]);
+  rows.push(["What you may see", s.look],["What adults can do", s.help]);
+  document.getElementById("dList").innerHTML = rows.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
+  document.getElementById("dConcepts").innerHTML = s.concepts && s.concepts.length
+    ? `<h3 style="margin-top:20px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Key concepts</h3><div class="concepts">${s.concepts.map(c=>conceptHTML(c)).join("")}</div>` : "";
+  detail.hidden = false; detail.focus({preventScroll:true});
+  detail.scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+document.getElementById("closeDetail").addEventListener("click",()=>{ detail.hidden = true; });
+
+/* ===== THEORY CARDS ===== */
+const titleOf = f=>f.split(" · ")[0], kindOf = f=>f.split(" · ")[1];
+const stageCards = document.getElementById("stageCards");
+THEORIES.forEach(th=>{
+  const d = document.createElement("details"); d.className="theory";
+  d.innerHTML = `<summary><div class="row"><h3>${esc(titleOf(th.full))}</h3><span class="plus" aria-hidden="true">+</span></div>
+    <span class="tag">${esc(kindOf(th.full))}</span><p class="focus">${esc(th.focus)}</p></summary>
+    <div class="body">${th.stages.map(s=>`<details class="stage"><summary><span class="ages">${esc(s.ages)}</span><div class="row"><b>${esc(s.name)}${s.virtue?` · <span style="font-weight:600;color:var(--muted)">${esc(s.virtue)}</span>`:""}</b><span class="plus" aria-hidden="true">+</span></div>${esc(s.core)}</summary><div class="concepts">${(s.concepts||[]).map(c=>conceptHTML(c)).join("")}</div></details>`).join("")}</div>`;
+  stageCards.appendChild(d);
+});
+const processCards = document.getElementById("processCards");
+PROCESS.forEach(p=>{
+  const d = document.createElement("details"); d.className="theory";
+  d.innerHTML = `<summary><div class="row"><h3>${esc(titleOf(p.full))}</h3><span class="plus" aria-hidden="true">+</span></div>
+    <span class="tag">${esc(kindOf(p.full))}</span><p class="focus">${esc(p.focus)}</p></summary>
+    <div class="body"><div class="concepts" style="grid-template-columns:1fr">${p.concepts.map(c=>conceptHTML(c)).join("")}</div></div>`;
+  processCards.appendChild(d);
+});
+
+/* ===== CONCEPT FINDER ===== */
+const INDEX = [];
+THEORIES.forEach(th=>th.stages.forEach(s=>(s.concepts||[]).forEach(c=>INDEX.push({c, src:`${th.name} · ${s.name}`}))));
+PROCESS.forEach(p=>p.concepts.forEach(c=>INDEX.push({c, src:p.name})));
+const q = document.getElementById("q"), results = document.getElementById("results"), qCount = document.getElementById("qCount");
+qCount.textContent = `${INDEX.length} concepts indexed.`;
+function search(){
+  const term = q.value.trim().toLowerCase();
+  if (term.length < 2){ results.innerHTML=""; qCount.textContent = `${INDEX.length} concepts indexed.`; return; }
+  const re = new RegExp(term.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");
+  const hl = s => esc(s).replace(re, m=>`<mark class="hl">${m}</mark>`);
+  const hits = INDEX.filter(({c,src}) => (c.t+" "+c.x+" "+(c.s||"")+" "+src).toLowerCase().includes(term))
+                    .sort((A,B)=> (B.c.t.toLowerCase().includes(term)) - (A.c.t.toLowerCase().includes(term)));
+  qCount.textContent = hits.length ? `${hits.length} match${hits.length>1?"es":""}` : "No matches. Try a shorter word.";
+  results.innerHTML = hits.slice(0,30).map(({c,src})=>conceptHTML(c,hl,src)).join("");
+}
+let qt = 0; q.addEventListener("input", ()=>{ clearTimeout(qt); qt = setTimeout(search, 120); });
+
+/* ===== NETWORK DIAGRAM ===== */
+const NODES = {
+  freud:[90,80,"Freud"], mahler:[90,225,"Mahler"], bowlby:[90,365,"Bowlby"], ainsworth:[90,490,"Ainsworth"],
+  erikson:[270,150,"Erikson"], piaget:[270,335,"Piaget"], tom:[270,480,"ToM"],
+  marcia:[450,70,"Marcia"], kohlberg:[450,250,"Kohlberg"], vygotsky:[450,430,"Vygotsky"],
+  kegan:[630,160,"Kegan"], behaviour:[630,330,"Skinner"], bandura:[630,480,"Bandura"]
+};
+const EDGES = [
+  ["freud","erikson","built on","Freud → Erikson","Erikson kept Freud's idea of stages but moved the focus from sexual drives to social relationships, and extended the stages across the whole lifespan."],
+  ["freud","mahler","roots","Freud → Mahler","Mahler worked in the psychoanalytic tradition, adding direct observation of mothers and infants."],
+  ["mahler","bowlby","parallel","Mahler ↔ Bowlby","Both studied the infant's bond and separation. Mahler described the inner, psychoanalytic side; Bowlby the evolutionary and behavioural side."],
+  ["ainsworth","bowlby","tested","Ainsworth → Bowlby","Ainsworth turned Bowlby's theory into a measure, the Strange Situation, and identified secure and insecure patterns."],
+  ["bowlby","erikson","overlaps","Bowlby ↔ Erikson","A secure attachment is, in practice, the 'basic trust' of Erikson's first stage."],
+  ["erikson","marcia","measured","Erikson → Marcia","Marcia split Erikson's identity stage on exploration and commitment, producing four statuses that interviews can assess."],
+  ["erikson","piaget","complements","Erikson ↔ Piaget","Industry and concrete operations both begin around school entry; identity relies on the abstract thinking of formal operations."],
+  ["piaget","kohlberg","extended","Piaget → Kohlberg","Kohlberg extended Piaget's work on moral judgement into adulthood. A moral stage needs the matching cognitive stage, but cognition alone is not enough."],
+  ["kohlberg","kegan","builds on","Piaget & Kohlberg → Kegan","Kegan's constructive-developmental theory builds on Piaget and Kohlberg, applying qualitative stages to how adults make meaning."],
+  ["piaget","tom","challenged","Piaget ← Theory of Mind","Theory of Mind research found children understand others' desires by about 18 months and false beliefs by about 4, earlier than Piaget's egocentrism suggested."],
+  ["piaget","vygotsky","contrasts","Piaget ↔ Vygotsky","Piaget: development comes first and makes learning possible. Vygotsky: learning with more skilled others pulls development forward."],
+  ["behaviour","bandura","extended","Behaviourism → Bandura","Bandura showed people learn by watching others, without being reinforced themselves, and added thinking (attention, memory, expectations)."],
+  ["bandura","vygotsky","both social","Bandura ↔ Vygotsky","Both put learning in social interaction. Bandura stresses imitating models; Vygotsky stresses guided, language-based learning."]
+];
+const net = document.getElementById("net"), netInfo = document.getElementById("netInfo");
+const setNet = (tag, title, html) => { netInfo.innerHTML = `<span class="tag gold">${esc(tag)}</span><h3>${esc(title)}</h3><p>${html}</p>`; };
+function drawNet(){
+  el("rect",{x:6,y:6,width:708,height:548,rx:16,fill:"none",stroke:INK,"stroke-opacity":.22,"stroke-dasharray":"6 6"},net);
+  const bt = el("text",{x:22,y:30,"font-size":12,fill:INK,"fill-opacity":.6,"font-weight":700,class:"hit",tabindex:0,role:"button"},net);
+  bt.textContent = "BRONFENBRENNER: all of this sits inside the child's systems";
+  const bf = ()=>setNet("context","Bronfenbrenner surrounds the rest","The other theories describe processes inside the child or the family. Bronfenbrenner reminds us that school, community, policy and culture shape how every stage plays out.");
+  bt.addEventListener("click",bf); onKey(bt,bf);
+  const lines = [];
+  EDGES.forEach(([a,b,kind,title,text])=>{
+    const [x1,y1]=NODES[a],[x2,y2]=NODES[b];
+    const g = el("g",{class:"hit",tabindex:0,role:"button","aria-label":title},net);
+    el("line",{x1,y1,x2,y2,stroke:"transparent","stroke-width":18},g);
+    const ln = el("line",{x1,y1,x2,y2,stroke:INK,"stroke-opacity":.3,"stroke-width":2,"stroke-dasharray":kind==="contrasts"||kind==="challenged"?"5 5":"none"},g);
+    lines.push({ln,a,b});
+    const mx=(x1+x2)/2, my=(y1+y2)/2, w = kind.length*6.4+16;
+    el("rect",{x:mx-w/2,y:my-10,width:w,height:20,rx:10,fill:BG},g);
+    el("text",{x:mx,y:my+4,"text-anchor":"middle","font-size":11,fill:INK},g).textContent=kind;
+    const fire = ()=>{ lines.forEach(Ln=>{Ln.ln.setAttribute("stroke",INK);Ln.ln.setAttribute("stroke-opacity",.3);Ln.ln.setAttribute("stroke-width",2);}); ln.setAttribute("stroke",GOLD); ln.setAttribute("stroke-opacity",1); ln.setAttribute("stroke-width",4); setNet(kind,title,esc(text)); };
+    g.addEventListener("click",fire); onKey(g,fire);
+  });
+  Object.entries(NODES).forEach(([k,[x,y,label]])=>{
+    const g = el("g",{class:"hit",tabindex:0,role:"button","aria-label":label},net);
+    const hub = k==="erikson"||k==="piaget";
+    el("circle",{cx:x,cy:y,r:hub?42:36,fill:hub?INK:CARD,stroke:INK,"stroke-width":2},g);
+    el("text",{x,y:y+4.5,"text-anchor":"middle","font-size":hub?14:12,"font-weight":700,fill:hub?BG:INK},g).textContent = label;
+    const rel = EDGES.filter(e=>e[0]===k||e[1]===k);
+    const fire = ()=>{
+      lines.forEach(Ln=>{ const on = Ln.a===k||Ln.b===k; Ln.ln.setAttribute("stroke",on?GOLD:INK); Ln.ln.setAttribute("stroke-opacity",on?1:.15); Ln.ln.setAttribute("stroke-width",on?4:2); });
+      const name = k==="behaviour"?"Watson & Skinner (behaviourism)":k==="tom"?"Theory of Mind research":label;
+      setNet(`${rel.length} connection${rel.length>1?"s":""}`, name, rel.map(r=>`<b>${esc(r[3])}</b> (${esc(r[2])}): ${esc(r[4])}`).join("<br><br>"));
+    };
+    g.addEventListener("click",fire); onKey(g,fire);
+  });
+}
+
+/* ===== ECOLOGICAL DIAGRAM ===== */
+const ECO = [
+  ["chrono",205,"Chronosystem","Chronosystem: time","Changes over time: in the child (puberty, starting school) and in history (a pandemic, a parent's migration for work, a divorce). The same event lands differently at different ages."],
+  ["macro",170,"Macrosystem","Macrosystem: culture and policy","Shared values, beliefs and laws: family norms, gender expectations, the exam culture, the Right to Education Act, social class."],
+  ["exo",132,"Exosystem","Exosystem: indirect influences","Settings the child is not in that still affect them: a parent's workplace and hours, the school management committee, local health services, media."],
+  ["meso",94,"Mesosystem","Mesosystem: links between settings","How the child's settings connect: parent–teacher communication, whether home language matches school language."],
+  ["micro",58,"Microsystem","Microsystem: direct contact","People and places the child deals with daily: parents, grandparents, siblings, teachers, classmates, the anganwadi, neighbours."],
+  ["child",24,"Child","The child","Age, temperament, health and abilities. In the bioecological model the child is an active part of the system, not just shaped by it."]
+];
+const eco = document.getElementById("eco"), ecoInfo = document.getElementById("ecoInfo");
+function drawEco(){
+  const cx=220, cy=220, circles=[];
+  ECO.forEach(([k,r,label,title,text],i)=>{
+    const g = el("g",{class:"hit",tabindex:0,role:"button","aria-label":label},eco);
+    const op = k==="child"?1:(0.06+i*0.15);
+    const c = el("circle",{cx,cy,r,fill:k==="child"?GOLD:INK,"fill-opacity":op,stroke:CARD,"stroke-width":2},g);
+    if (k==="chrono"){ c.setAttribute("fill",BG); c.setAttribute("fill-opacity",1); c.setAttribute("stroke",INK); c.setAttribute("stroke-dasharray","6 5"); c.setAttribute("stroke-opacity",.45); }
+    else if (k!=="child") circles.push(c);
+    const inner = ECO[i+1] ? ECO[i+1][1] : 0;
+    const ty = k==="child" ? cy+5 : cy - (r+inner)/2 + 5;
+    const dark = k==="child" || (k!=="chrono" && op>0.4);
+    el("text",{x:cx,y:ty,"text-anchor":"middle","font-size":k==="child"?13:12,"font-weight":700,fill:dark?BG:INK,"pointer-events":"none"},g).textContent = label;
+    const fire = ()=>{ circles.forEach(x=>{x.setAttribute("stroke",CARD);x.setAttribute("stroke-width",2);}); if(circles.includes(c)){c.setAttribute("stroke",INK);c.setAttribute("stroke-width",4);} ecoInfo.innerHTML = `<span class="tag gold">${esc(label)}</span><h3>${esc(title)}</h3><p>${esc(text)}</p>`; };
+    g.addEventListener("click",ev=>{ev.stopPropagation();fire();}); onKey(g,fire);
+  });
+}
+
+/* ===== MARCIA ===== */
+const MARCIA = {
+  achievement:["Identity achievement","Has explored the options and committed to their own choice.","'I tried science and arts, and I chose psychology because I enjoy understanding people.'","Affirm the choice; help them plan the next steps."],
+  foreclosure:["Foreclosure","Committed to a path without exploring it, often one chosen by family.","'My father is an engineer, so I'll be one.'","Gently open up other options. The choice may be right, but it should be theirs."],
+  moratorium:["Moratorium","Actively exploring; not yet committed. Often anxious, but a healthy phase.","'I keep changing my mind between design and law.'","Normalise the uncertainty; give structured ways to try out options."],
+  diffusion:["Identity diffusion","Neither exploring nor committed; may seem aimless or withdrawn.","'I don't know, whatever.'","Look for underlying distress; build small commitments and connections."]
+};
+document.querySelectorAll(".cell").forEach(b=>{
+  b.setAttribute("aria-pressed","false");
+  b.addEventListener("click",()=>{
+    document.querySelectorAll(".cell").forEach(x=>x.setAttribute("aria-pressed","false"));
+    b.setAttribute("aria-pressed","true");
+    const [t,d,qq,h] = MARCIA[b.dataset.m];
+    document.getElementById("marciaInfo").innerHTML = `<h3>${t}</h3><p style="margin:4px 0">${d}</p><p class="note" style="margin:4px 0"><i>${qq}</i></p><p style="margin:4px 0"><b>Counsellor's move:</b> ${h}</p>`;
+  });
+});
+
+/* ===== ZPD ===== */
+const zpd = document.getElementById("zpd");
+const ZSTEPS = [
+  ["No support","Tying shoelaces is outside what the child can do. Alone, they give up.",[318,190]],
+  ["Full scaffolding","The adult models each step slowly and guides the child's hands. The task is now inside the ZPD.",[268,200]],
+  ["Fading support","The adult gives only verbal hints ('Make a bunny ear…'). The child does most of the work.",[245,170]],
+  ["Independent","The child ties laces alone. The task has moved into 'can do alone', and the ZPD shifts to the next challenge.",[200,160]]
+];
+function drawZpd(){
+  const cx=200, cy=150;
+  zpd.innerHTML = `<circle cx="${cx}" cy="${cy}" r="140" fill="rgba(0,0,0,.04)" stroke="${INK}" stroke-opacity=".3"/>
+    <circle cx="${cx}" cy="${cy}" r="95" fill="${BG}" stroke="${INK}" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <circle cx="${cx}" cy="${cy}" r="48" fill="${INK}"/>
+    <text x="${cx}" y="${cy+4}" text-anchor="middle" font-size="12" font-weight="700" fill="${BG}">Can do alone</text>
+    <text x="${cx}" y="${cy-66}" text-anchor="middle" font-size="14" font-weight="700" fill="${INK}">ZPD</text>
+    <text x="${cx}" y="${cy-52}" text-anchor="middle" font-size="11" fill="${INK}">can do with help</text>
+    <text x="${cx}" y="${cy-112}" text-anchor="middle" font-size="12" font-weight="700" fill="${INK}">Can't do yet</text>
+    <circle id="zdot" cx="318" cy="190" r="10" fill="${CARD}" stroke="${INK}" stroke-width="3"/>
+    <text x="330" y="288" text-anchor="middle" font-size="11" fill="${INK}">● the task: tying shoelaces</text>`;
+}
+const scaf = document.getElementById("scaf");
+function updZpd(){
+  const [t,d,[x,y]] = ZSTEPS[+scaf.value], last = +scaf.value===3, dot = document.getElementById("zdot");
+  dot.setAttribute("cx",x); dot.setAttribute("cy",y); dot.setAttribute("fill", last?GOLD:CARD);
+  document.getElementById("zpdInfo").innerHTML = `<span class="tag ${last?"gold":""}">${t}</span><p style="margin:8px 0 0">${d}</p>`;
+}
+scaf.addEventListener("input",updZpd);
+
+/* ===== DROPDOWN MENU ===== */
+const menuBtn = document.getElementById("menuBtn"), menuList = document.getElementById("menuList");
+const setMenu = open => { menuList.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", String(open)); menuBtn.querySelector(".menu-label").textContent = open ? "Close" : "Menu"; };
+menuBtn.addEventListener("click", e => { e.stopPropagation(); setMenu(!menuList.classList.contains("open")); });
+menuList.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+document.addEventListener("click", e => { if (!e.target.closest("nav")) setMenu(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && menuList.classList.contains("open")) { setMenu(false); menuBtn.focus(); } });
+addEventListener("resize", () => { if (innerWidth > 820) setMenu(false); });
+
+/* ===== INIT ===== */
+drawFigureFrame(); drawStrip(); drawTimeline(); update();
+drawNet(); drawEco(); drawZpd(); updZpd();
+})();
+</script>
+</body>
+</html>

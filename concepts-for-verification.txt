@@ -1,0 +1,1172 @@
+DEVELOPMENTAL THEORIES — ONE MAP
+Verification copy of all content in index.html
+Generated: 17 Dec 2026
+
+HOW TO USE THIS FILE
+Each item has a reference number such as [P1.4] (theory, stage, concept).
+Check each item against your textbook. Mark it OK, FIX or CUT and add your
+source. Then send the reference numbers back, and the site can be corrected.
+Ages are approximate; sources often differ by a few months or years.
+The chart ends at 85, so a timeline of 85 (or 86 for milestones) means "and onward".
+Updated 17 Dec 2026: P1.3, F3.2, MA1.4, B3.4 and MS18 revised after review.
+
+========================================================================
+PART 1 — STAGE THEORIES (shown on the timeline)
+========================================================================
+
+------------------------------------------------------------------------
+ERIK ERIKSON — PSYCHOSOCIAL STAGES   [E]
+------------------------------------------------------------------------
+Focus: The social conflict a person must resolve at each period of life. Each resolution adds a 'virtue' (ego strength).
+
+E1. Trust vs Mistrust   (Birth – ~18 months)   [timeline: 0–1.5 yrs]
+    Core question:   Can I rely on the people who care for me?
+    Virtue:          Hope
+    Relationships:   Mother or primary caregiver
+    What you see:    Settles when comforted; begins to expect that needs will be met.
+    Adults can:      Respond to cues consistently: feeding, soothing, eye contact.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [E1.1] Basic trust
+        A felt sense that the world and its people are dependable, built through consistent, sensitive care.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E1.2] Feeding as the key event
+        Feeding is the infant's first daily test of whether needs are met reliably.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E1.3] A healthy ratio
+        Erikson wanted a balance weighted toward trust, not zero mistrust. Some mistrust protects against danger.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E1.4] Link to attachment
+        Secure attachment (Bowlby, Ainsworth) is the research counterpart of basic trust.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+E2. Autonomy vs Shame & Doubt   (~18 months – 3 years)   [timeline: 1.5–3 yrs]
+    Core question:   Can I do things myself?
+    Virtue:          Will
+    Relationships:   Parents
+    What you see:    'Me do it!'; wants to choose; toilet training begins.
+    Adults can:      Offer small choices; allow safe attempts; never shame accidents.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [E2.1] Holding on and letting go
+        Erikson's description of this stage's tension, seen in toilet training and in grabbing and dropping objects.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E2.2] Shame
+        A feeling of being exposed and judged, from harsh control or ridicule of failures.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E2.3] Doubt
+        Uncertainty about one's own ability, when adults do everything for the child.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E2.4] Limited choices
+        'Red cup or blue cup?' gives control within safe limits.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+E3. Initiative vs Guilt   (~3 – 5 years)   [timeline: 3–5 yrs]
+    Core question:   Is it OK for me to plan and do things?
+    Virtue:          Purpose
+    Relationships:   Family
+    What you see:    Pretend play, endless questions, starting games and projects.
+    Adults can:      Encourage play and questions; set limits without ridicule.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [E3.1] Initiative
+        Planning and starting activities: leading a game, building, asking 'why'.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E3.2] Guilt
+        Feeling one's wishes are bad, when initiative is punished or mocked.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E3.3] Play as work
+        Pretend play is how children practise adult roles and test their plans.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E3.4] Conscience forming
+        Overlaps with Freud's phallic stage, when the superego develops.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+E4. Industry vs Inferiority   (~5 – 12 years)   [timeline: 5–12 yrs]
+    Core question:   Can I make it in the world of people and things?
+    Virtue:          Competence
+    Relationships:   Neighbourhood and school
+    What you see:    Learns school skills; compares self with peers.
+    Adults can:      Praise effort and specific progress; avoid constant ranking.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [E4.1] Industry
+        Pleasure in finishing work and mastering skills that the culture values.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E4.2] Inferiority
+        A sense of being less capable than others, from repeated failure or constant comparison.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E4.3] Teachers matter
+        School becomes a main setting; teachers' feedback shapes self-belief.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E4.4] Link to self-efficacy
+        Bandura's self-efficacy explains the same process in learning terms.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+E5. Identity vs Role Confusion   (~12 – 18 years)   [timeline: 12–18 yrs]
+    Core question:   Who am I, and what can I be?
+    Virtue:          Fidelity
+    Relationships:   Peers and role models
+    What you see:    Tries out roles, values, friend groups and career ideas.
+    Adults can:      Allow exploration; discuss values; don't force early career choices.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [E5.1] Identity crisis
+        Erikson's term for the active search for a coherent sense of self; a normal turning point, not a breakdown.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E5.2] Psychosocial moratorium
+        A socially allowed period to experiment before adult commitments.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E5.3] Role confusion
+        Uncertainty about who one is and where one fits; may show as drifting or overidentifying with groups.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E5.4] Fidelity
+        The ability to stay loyal to chosen values and people.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E5.5] Measured by Marcia
+        Marcia's identity statuses turned this stage into an interview-based measure.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+E6. Intimacy vs Isolation   (~18 – 40 years)   [timeline: 18–40 yrs]
+    Core question:   Can I love and be loved?
+    Virtue:          Love
+    Relationships:   Friends and partners
+    What you see:    Forms close friendships and partnerships.
+    Adults can:      Support relationships that respect the person's identity.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [E6.1] Intimacy
+        Closeness and commitment without losing one's own identity.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E6.2] Isolation
+        Avoiding closeness, often from fear of losing the self.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+E7. Generativity vs Stagnation   (~40 – 65 years)   [timeline: 40–65 yrs]
+    Core question:   Can I make my life count for others?
+    Virtue:          Care
+    Relationships:   Household and workmates
+    What you see:    Raising children, mentoring, work that contributes.
+    Adults can:      Provide roles in which the person can guide others.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [E7.1] Generativity
+        Concern for guiding the next generation, through parenting, teaching or work.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E7.2] Stagnation
+        Self-absorption and a sense of going nowhere.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+E8. Ego Integrity vs Despair   (65 years onward)   [timeline: 65–85 yrs]
+    Core question:   Has my life been meaningful?
+    Virtue:          Wisdom
+    Relationships:   Humankind
+    What you see:    Reviews life; accepts it or regrets it.
+    Adults can:      Invite life stories; value what elders know.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [E8.1] Life review
+        Looking back on one's life and making sense of it.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E8.2] Despair
+        Regret and fear of death when life feels wasted.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [E8.3] A ninth stage
+        Joan Erikson later described a ninth stage for very old age, when earlier conflicts return.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+SIGMUND FREUD — PSYCHOSEXUAL STAGES   [F]
+------------------------------------------------------------------------
+Focus: Where the child's pleasure-seeking energy (libido) is focused, and what happens if a stage goes wrong.
+
+F1. Oral   (Birth – 1 year)   [timeline: 0–1 yrs]
+    Core question:   Pleasure centres on the mouth.
+    What you see:    Sucking, feeding, mouthing objects.
+    Adults can:      Key event in theory: weaning.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [F1.1] Id
+        The part of personality present from birth; seeks immediate pleasure (the pleasure principle).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [F1.2] Oral fixation
+        Freud claimed too much or too little gratification leaves traits such as dependency.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [F1.3] Weaning
+        The conflict of this stage: giving up the breast or bottle.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+F2. Anal   (1 – 3 years)   [timeline: 1–3 yrs]
+    Core question:   Pleasure and conflict centre on bowel control.
+    What you see:    Toilet training; struggles over control.
+    Adults can:      Freud warned against harsh or overly lax toilet training.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [F2.1] Ego
+        Develops to balance the id's wishes against reality (the reality principle).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [F2.2] Anal-retentive
+        Said to come from harsh training: orderliness, stubbornness.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [F2.3] Anal-expulsive
+        Said to come from lax training: messiness, carelessness.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+F3. Phallic   (3 – 6 years)   [timeline: 3–6 yrs]
+    Core question:   Awareness of the body and gender differences.
+    What you see:    Identifies with the same-sex parent.
+    Adults can:      Seen as the root of conscience.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [F3.1] Oedipus complex
+        A boy's rivalry with his father for his mother, resolved by identifying with the father.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [F3.2] Electra complex
+        The parallel for girls. Jung coined the term in 1913. Freud explicitly rejected it, holding that the Oedipus complex applies strictly only to boys; he described girls' development separately as the 'feminine Oedipus attitude'.
+        Classic study: Freud (1931), Female Sexuality.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [F3.3] Superego
+        Conscience and ideals, formed by taking in the parents' standards.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [F3.4] Identification
+        Becoming like the same-sex parent to resolve the conflict.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+F4. Latency   (6 years – puberty)   [timeline: 6–12 yrs]
+    Core question:   Sexual drives are dormant.
+    What you see:    Energy goes to school, skills and same-sex friendships.
+    Adults can:      A calm period in Freud's account.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [F4.1] Sublimation
+        Redirecting drives into acceptable activities, like learning and sport.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [F4.2] Defence mechanisms
+        Unconscious strategies (repression, denial, projection) that protect the ego from anxiety. Anna Freud developed this idea.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+F5. Genital   (Puberty onward)   [timeline: 12–85 yrs]
+    Core question:   Mature sexual interest in others.
+    What you see:    Adult relationships.
+    Adults can:      Healthy if earlier stages were resolved.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [F5.1] Love and work
+        Freud's measure of health: the ability to love and to work.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [F5.2] Fixation
+        Unresolved earlier conflicts can resurface in adult personality.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+JEAN PIAGET — COGNITIVE STAGES   [P]
+------------------------------------------------------------------------
+Focus: How the child thinks. Children actively build knowledge by acting on the world.
+
+P1. Sensorimotor   (Birth – 2 years)   [timeline: 0–2 yrs]
+    Core question:   Learns through the senses and movement.
+    What you see:    Grasps, mouths, drops and searches for objects.
+    Adults can:      Offer safe objects to touch, drop, hide and find.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [P1.1] Schema
+        An organised pattern of action or thought (sucking, grasping) used to understand the world.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P1.2] Assimilation and accommodation
+        Fitting new things into an existing schema, or changing the schema to fit them. Their balance is equilibration.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P1.3] Circular reactions and substages
+        Piaget's six substages: reflexes (0–1 month); primary circular reactions, repeating actions on the body (1–4 months); secondary circular reactions, repeating actions on objects (4–8 months); coordination of secondary schemes, combining actions to reach a goal, such as moving a cushion to get a toy (8–12 months); tertiary circular reactions, experimenting with variations (12–18 months); mental representation (18–24 months).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P1.4] Object permanence
+        Knowing an object still exists when out of sight. Piaget saw searching for hidden objects around 8 months.
+        Classic study: Piaget's hidden-toy tasks; Baillargeon (1987) used looking time and found signs of it at 3½–4½ months.
+        Caveat: Later research suggests Piaget underestimated infants.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P1.5] A-not-B error
+        At 8–12 months, after finding a toy at A, the infant searches at A again even after watching it hidden at B.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P1.6] Deferred imitation
+        Copying an action seen earlier, around 18–24 months. Shows mental representation.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+P2. Preoperational   (2 – 7 years)   [timeline: 2–7 yrs]
+    Core question:   Uses symbols and language, but thinking is egocentric and intuitive.
+    What you see:    Pretend play; fails conservation tasks.
+    Adults can:      Use concrete examples; expect one-sided reasoning.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [P2.1] Symbolic function
+        Using one thing to stand for another: words, drawings, a stick as a horse.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P2.2] Egocentrism
+        Difficulty taking another's viewpoint, not selfishness.
+        Classic study: Three mountains task (Piaget & Inhelder, 1956): children pick their own view when asked what a doll sees.
+        Caveat: Simpler tasks show perspective-taking earlier (e.g. Hughes' policeman task).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P2.3] Centration
+        Focusing on one feature (height of the water) and ignoring others (width of the glass).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P2.4] Irreversibility
+        Not mentally undoing an action, such as pouring water back.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P2.5] Lack of conservation
+        Believing amount changes when appearance changes.
+        Classic study: Conservation of liquid: equal water poured into a tall thin glass 'has more'.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P2.6] Animism
+        Giving life to objects: 'The sun is following me.'
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+P3. Concrete operational   (7 – 11 years)   [timeline: 7–11 yrs]
+    Core question:   Logical thinking about real, concrete things.
+    What you see:    Understands conservation, classifying and ordering.
+    Adults can:      Hands-on materials; real-world problems.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [P3.1] Conservation
+        Understanding amount stays the same despite changes in appearance.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P3.2] Horizontal décalage
+        Conservation appears unevenly: roughly number (~6–7), mass (~7–8), weight (~9–10), volume (~11–12).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P3.3] Reversibility
+        Mentally undoing an operation: 3 + 2 = 5 means 5 − 2 = 3.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P3.4] Decentration
+        Considering several features at once.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P3.5] Seriation
+        Arranging items in order, such as sticks by length.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P3.6] Classification and class inclusion
+        Grouping by type, and understanding a class can contain subclasses (more flowers than roses).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P3.7] Transitivity
+        If A > B and B > C, then A > C.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+P4. Formal operational   (11–12 years onward)   [timeline: 11–85 yrs]
+    Core question:   Abstract and hypothetical reasoning.
+    What you see:    'What if…' thinking; testing ideas systematically.
+    Adults can:      Debates, hypotheses, discussion of values.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [P4.1] Hypothetico-deductive reasoning
+        Forming hypotheses and testing them one variable at a time.
+        Classic study: Pendulum task (Inhelder & Piaget, 1958): finding what sets a pendulum's speed.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P4.2] Abstract thought
+        Reasoning about ideas such as justice and freedom, not just objects.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P4.3] Adolescent egocentrism
+        Elkind (1967): the imaginary audience (feeling watched) and the personal fable (feeling unique and invulnerable).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [P4.4] Not universal
+        Many adults do not use formal reasoning in every area; schooling and expertise affect it.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+LAWRENCE KOHLBERG — MORAL REASONING   [K]
+------------------------------------------------------------------------
+Focus: Why a person judges an act right or wrong. He scored the reasoning, not the answer.
+
+K1. Preconventional   (Mostly up to ~9 years)   [timeline: 3–9 yrs]
+    Core question:   Morality is defined by consequences to oneself.
+    What you see:    'It's wrong because you get punished.'
+    Adults can:      Explain the reasons behind rules, not just the consequences.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [K1.1] Stage 1: Obedience and punishment
+        Right is what avoids punishment; authority is obeyed because it is powerful.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [K1.2] Stage 2: Individualism and exchange
+        Right is what serves one's interests; fairness means a fair deal ('you help me, I help you').
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [K1.3] Heinz dilemma
+        Should Heinz steal a drug he cannot afford to save his dying wife? Kohlberg scored the reasoning behind the answer.
+        Classic study: Kohlberg's 1958 doctoral study of 72 boys in Chicago, later followed for about 20 years.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+K2. Conventional   (Most adolescents and many adults)   [timeline: 9–20 yrs]
+    Core question:   Morality means following social expectations and law.
+    What you see:    'Good children obey'; 'rules keep society running.'
+    Adults can:      Discuss dilemmas; present reasoning one stage above (Kohlberg's +1 method).
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [K2.1] Stage 3: Good interpersonal relationships
+        Being 'good' in the eyes of others; loyalty, approval, trust.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [K2.2] Stage 4: Maintaining social order
+        Obeying laws and doing one's duty keeps society working.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [K2.3] +1 convention
+        Exposure to reasoning one stage higher can prompt development.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+K3. Postconventional   (Reached by a minority of adults)   [timeline: 20–85 yrs]
+    Core question:   Morality is based on principles that can override laws.
+    What you see:    Laws judged against principles of justice.
+    Adults can:      Kohlberg later questioned whether stage 6 can be measured.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [K3.1] Stage 5: Social contract and rights
+        Laws are agreements that should protect rights; unjust laws can be changed.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [K3.2] Stage 6: Universal principles
+        Following self-chosen principles of justice and dignity, even against the law. Rarely observed.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [K3.3] Ethic of care
+        Gilligan (1982) argued that reasoning based on care and relationships was underrated by Kohlberg's justice focus.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+JOHN BOWLBY — PHASES OF ATTACHMENT   [B]
+------------------------------------------------------------------------
+Focus: How the bond with a caregiver forms. Attachment is an evolved system that keeps infants close to protection.
+
+B1. Pre-attachment   (Birth – ~6 weeks)   [timeline: 0–0.12 yrs]
+    Core question:   Crying and grasping bring adults close.
+    What you see:    Does not yet mind who comforts them.
+    Adults can:      Prompt, warm responses.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [B1.1] Social releasers
+        Built-in signals (crying, smiling, cooing) that draw care.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [B1.2] Evolutionary function
+        Staying close to an adult improved survival, so attachment behaviour evolved.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+B2. Attachment-in-the-making   (~6 weeks – 7 months)   [timeline: 0.12–0.58 yrs]
+    Core question:   Prefers familiar people.
+    What you see:    Smiles more at known people; still accepts strangers.
+    Adults can:      Consistent caregivers.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [B2.1] Social smile
+        Smiling at faces appears in the early weeks and becomes more selective.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [B2.2] Preference without protest
+        Responds more to familiar people but does not protest separation yet.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+B3. Clear-cut attachment   (~7 – 24 months)   [timeline: 0.58–2 yrs]
+    Core question:   Clear bond with the main caregivers.
+    What you see:    Separation anxiety; uses the caregiver as a secure base.
+    Adults can:      Predictable goodbyes and returns.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [B3.1] Secure base
+        The infant explores from the caregiver and returns for safety.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [B3.2] Separation anxiety
+        Distress when the caregiver leaves.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [B3.3] Stranger anxiety
+        Wariness of unfamiliar adults, common from around 8 months.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [B3.4] Protest–despair–detachment
+        Three phases seen in young children separated from their parents: crying and searching (protest), then hopelessness (despair), then apparent indifference (detachment).
+        Classic study: Robertson & Bowlby (1952), from James Robertson's hospital observations and his film 'A Two-Year-Old Goes to Hospital'.
+        Caveat: In their later series 'Young Children in Brief Separation' (1967–73), James and Joyce Robertson fostered children themselves and kept the children's home routines. With this sensitive substitute care, the children showed far less distress, so the sequence is not inevitable.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [B3.5] Monotropy
+        Bowlby's claim of one main attachment figure. Later research shows multiple attachments are normal.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+B4. Goal-corrected partnership   (~2 years onward)   [timeline: 2–6 yrs]
+    Core question:   Understands the caregiver's plans and goals.
+    What you see:    Can negotiate ('Come back after lunch?').
+    Adults can:      Explain separations in words.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [B4.1] Internal working model
+        A mental model of self and others built from early care, guiding later relationships.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [B4.2] Sensitive period
+        Bowlby first argued for a critical period; it is now seen as sensitive, not fixed.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [B4.3] Maternal deprivation
+        Bowlby's early claim that long separation harms development.
+        Classic study: 'Forty-four juvenile thieves' (Bowlby, 1944).
+        Caveat: Rutter later distinguished deprivation (losing a bond) from privation (never forming one).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+MARGARET MAHLER — SEPARATION–INDIVIDUATION   [M]
+------------------------------------------------------------------------
+Focus: How an infant's psychological self is 'born' by separating from the caregiver. A psychoanalytic theory based on observation.
+
+M1. Normal autism   (First weeks (later abandoned))   [timeline: 0–0.12 yrs]
+    Core question:   Mahler first thought newborns were closed off from the world.
+    What you see:    Mostly sleeping and feeding.
+    Adults can:      Mahler later dropped this phase.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [M1.1] Why it was dropped
+        Infant research showed newborns attend to faces, voices and their surroundings from birth, so Mahler abandoned this phase.
+        Caveat: Do not teach this phase as current theory.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+M2. Symbiosis   (~1 – 5 months)   [timeline: 0.12–0.42 yrs]
+    Core question:   Infant and caregiver are experienced as one unit.
+    What you see:    Responds to the caregiver as part of itself.
+    Adults can:      Warm, attuned care.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [M2.1] Dual unity
+        The infant feels fused with the caregiver, not yet a separate self.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+M3. Differentiation   (~5 – 10 months)   [timeline: 0.42–0.83 yrs]
+    Core question:   Starts to notice it is separate.
+    What you see:    Explores the caregiver's face; 'checks back' to compare.
+    Adults can:      Allow exploration close by.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [M3.1] Hatching
+        Mahler's term for the infant becoming more alert and outward-looking.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [M3.2] Checking back
+        Comparing the caregiver with others; linked to stranger reactions.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+M4. Practicing   (~10 – 16 months)   [timeline: 0.83–1.33 yrs]
+    Core question:   Delights in moving away and exploring.
+    What you see:    Crawls and walks off, returns to 'refuel'.
+    Adults can:      Be available as a home base.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [M4.1] Emotional refuelling
+        Brief returns to the caregiver to recharge before exploring again.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [M4.2] Love affair with the world
+        Mahler's phrase for the toddler's elation in new mobility.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+M5. Rapprochement   (~16 – 24 months)   [timeline: 1.33–2 yrs]
+    Core question:   Realises separateness; wants closeness and independence at once.
+    What you see:    Clinging, then pushing away; tantrums.
+    Adults can:      Stay calm and available through mixed signals.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [M5.1] Rapprochement crisis
+        Conflict between wanting the caregiver and wanting independence.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [M5.2] Shadowing and darting
+        Following the caregiver closely, then running off to be chased.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+M6. Object constancy   (~2 – 3 years and beyond)   [timeline: 2–3 yrs]
+    Core question:   Holds a stable inner image of the caregiver.
+    What you see:    Tolerates separations better.
+    Adults can:      Reliable routines.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [M6.1] Libidinal object constancy
+        Keeping a steady, positive inner picture of the caregiver even when absent or frustrating.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [M6.2] Not the same as object permanence
+        Piaget's object permanence is cognitive (objects exist); Mahler's constancy is emotional (the loved person stays good in mind).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+THEORY OF MIND — UNDERSTANDING MINDS   [T]
+------------------------------------------------------------------------
+Focus: A research area, not one theorist: how children learn that others have desires, beliefs and feelings different from their own.
+
+T1. Precursors   (~9 – 18 months)   [timeline: 0.75–1.5 yrs]
+    Core question:   Sharing attention and reading others' reactions.
+    What you see:    Points, follows gaze, checks a parent's face before acting.
+    Adults can:      Name what you both look at.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [T1.1] Joint attention
+        Child and adult attend to the same thing and both know it, around 9–12 months.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [T1.2] Social referencing
+        Using an adult's emotional reaction to decide how to respond to something new.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+T2. Desires and pretence   (~18 months – 3 years)   [timeline: 1.5–3 yrs]
+    Core question:   Others can want different things.
+    What you see:    Pretend play; talks about wants.
+    Adults can:      Talk about what different people like.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [T2.1] Diverse desires
+        Understanding that people want different things. It is the easiest step on the Wellman & Liu scale.
+        Classic study: Repacholi & Gopnik (1997): 18-month-olds gave an adult broccoli when she showed she preferred it, though they preferred crackers.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [T2.2] Pretend play
+        Treating a banana as a phone shows an early grasp of representation.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+T3. Beliefs and knowledge   (~3 – 4 years)   [timeline: 3–4 yrs]
+    Core question:   Others can think differently, and seeing leads to knowing.
+    What you see:    'She doesn't know, she didn't see.'
+    Adults can:      Ask 'What does he think?'
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [T3.1] Diverse beliefs
+        Different people can hold different beliefs about the same thing.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [T3.2] Knowledge access
+        Understanding that someone who didn't see something doesn't know it.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [T3.3] A fixed order
+        Wellman & Liu (2004): diverse desires, then diverse beliefs, knowledge access, false belief and hidden emotion. The order holds across many cultures, though pace varies.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+T4. False belief   (~4 – 5 years)   [timeline: 4–5 yrs]
+    Core question:   Others can believe something untrue.
+    What you see:    Can trick and keep secrets.
+    Adults can:      Hide-and-seek and surprise games.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [T4.1] False-belief understanding
+        Predicting what someone will do based on a belief that is wrong.
+        Classic study: Sally–Anne task (Baron-Cohen, Leslie & Frith, 1985); Maxi and the chocolate (Wimmer & Perner, 1983).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [T4.2] Unexpected contents task
+        Children who see pencils in a sweets tube often say others will think it holds pencils, until about age 4.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [T4.3] Autism research
+        Many autistic children were found to struggle with false-belief tasks; the interpretation is still debated.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+T5. Hidden emotion & second-order   (~5 – 7 years)   [timeline: 5–7 yrs]
+    Core question:   Feelings can be hidden; people think about others' thoughts.
+    What you see:    Understands polite lies; 'He thinks that she thinks…'.
+    Adults can:      Discuss characters' feelings in stories.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [T5.1] Hidden emotion
+        Understanding a person can feel one thing and show another; the hardest step on the Wellman & Liu scale.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [T5.2] Second-order false belief
+        Reasoning about what one person thinks another person believes.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+T6. Advanced social understanding   (~7 – 12 years)   [timeline: 7–12 yrs]
+    Core question:   Understands sarcasm, irony and social mistakes.
+    What you see:    Spots when someone 'put their foot in it'.
+    Adults can:      Talk through social mix-ups.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [T6.1] Faux pas recognition
+        Noticing when someone says something they shouldn't have, typically by 9–11 years.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [T6.2] Sarcasm
+        Understanding that words can mean the opposite; added as a further step to the scale.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+JAMES MARCIA — IDENTITY STATUSES   [MA]
+------------------------------------------------------------------------
+Focus: Measures Erikson's identity stage by exploration and commitment. The statuses are states, not a fixed sequence.
+
+MA1. Identity statuses   (~12 – 25 years)   [timeline: 12–25 yrs]
+    Core question:   Diffusion, foreclosure, moratorium, achievement.
+    What you see:    A person can be in different statuses for career, religion or relationships.
+    Adults can:      See the identity grid further down the page.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [MA1.1] Exploration (crisis)
+        Actively considering alternatives.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [MA1.2] Commitment
+        A firm choice and investment in it.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [MA1.3] Identity status interview
+        A semi-structured interview on occupation, religion and politics.
+        Classic study: Marcia (1966) with 86 male college students.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [MA1.4] Not a ladder
+        People can move back and forth, for example from achievement back to moratorium after a life change, then to a new achievement. These are called 'MAMA cycles'.
+        Classic study: Stephen, Fraser & Marcia (1992).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+ROBERT KEGAN — ORDERS OF CONSCIOUSNESS   [KG]
+------------------------------------------------------------------------
+Focus: How the way a person makes meaning changes. Each order makes what the self was 'subject to' into something it can look at ('object').
+
+KG1. Incorporative (order 0)   (Infancy)   [timeline: 0–2 yrs]
+    Core question:   The infant is its reflexes and sensations.
+    What you see:    No separation of self from sensations.
+    Adults can:      Responsive care.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [KG1.1] Subject–object shift
+        Development happens when what you are embedded in becomes something you can reflect on.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+KG2. Impulsive mind (order 1)   (~2 – 6/7 years)   [timeline: 2–7 yrs]
+    Core question:   Ruled by impulses and perceptions.
+    What you see:    Feelings feel like facts; things are what they look like.
+    Adults can:      Name feelings; help the child wait.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [KG2.1] Embedded in impulses
+        The child cannot yet step back from an impulse; they are the impulse.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [KG2.2] Parallels
+        Matches Piaget's preoperational thinking.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+KG3. Imperial mind (order 2)   (Older children, adolescents, some adults)   [timeline: 7–14 yrs]
+    Core question:   Organised around own needs and interests.
+    What you see:    Relationships are transactional; rules followed for gain.
+    Adults can:      Help the child see others' viewpoints.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [KG3.1] Durable categories
+        Can hold stable needs and roles, and control impulses.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [KG3.2] Others as means
+        Other people are seen through what they can do for me, like Kohlberg's stage 2.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+KG4. Socialised mind (order 3)   (From adolescence; many adults stay here)   [timeline: 14–25 yrs]
+    Core question:   Shaped by relationships, roles and shared values.
+    What you see:    Identity comes from belonging; others' views are taken in as one's own.
+    Adults can:      Support relationships while encouraging own reasons.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [KG4.1] Interpersonal
+        Can hold others' feelings alongside one's own; loyal to group and relationships.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [KG4.2] Limit
+        Conflicts between important others can feel like being torn apart.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+KG5. Self-authoring & self-transforming (orders 4–5)   (Some adults; order 5 is rare)   [timeline: 25–85 yrs]
+    Core question:   Writes one's own values; later, holds several systems at once.
+    What you see:    Order 4: an internal compass. Order 5: questions even that compass.
+    Adults can:      Kegan argued adult life demands order 4 more than most people have.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [KG5.1] Self-authoring mind
+        Uses an internal, self-chosen value system to weigh others' views.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [KG5.2] Self-transforming mind
+        Sees the limits of any one system, including one's own; rarely before midlife.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [KG5.3] In Over Our Heads (1994)
+        Kegan's argument that modern work and parenting ask for more complexity than many adults have reached.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+========================================================================
+PART 2 — PROCESS AND CONTEXT THEORIES (no age stages)
+========================================================================
+
+------------------------------------------------------------------------
+MARY AINSWORTH — ATTACHMENT PATTERNS   [A]
+------------------------------------------------------------------------
+Focus: Measured Bowlby's ideas with the Strange Situation at 12–18 months.
+
+  [A.1] Strange Situation
+        Eight short episodes: caregiver and infant in a playroom, a stranger enters, the caregiver leaves and returns twice. The reunion matters most.
+        Classic study: Ainsworth et al. (1978), Baltimore study; earlier field work in Uganda.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [A.2] Secure (Type B)
+        Upset when the caregiver leaves, comforted quickly on return, then goes back to play.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [A.3] Insecure-avoidant (Type A)
+        Shows little distress and ignores or avoids the caregiver on return.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [A.4] Insecure-ambivalent/resistant (Type C)
+        Very distressed; seeks comfort but resists it, hard to settle.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [A.5] Disorganised (Type D)
+        Confused or contradictory behaviour; added by Main & Solomon (1990).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [A.6] Maternal sensitivity
+        Ainsworth linked secure attachment to caregivers who notice and respond to signals promptly and appropriately.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [A.7] Cross-cultural differences
+        Proportions of each pattern differ between countries; the procedure may not mean the same everywhere.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+LEV VYGOTSKY — SOCIOCULTURAL THEORY   [V]
+------------------------------------------------------------------------
+Focus: Not a stage theory. Learning with others, through language and cultural tools, drives development.
+
+  [V.1] Zone of proximal development
+        The gap between what a child can do alone and what they can do with guidance.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [V.2] More knowledgeable other
+        Anyone with more skill for the task: parent, teacher, older sibling or peer.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [V.3] Scaffolding
+        Support adjusted to the learner and removed as skill grows.
+        Classic study: Wood, Bruner & Ross (1976) coined the term studying tutoring with blocks.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [V.4] Private speech
+        Children talk aloud to guide themselves; it becomes inner speech. Piaget saw it as egocentric, Vygotsky as a thinking tool.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [V.5] Internalisation
+        Skills first done with others are taken in and done alone.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [V.6] Cultural tools
+        Language, number systems and writing shape how children think.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+URIE BRONFENBRENNER — ECOLOGICAL SYSTEMS   [BR]
+------------------------------------------------------------------------
+Focus: Not a stage theory. Describes the settings that shape every stage.
+
+  [BR.1] Microsystem
+        Settings with direct contact: family, school, peers.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BR.2] Mesosystem
+        Links between microsystems, such as home–school communication.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BR.3] Exosystem
+        Settings that affect the child indirectly, such as a parent's workplace.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BR.4] Macrosystem
+        Culture, values, laws and economic conditions.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BR.5] Chronosystem
+        Change over time, in the child and in history.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BR.6] Bioecological model (PPCT)
+        The later model: Process, Person, Context and Time. Proximal processes, everyday interactions, drive development.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+ALBERT BANDURA — SOCIAL LEARNING   [BA]
+------------------------------------------------------------------------
+Focus: People learn by watching others, not only by their own rewards and punishments. Applies at every age.
+
+  [BA.1] Observational learning
+        Learning by watching a model.
+        Classic study: Bobo doll study (Bandura, Ross & Ross, 1961): children who watched an adult hit a doll copied the aggression.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BA.2] Four processes
+        Attention, retention, reproduction and motivation must all be present for modelling to work.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BA.3] Vicarious reinforcement
+        Seeing a model rewarded or punished changes whether the child copies.
+        Classic study: Bandura (1965): children copied less when the model was punished, but could still do it when offered a reward.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BA.4] Self-efficacy
+        Belief in one's ability to succeed at a task; built by mastery, modelling, persuasion and managing stress.
+        Classic study: Bandura (1977).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BA.5] Reciprocal determinism
+        Person, behaviour and environment influence each other.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+WATSON & SKINNER — BEHAVIOURISM   [BH]
+------------------------------------------------------------------------
+Focus: Behaviour is learned through its associations and consequences. Applies at every age.
+
+  [BH.1] Classical conditioning
+        A neutral stimulus paired with one that causes a response comes to cause it too (Pavlov's dogs and the bell).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BH.2] Little Albert
+        Watson & Rayner paired a white rat with a loud noise until an infant feared the rat.
+        Classic study: Watson & Rayner (1920).
+        Caveat: Ethically unacceptable today; the child was never deconditioned.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BH.3] Operant conditioning
+        Behaviour changes with its consequences (Skinner).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BH.4] Reinforcement and punishment
+        Positive means adding something, negative means removing it. Reinforcement increases a behaviour; punishment decreases it.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BH.5] Schedules of reinforcement
+        Variable-ratio rewards (unpredictable) produce behaviour that is hardest to extinguish.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BH.6] Shaping
+        Rewarding steps closer and closer to a target behaviour.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BH.7] Extinction
+        A behaviour fades when it is no longer reinforced; it often gets worse briefly first (extinction burst).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [BH.8] In practice
+        Token economies, time-out and praise charts used in classrooms and parenting.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+========================================================================
+PART 3 — 'AROUND THIS AGE' MILESTONES
+========================================================================
+
+  [MS1] 0 mo – 1 mo: Reflexes: sucking, grasping, rooting
+         Source label: Piaget · substage 1    Check: [ ] OK  [ ] FIX
+  [MS2] 0 mo – 1 mo: Crying and grasping bring adults close
+         Source label: Bowlby · pre-attachment    Check: [ ] OK  [ ] FIX
+  [MS3] 1 mo – 4 mo: Repeats actions on own body, such as thumb sucking
+         Source label: Piaget · primary circular reactions    Check: [ ] OK  [ ] FIX
+  [MS4] 1 mo – 7 mo: Smiles more at familiar people
+         Source label: Bowlby · attachment-in-the-making    Check: [ ] OK  [ ] FIX
+  [MS5] 4 mo – 8 mo: Repeats actions for an effect, such as shaking a rattle
+         Source label: Piaget · secondary circular reactions    Check: [ ] OK  [ ] FIX
+  [MS6] 5 mo – 10 mo: 'Hatching': more alert, compares caregiver with others
+         Source label: Mahler · differentiation    Check: [ ] OK  [ ] FIX
+  [MS7] 7 mo – 16 mo: Stranger and separation anxiety; secure base
+         Source label: Bowlby · clear-cut attachment    Check: [ ] OK  [ ] FIX
+  [MS8] 8 mo – 12 mo: Searches for a hidden toy; A-not-B error
+         Source label: Piaget · object permanence    Check: [ ] OK  [ ] FIX
+  [MS9] 9 mo – 15 mo: Joint attention: points and follows gaze
+         Source label: Theory of Mind · precursors    Check: [ ] OK  [ ] FIX
+  [MS10] 10 mo – 16 mo: Walks off to explore, returns to 'refuel'
+         Source label: Mahler · practicing    Check: [ ] OK  [ ] FIX
+  [MS11] 12 mo – 18 mo: Experiments with objects: 'little scientist'
+         Source label: Piaget · tertiary circular reactions    Check: [ ] OK  [ ] FIX
+  [MS12] 16 mo – 2 yr: Clings, then pushes away: rapprochement crisis
+         Source label: Mahler · rapprochement    Check: [ ] OK  [ ] FIX
+  [MS13] 18 mo – 2.2 yr: Deferred imitation and first pretend play
+         Source label: Piaget · mental representation    Check: [ ] OK  [ ] FIX
+  [MS14] 18 mo – 3 yr: Understands others can want different things
+         Source label: Theory of Mind · diverse desires    Check: [ ] OK  [ ] FIX
+  [MS15] 18 mo – 3 yr: 'Me do it!' and 'No!'
+         Source label: Erikson · autonomy    Check: [ ] OK  [ ] FIX
+  [MS16] 18 mo – 3 yr: Toilet training
+         Source label: Freud · anal stage    Check: [ ] OK  [ ] FIX
+  [MS17] 2 yr – 3 yr: Keeps a steady inner image of the caregiver
+         Source label: Mahler · object constancy    Check: [ ] OK  [ ] FIX
+  [MS18] 2 yr – 4 yr: Symbolic play; animism ('the sun is following me')
+         Source label: Piaget · preoperational    Check: [ ] OK  [ ] FIX
+  [MS19] 3 yr – 5 yr: Endless 'why?' questions; plans games
+         Source label: Erikson · initiative    Check: [ ] OK  [ ] FIX
+  [MS20] 3 yr – 6 yr: Egocentrism: the three mountains task
+         Source label: Piaget · preoperational    Check: [ ] OK  [ ] FIX
+  [MS21] 3 yr – 4 yr: 'She didn't see, so she doesn't know'
+         Source label: Theory of Mind · knowledge access    Check: [ ] OK  [ ] FIX
+  [MS22] 4 yr – 5 yr: Passes false-belief tasks (Sally–Anne)
+         Source label: Theory of Mind · false belief    Check: [ ] OK  [ ] FIX
+  [MS23] 4 yr – 7 yr: Right = what avoids punishment
+         Source label: Kohlberg · stage 1    Check: [ ] OK  [ ] FIX
+  [MS24] 5 yr – 7 yr: Understands hidden emotions and polite lies
+         Source label: Theory of Mind · hidden emotion    Check: [ ] OK  [ ] FIX
+  [MS25] 5 yr – 12 yr: Pride in skills; compares self with peers
+         Source label: Erikson · industry    Check: [ ] OK  [ ] FIX
+  [MS26] 6 yr – 7.5 yr: Conserves number
+         Source label: Piaget · horizontal décalage    Check: [ ] OK  [ ] FIX
+  [MS27] 7 yr – 8.5 yr: Conserves mass; seriation and classification
+         Source label: Piaget · concrete operational    Check: [ ] OK  [ ] FIX
+  [MS28] 7 yr – 10 yr: Fair deals: 'you help me, I help you'
+         Source label: Kohlberg · stage 2    Check: [ ] OK  [ ] FIX
+  [MS29] 9 yr – 10.5 yr: Conserves weight
+         Source label: Piaget · horizontal décalage    Check: [ ] OK  [ ] FIX
+  [MS30] 9 yr – 11 yr: Recognises a social faux pas
+         Source label: Theory of Mind · advanced    Check: [ ] OK  [ ] FIX
+  [MS31] 9 yr – 14 yr: 'Good children' reasoning: approval matters
+         Source label: Kohlberg · stage 3    Check: [ ] OK  [ ] FIX
+  [MS32] 11 yr – 12.5 yr: Conserves volume; abstract thought begins
+         Source label: Piaget · formal operational    Check: [ ] OK  [ ] FIX
+  [MS33] 12 yr – 16 yr: Imaginary audience and personal fable
+         Source label: Elkind · adolescent egocentrism    Check: [ ] OK  [ ] FIX
+  [MS34] 12 yr – 18 yr: Tries out roles and values
+         Source label: Erikson · identity    Check: [ ] OK  [ ] FIX
+  [MS35] 13 yr – 22 yr: Exploring options: moratorium is common
+         Source label: Marcia · identity statuses    Check: [ ] OK  [ ] FIX
+  [MS36] 14 yr – 25 yr: Identity shaped by belonging and roles
+         Source label: Kegan · socialised mind    Check: [ ] OK  [ ] FIX
+  [MS37] 15 yr – 30 yr: 'Laws keep society running'
+         Source label: Kohlberg · stage 4    Check: [ ] OK  [ ] FIX
+  [MS38] 18 yr – 40 yr: Close relationships without losing self
+         Source label: Erikson · intimacy    Check: [ ] OK  [ ] FIX
+  [MS39] 25 yr – 60 yr: Some adults build an internal value system
+         Source label: Kegan · self-authoring    Check: [ ] OK  [ ] FIX
+  [MS40] 40 yr – 65 yr: Guiding the next generation
+         Source label: Erikson · generativity    Check: [ ] OK  [ ] FIX
+  [MS41] 65 yr – 86 yr: Life review: integrity or despair
+         Source label: Erikson · integrity    Check: [ ] OK  [ ] FIX
+
+========================================================================
+PART 4 — STATUS OF THE ITEMS FLAGGED EARLIER
+========================================================================
+Status: 'AI-checked' means another AI agreed (not verification).
+'Web-sourced' means I checked a published source on 17 Dec 2026.
+Every item still needs a textbook page number before you treat it as verified.
+
+  - P2.2  Hughes' policeman task ............................ AI-checked
+  - P3.2  Conservation ages (weight often given as 8–10) .... AI-checked
+  - P4.1  Pendulum task (Inhelder & Piaget, 1958) ........... not yet checked
+  - K1.3  Kohlberg: 72 boys, Chicago, ~20-year follow-up .... AI-checked
+  - B3.4  Protest–despair–detachment (Robertson & Bowlby, 1952; Robertsons 1967–73) ... Web-sourced, REVISED
+  - B4.3  Bowlby (1944); Rutter's distinction is later ...... AI-checked
+  - MA1.3 Marcia (1966): 86 male college students ........... AI-checked
+  - MA1.4 MAMA cycles (Stephen, Fraser & Marcia, 1992) ...... Web-sourced, REVISED
+  - T6.1  Faux pas recognition by 9–11 (Baron-Cohen et al., 1999) ... AI-checked
+  - BA.3  Bandura (1965) vicarious reinforcement ............ AI-checked
+  - F3.2  Electra complex: Freud rejected the term (1931) ... Web-sourced, REVISED
+  - E8.3  Joan Erikson's ninth stage (1997) ................. AI-checked
+  - P1.3  Piaget's six substages ............................ REVISED (now complete)
+  - All   Stage age ranges ................................. vary by source
+
+Total concepts: 156
