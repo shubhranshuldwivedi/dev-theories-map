@@ -160,6 +160,7 @@
   .diagram{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
   .diagram svg{display:block;width:100%;height:auto}
   .info p{margin:6px 0 0}
+  .two>*,.explore-top>*{min-width:0}
 
   .marcia{display:grid;grid-template-columns:78px 1fr 1fr;gap:8px}
   .marcia .ax{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center}
@@ -202,6 +203,11 @@
     #timeline{min-width:900px}
     #strip{min-width:760px}
     .age-big{font-size:60px}
+    .marcia{grid-template-columns:56px 1fr 1fr;gap:6px}
+    .marcia .ax{font-size:10px;letter-spacing:.05em}
+    .cell{padding:12px;min-height:84px}
+    .cell b{font-size:15px}
+    .cell span{font-size:12.5px}
     h2{font-size:28px}
     section{padding:44px 0}
     .detail dl{grid-template-columns:1fr}
@@ -236,7 +242,7 @@
 
 <header class="hero">
   <div class="wrap">
-    <p class="eyebrow">Child Developement &amp; Study guide</p>
+    <p class="eyebrow">Child Development &amp; Study guide</p>
     <h1>Theories of development, <mark>one map</mark>.</h1>
     <p class="lede">Move through a lifetime and see what each major theory says at every age. Open any stage to find its key concepts and the classic studies behind them.</p>
     <p class="byline">Created by <span>Shubhranshul Dwivedi</span></p>
@@ -372,7 +378,7 @@
       <div>
         <h3>Vygotsky's zone of proximal development</h3>
         <p class="note" style="margin-top:0">Move the slider to see how support moves a task from "can't yet" to "can do alone".</p>
-        <div class="diagram"><svg id="zpd" viewBox="0 0 400 300" role="img" aria-label="Zone of proximal development diagram"></svg></div>
+        <div class="diagram"><svg id="zpd" viewBox="0 0 400 304" role="img" aria-label="Zone of proximal development diagram"></svg></div>
         <label for="scaf" class="note">Support from an adult or a more skilled peer</label>
         <input type="range" id="scaf" min="0" max="3" step="1" value="0">
         <div class="card" id="zpdInfo" style="margin-top:10px" aria-live="polite"></div>
@@ -1013,8 +1019,8 @@ document.querySelectorAll(".cell").forEach(b=>{
 const zpd = document.getElementById("zpd");
 const ZSTEPS = [
   ["No support","Tying shoelaces is outside what the child can do. Alone, they give up.",[318,190]],
-  ["Full scaffolding","The adult models each step slowly and guides the child's hands. The task is now inside the ZPD.",[268,200]],
-  ["Fading support","The adult gives only verbal hints ('Make a bunny ear…'). The child does most of the work.",[245,170]],
+  ["Full scaffolding","The adult models each step slowly and guides the child's hands. The task is now inside the ZPD.",[262,190]],
+  ["Fading support","The adult gives only verbal hints ('Make a bunny ear…'). The child does most of the work.",[248,186]],
   ["Independent","The child ties laces alone. The task has moved into 'can do alone', and the ZPD shifts to the next challenge.",[200,160]]
 ];
 function drawZpd(){
@@ -1027,7 +1033,7 @@ function drawZpd(){
     <text x="${cx}" y="${cy-52}" text-anchor="middle" font-size="11" fill="${INK}">can do with help</text>
     <text x="${cx}" y="${cy-112}" text-anchor="middle" font-size="12" font-weight="700" fill="${INK}">Can't do yet</text>
     <circle id="zdot" cx="318" cy="190" r="10" fill="${CARD}" stroke="${INK}" stroke-width="3"/>
-    <text x="330" y="288" text-anchor="middle" font-size="11" fill="${INK}">● the task: tying shoelaces</text>`;
+    <text x="200" y="296" text-anchor="middle" font-size="11" fill="${INK}" fill-opacity=".7">○ = the task: tying shoelaces</text>`;
 }
 const scaf = document.getElementById("scaf");
 function updZpd(){
