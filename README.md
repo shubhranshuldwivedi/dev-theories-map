@@ -2,13 +2,15 @@
 
 An interactive study guide that puts the major theories of human development on one lifespan map.
 
-**Stage theories (on the timeline):** Erikson, Freud, Piaget, Kohlberg, Bowlby, Mahler, Theory of Mind, Marcia, Kegan.
-**Process and context theories:** Ainsworth, Vygotsky, Bronfenbrenner, Bandura, behaviourism (Watson and Skinner).
+**Stage theories (on the timeline):** Erikson, Freud, Piaget, Kohlberg, Piaget's moral judgement, Hoffman (empathy), Bowlby, Mahler, Theory of Mind, Piaget and Smilansky (play types), Parten (social play), Marcia, Kegan.
+**Process and context theories:** Gilligan, Turiel, Eisenberg, classical and psychoanalytic play theories, Ainsworth, Vygotsky (including play), Bronfenbrenner, Bandura, behaviourism (Watson and Skinner).
+
+**Areas:** a filter shows one area at a time: psychosocial, cognitive, moral, play, attachment, or learning and context.
 
 ## What's in it
 - **Age explorer:** a figure grows as you move the age slider. A growth strip, a list of milestones for the selected age, and a timeline show where each theory places that age.
 - **Key concepts for every stage:** for example object permanence, the A-not-B error, conservation, the Heinz dilemma, the secure base and the rapprochement crisis. Each comes with its classic study and any caveats.
-- **Concept finder:** a search across more than 150 concepts.
+- **Concept finder:** a search across more than 200 concepts.
 - **Diagrams:** how the theories connect, Bronfenbrenner's rings, Marcia's identity grid, and Vygotsky's zone of proximal development.
 - **Limits and references.**
 

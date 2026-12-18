@@ -1,6 +1,6 @@
-DEVELOPMENTAL THEORIES — ONE MAP
+DEVELOPMENTAL THEORIES: ONE MAP
 Verification copy of all content in index.html
-Generated: 17 Dec 2026
+Generated: 18 Dec 2026 (moral and play theories added)
 
 HOW TO USE THIS FILE
 Each item has a reference number such as [P1.4] (theory, stage, concept).
@@ -11,11 +11,11 @@ The chart ends at 85, so a timeline of 85 (or 86 for milestones) means "and onwa
 Updated 17 Dec 2026: P1.3, F3.2, MA1.4, B3.4 and MS18 revised after review.
 
 ========================================================================
-PART 1 — STAGE THEORIES (shown on the timeline)
+PART 1: STAGE THEORIES (shown on the timeline)
 ========================================================================
 
 ------------------------------------------------------------------------
-ERIK ERIKSON — PSYCHOSOCIAL STAGES   [E]
+ERIK ERIKSON · PSYCHOSOCIAL STAGES   [E]
 ------------------------------------------------------------------------
 Focus: The social conflict a person must resolve at each period of life. Each resolution adds a 'virtue' (ego strength).
 
@@ -205,7 +205,7 @@ E8. Ego Integrity vs Despair   (65 years onward)   [timeline: 65–85 yrs]
 
 
 ------------------------------------------------------------------------
-SIGMUND FREUD — PSYCHOSEXUAL STAGES   [F]
+SIGMUND FREUD · PSYCHOSEXUAL STAGES   [F]
 ------------------------------------------------------------------------
 Focus: Where the child's pleasure-seeking energy (libido) is focused, and what happens if a stage goes wrong.
 
@@ -303,7 +303,7 @@ F5. Genital   (Puberty onward)   [timeline: 12–85 yrs]
 
 
 ------------------------------------------------------------------------
-JEAN PIAGET — COGNITIVE STAGES   [P]
+JEAN PIAGET · COGNITIVE STAGES   [P]
 ------------------------------------------------------------------------
 Focus: How the child thinks. Children actively build knowledge by acting on the world.
 
@@ -435,7 +435,7 @@ P4. Formal operational   (11–12 years onward)   [timeline: 11–85 yrs]
 
 
 ------------------------------------------------------------------------
-LAWRENCE KOHLBERG — MORAL REASONING   [K]
+LAWRENCE KOHLBERG · MORAL REASONING   [K]
 ------------------------------------------------------------------------
 Focus: Why a person judges an act right or wrong. He scored the reasoning, not the answer.
 
@@ -499,7 +499,141 @@ K3. Postconventional   (Reached by a minority of adults)   [timeline: 20–85 yr
 
 
 ------------------------------------------------------------------------
-JOHN BOWLBY — PHASES OF ATTACHMENT   [B]
+JEAN PIAGET · MORAL JUDGEMENT   [PM]
+------------------------------------------------------------------------
+Focus: How children's understanding of rules, fairness and punishment changes. Piaget watched children play marbles and asked them about short moral stories.
+
+PM1. Premoral   (Before ~5 years)   [timeline: 0–5 yrs]
+    Core question:   Little understanding of rules as rules.
+    What you see:    Plays with marbles or toys in own way; rules not followed consistently.
+    Adults can:      Keep rules few, simple and consistent.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [PM1.1] Motor rules
+        Very young children follow their own habits with materials rather than shared rules.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+PM2. Heteronomous morality   (~5 – 9/10 years)   [timeline: 5–10 yrs]
+    Core question:   Rules come from authority and cannot change.
+    What you see:    'You must, because Papa said so'; judges by damage, not intent.
+    Adults can:      Talk about why rules exist and about intentions.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [PM2.1] Moral realism
+        Rules are seen as fixed, sacred and made by adults (or God).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PM2.2] Objective responsibility
+        Judging an act by its consequences, not the intention behind it.
+        Classic study: Piaget (1932), The Moral Judgment of the Child: John broke 15 cups by accident, Henry broke 1 while sneaking jam. Younger children say John is naughtier.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PM2.3] Immanent justice
+        Belief that wrongdoing is automatically punished, for example falling off a bridge after stealing.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PM2.4] Expiatory punishment
+        Punishment should hurt and be severe, whether or not it fits the act.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PM2.5] Unilateral respect
+        Obedience flows one way, from child to adult.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PM2.6] Studying rules through play
+        Piaget asked children to explain the rules of marbles, and whether the rules could be changed.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+PM3. Autonomous morality   (~10 years onward)   [timeline: 10–85 yrs]
+    Core question:   Rules are agreements and can change by consent.
+    What you see:    Judges by intentions; argues about fairness.
+    Adults can:      Let children make and revise group rules.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [PM3.1] Moral relativism
+        Rules are social agreements, changeable if everyone agrees.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PM3.2] Subjective responsibility
+        Intentions matter more than consequences.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PM3.3] Reciprocal punishment
+        Punishment should fit the wrong and put things right (restitution).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PM3.4] Mutual respect
+        Cooperation among equals, especially peers, drives the change from heteronomy to autonomy.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PM3.5] Link to Kohlberg
+        Kohlberg extended this two-stage account into his six-stage theory.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+MARTIN HOFFMAN · DEVELOPMENT OF EMPATHY   [H]
+------------------------------------------------------------------------
+Focus: How children come to feel for others. Empathy grows as children learn to tell self from other and to take another's perspective.
+
+H1. Global empathy   (First year)   [timeline: 0–1 yrs]
+    Core question:   Distress spreads from one baby to another.
+    What you see:    Cries when another baby cries.
+    Adults can:      Comfort calmly; babies pick up adults' emotions.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [H1.1] Emotional contagion
+        An automatic, reactive cry in response to another's distress, before the infant clearly separates self from other.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+H2. Egocentric empathy   (~1 – 2 years)   [timeline: 1–2 yrs]
+    Core question:   Knows someone else is upset, but helps in the way they themselves like.
+    What you see:    Offers their own teddy or brings their own mother to comfort a crying friend.
+    Adults can:      Name the other child's feeling and what might help them.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [H2.1] Self–other differentiation
+        The toddler now knows the distress is someone else's, but assumes others feel and want what they do.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+H3. Empathy for another's feelings   (~2 – 3 years onward)   [timeline: 2–7 yrs]
+    Core question:   Others' feelings and needs can differ from mine.
+    What you see:    Uses emotion words; tries comfort suited to the other person.
+    Adults can:      Read stories and ask how characters feel.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [H3.1] Role-taking
+        With language and perspective-taking, children can respond to a wider range of others' emotions, even from a description.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [H3.2] Link to Theory of Mind
+        Grows alongside understanding of desires and beliefs.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+H4. Empathy for another's life condition   (Late childhood onward)   [timeline: 7–85 yrs]
+    Core question:   Feels for people's ongoing situation, not only the moment.
+    What you see:    Concern for poor, ill or excluded groups.
+    Adults can:      Discuss fairness and others' circumstances.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [H4.1] Beyond the situation
+        Empathy extends to a person's general life and to whole groups, a basis for social and moral concern.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [H4.2] Empathy and morality
+        Hoffman (2000) argued empathy is a main motive for moral action; he linked it to justice and caring.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+JOHN BOWLBY · PHASES OF ATTACHMENT   [B]
 ------------------------------------------------------------------------
 Focus: How the bond with a caregiver forms. Attachment is an evolved system that keeps infants close to protection.
 
@@ -585,7 +719,7 @@ B4. Goal-corrected partnership   (~2 years onward)   [timeline: 2–6 yrs]
 
 
 ------------------------------------------------------------------------
-MARGARET MAHLER — SEPARATION–INDIVIDUATION   [M]
+MARGARET MAHLER · SEPARATION–INDIVIDUATION   [M]
 ------------------------------------------------------------------------
 Focus: How an infant's psychological self is 'born' by separating from the caregiver. A psychoanalytic theory based on observation.
 
@@ -674,7 +808,7 @@ M6. Object constancy   (~2 – 3 years and beyond)   [timeline: 2–3 yrs]
 
 
 ------------------------------------------------------------------------
-THEORY OF MIND — UNDERSTANDING MINDS   [T]
+THEORY OF MIND · UNDERSTANDING MINDS   [T]
 ------------------------------------------------------------------------
 Focus: A research area, not one theorist: how children learn that others have desires, beliefs and feelings different from their own.
 
@@ -780,7 +914,132 @@ T6. Advanced social understanding   (~7 – 12 years)   [timeline: 7–12 yrs]
 
 
 ------------------------------------------------------------------------
-JAMES MARCIA — IDENTITY STATUSES   [MA]
+PIAGET & SMILANSKY · COGNITIVE LEVELS OF PLAY   [PL]
+------------------------------------------------------------------------
+Focus: What kind of thinking a child's play shows. Smilansky (1968) built on Piaget's three types by adding constructive play. Earlier types continue as new ones appear.
+
+PL1. Functional (practice) play   (Birth – 2 years)   [timeline: 0–2 yrs]
+    Core question:   Repeating actions for the pleasure of doing them.
+    What you see:    Banging, shaking, dropping, filling and emptying, running.
+    Adults can:      Offer safe objects and space to move.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [PL1.1] Practice play
+        Piaget's term for play that repeats newly learned actions; it belongs to the sensorimotor stage.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PL1.2] Continues lifelong
+        Functional play doesn't stop; older children and adults still run, swing and fiddle for pleasure.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+PL2. Constructive & symbolic play   (~2 – 7 years)   [timeline: 2–7 yrs]
+    Core question:   Making things and pretending.
+    What you see:    Building with blocks; playing house, doctor, shop.
+    Adults can:      Provide open-ended materials and time for pretend.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [PL2.1] Constructive play
+        Using materials to make something: towers, sandcastles, drawings. Added by Smilansky (1968).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PL2.2] Symbolic (pretend) play
+        Using one thing to stand for another; begins around 18 months, as an empty cup becomes a drink.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PL2.3] Sociodramatic play
+        Pretend play with other children and shared roles; Smilansky saw it as especially valuable for language and social skills.
+        Classic study: Smilansky (1968) studied sociodramatic play in Israeli preschools and trained children who rarely did it.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PL2.4] Link to Piaget
+        Symbolic play reflects the symbolic function of the preoperational stage.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+PL3. Games with rules   (~7 years onward)   [timeline: 7–14 yrs]
+    Core question:   Play governed by agreed rules.
+    What you see:    Marbles, hopscotch, kho-kho, cricket, board games.
+    Adults can:      Let children negotiate and adapt the rules themselves.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [PL3.1] Rules as social agreements
+        Accepting and negotiating rules links to concrete operations and to Piaget's autonomous morality.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PL3.2] Competition and cooperation
+        Children learn to win, lose, take turns and settle disputes.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+MILDRED PARTEN · STAGES OF SOCIAL PLAY   [PA]
+------------------------------------------------------------------------
+Focus: How social a child's play is. Parten (1932) observed children aged 2–5 in a nursery school and described six types, from non-social to cooperative.
+
+PA1. Unoccupied & solitary play   (Infancy – ~2½ years)   [timeline: 0–2.5 yrs]
+    Core question:   Not yet playing with others.
+    What you see:    Wanders, watches or plays alone with own toys.
+    Adults can:      Play alongside; let them explore.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [PA1.1] Unoccupied behaviour
+        Not really playing: standing, looking around, random movements.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PA1.2] Solitary play
+        Playing alone and independently, with no interest in what others do.
+        Caveat: Later research (e.g. Rubin) found that solitary play is not always immature; older children choose it for construction and reading.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+PA2. Onlooker & parallel play   (~2½ – 3½ years)   [timeline: 2.5–3.5 yrs]
+    Core question:   Close to other children, but not playing together.
+    What you see:    Watches others; plays beside them with similar toys.
+    Adults can:      Offer duplicate toys; don't force sharing too early.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [PA2.1] Onlooker behaviour
+        Watching others play and perhaps talking to them, without joining in.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PA2.2] Parallel play
+        Playing beside others with similar materials, without trying to influence them; a bridge to social play.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+PA3. Associative play   (~3½ – 4½ years)   [timeline: 3.5–4.5 yrs]
+    Core question:   Playing with others, but without a shared goal.
+    What you see:    Shares materials and talks, but each child follows their own plan.
+    Adults can:      Encourage turn-taking and talk.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [PA3.1] Associative play
+        Children interact, borrow and lend, but there is no division of roles or shared aim.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+PA4. Cooperative play   (~4½ years onward)   [timeline: 4.5–12 yrs]
+    Core question:   Playing together towards a shared goal.
+    What you see:    Organised games, building a fort together, pretend play with assigned roles.
+    Adults can:      Support group projects and fair ways to share roles.
+    Stage check: [ ] OK  [ ] FIX   Source: ____________
+
+    Key concepts:
+  [PA4.1] Cooperative play
+        Organised group play with a shared purpose, roles and often a leader.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [PA4.2] Types coexist
+        Older children still use all six types; Parten's sequence shows which types become more common with age.
+        Classic study: Parten (1932) observed 2- to 5-year-olds at the University of Minnesota nursery school.
+        Caveat: The age ranges given for each type come from later textbooks, not from Parten herself.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+JAMES MARCIA · IDENTITY STATUSES   [MA]
 ------------------------------------------------------------------------
 Focus: Measures Erikson's identity stage by exploration and commitment. The statuses are states, not a fixed sequence.
 
@@ -811,7 +1070,7 @@ MA1. Identity statuses   (~12 – 25 years)   [timeline: 12–25 yrs]
 
 
 ------------------------------------------------------------------------
-ROBERT KEGAN — ORDERS OF CONSCIOUSNESS   [KG]
+ROBERT KEGAN · ORDERS OF CONSCIOUSNESS   [KG]
 ------------------------------------------------------------------------
 Focus: How the way a person makes meaning changes. Each order makes what the self was 'subject to' into something it can look at ('object').
 
@@ -892,11 +1151,140 @@ KG5. Self-authoring & self-transforming (orders 4–5)   (Some adults; order 5 i
 
 
 ========================================================================
-PART 2 — PROCESS AND CONTEXT THEORIES (no age stages)
+PART 2: PROCESS AND CONTEXT THEORIES (no age stages)
 ========================================================================
 
 ------------------------------------------------------------------------
-MARY AINSWORTH — ATTACHMENT PATTERNS   [A]
+CAROL GILLIGAN · ETHIC OF CARE   [G]
+------------------------------------------------------------------------
+Focus: A critique of Kohlberg. Gilligan argued that moral reasoning based on care and relationships is as mature as reasoning based on justice.
+
+  [G.1] Justice vs care
+        Kohlberg's scoring rewarded abstract rights and rules; Gilligan described a second voice focused on relationships, responsibility and not causing harm.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [G.2] Level 1: Individual survival
+        Concern for one's own needs and survival.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [G.3] Level 2: Goodness as self-sacrifice
+        Being good means caring for others, even at a cost to oneself.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [G.4] Level 3: Morality of non-violence
+        Care for both self and others; avoiding harm to anyone, including oneself.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [G.5] The abortion decision study
+        Gilligan interviewed women facing a real decision about abortion, rather than using hypothetical dilemmas.
+        Classic study: Gilligan (1982), In a Different Voice.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [G.6] Evidence on gender
+        Later reviews found only small sex differences in moral reasoning; both justice and care orientations are used by men and women.
+        Caveat: Teach Gilligan as widening what counts as moral reasoning, not as proof that men and women reason differently.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+ELLIOT TURIEL · SOCIAL DOMAIN THEORY   [TU]
+------------------------------------------------------------------------
+Focus: Children judge different kinds of rules differently. Morality is one domain among several, not a single ladder.
+
+  [TU.1] Moral domain
+        Rules about harm, fairness and rights. Wrong even if no rule forbids it ('hitting is wrong even if the teacher allows it').
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [TU.2] Conventional domain
+        Agreed social customs, such as dress codes or forms of address. Acceptable to change if the group agrees.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [TU.3] Personal domain
+        Choices that are the individual's own business, such as friends or hobbies; a common source of adolescent–parent conflict.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [TU.4] Early understanding
+        Children as young as 3–4 years distinguish moral from conventional rules, earlier than Piaget and Kohlberg suggested.
+        Classic study: Turiel (1983); Smetana's research with preschoolers.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+NANCY EISENBERG · PROSOCIAL MORAL REASONING   [EI]
+------------------------------------------------------------------------
+Focus: How children reason about helping others when it costs them something. Kohlberg studied prohibitions; Eisenberg studied prosocial dilemmas.
+
+  [EI.1] Prosocial dilemma
+        A story in which helping someone conflicts with one's own wants, such as going to a party versus helping an injured child.
+        Classic study: Eisenberg's longitudinal studies, beginning with preschoolers in the late 1970s.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [EI.2] Hedonistic orientation
+        Help if I gain something. Common in preschool and early primary years.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [EI.3] Needs-oriented orientation
+        Concern for the other's needs, stated simply ('He's hurt'). Grows through the primary years.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [EI.4] Approval and stereotyped orientation
+        Help because it earns approval, or because 'good people help'. Common in primary and early secondary years.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [EI.5] Empathic orientation
+        Sympathy and perspective-taking ('I'd feel sorry for her'). Emerges in late childhood and adolescence.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [EI.6] Internalised orientation
+        Helping based on internalised values, duties and self-respect. Seen in a minority of older adolescents and adults.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [EI.7] Not a strict sequence
+        Hedonistic reasoning declines with age and later rises slightly in some adolescents, so these are orientations that shift in frequency, not fixed stages.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+CLASSICAL AND PSYCHOANALYTIC THEORIES · WHY CHILDREN PLAY   [CP]
+------------------------------------------------------------------------
+Focus: Early explanations of why play exists at all, before stage theories described its forms.
+
+  [CP.1] Surplus energy theory
+        Play uses up energy not needed for survival (Schiller; Spencer).
+        Caveat: It does not explain why tired children still play.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [CP.2] Relaxation (recreation) theory
+        Play restores energy used up in work (Lazarus; Patrick).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [CP.3] Pre-exercise (practice) theory
+        Play practises the skills needed in adult life, like kittens practising hunting.
+        Classic study: Groos (1898), The Play of Animals; (1901), The Play of Man.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [CP.4] Recapitulation theory
+        Play repeats the stages of human evolution, from climbing to hunting games (G. Stanley Hall).
+        Caveat: Now rejected; it rests on an outdated idea of evolution.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [CP.5] Play as mastery (Freud)
+        Children replay upsetting events in play to gain control over them, for example the 'fort–da' game with a cotton reel.
+        Classic study: Freud (1920), Beyond the Pleasure Principle.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [CP.6] Erikson's play spheres
+        Play moves from the autosphere (the child's own body) to the microsphere (small toys) to the macrosphere (play shared with others).
+        Classic study: Erikson (1950), Childhood and Society; (1977), Toys and Reasons.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [CP.7] Play therapy
+        Psychoanalytic ideas led to play therapy, in which children express feelings through toys (Anna Freud, Melanie Klein, later Axline's non-directive approach).
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+
+------------------------------------------------------------------------
+MARY AINSWORTH · ATTACHMENT PATTERNS   [A]
 ------------------------------------------------------------------------
 Focus: Measured Bowlby's ideas with the Strange Situation at 12–18 months.
 
@@ -931,7 +1319,7 @@ Focus: Measured Bowlby's ideas with the Strange Situation at 12–18 months.
 
 
 ------------------------------------------------------------------------
-LEV VYGOTSKY — SOCIOCULTURAL THEORY   [V]
+LEV VYGOTSKY · SOCIOCULTURAL THEORY   [V]
 ------------------------------------------------------------------------
 Focus: Not a stage theory. Learning with others, through language and cultural tools, drives development.
 
@@ -960,9 +1348,22 @@ Focus: Not a stage theory. Learning with others, through language and cultural t
         Language, number systems and writing shape how children think.
         Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
 
+  [V.7] Play creates a ZPD
+        In pretend play a child acts 'a head taller than himself': more self-controlled and capable than in everyday life.
+        Classic study: Vygotsky (1933/1967), Play and its role in the mental development of the child.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [V.8] Imaginary situation and rules
+        Every pretend game has hidden rules (a child playing 'mother' follows the rules of mothering), so play builds self-regulation.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
+  [V.9] Object substitution
+        Using a stick as a horse separates meaning from objects, a step toward abstract thought.
+        Check: [ ] OK  [ ] FIX  [ ] CUT   Source: ____________
+
 
 ------------------------------------------------------------------------
-URIE BRONFENBRENNER — ECOLOGICAL SYSTEMS   [BR]
+URIE BRONFENBRENNER · ECOLOGICAL SYSTEMS   [BR]
 ------------------------------------------------------------------------
 Focus: Not a stage theory. Describes the settings that shape every stage.
 
@@ -992,7 +1393,7 @@ Focus: Not a stage theory. Describes the settings that shape every stage.
 
 
 ------------------------------------------------------------------------
-ALBERT BANDURA — SOCIAL LEARNING   [BA]
+ALBERT BANDURA · SOCIAL LEARNING   [BA]
 ------------------------------------------------------------------------
 Focus: People learn by watching others, not only by their own rewards and punishments. Applies at every age.
 
@@ -1021,7 +1422,7 @@ Focus: People learn by watching others, not only by their own rewards and punish
 
 
 ------------------------------------------------------------------------
-WATSON & SKINNER — BEHAVIOURISM   [BH]
+WATSON & SKINNER · BEHAVIOURISM   [BH]
 ------------------------------------------------------------------------
 Focus: Behaviour is learned through its associations and consequences. Applies at every age.
 
@@ -1061,94 +1462,116 @@ Focus: Behaviour is learned through its associations and consequences. Applies a
 
 
 ========================================================================
-PART 3 — 'AROUND THIS AGE' MILESTONES
+PART 3: AROUND THIS AGE MILESTONES
 ========================================================================
 
-  [MS1] 0 mo – 1 mo: Reflexes: sucking, grasping, rooting
+  [MS1] 0 mo – 12 mo: Cries when another baby cries
+         Source label: Hoffman · global empathy    Check: [ ] OK  [ ] FIX
+  [MS2] 0 mo – 18 mo: Functional play: banging, shaking, dropping
+         Source label: Piaget & Smilansky · play    Check: [ ] OK  [ ] FIX
+  [MS3] 0 mo – 1 mo: Reflexes: sucking, grasping, rooting
          Source label: Piaget · substage 1    Check: [ ] OK  [ ] FIX
-  [MS2] 0 mo – 1 mo: Crying and grasping bring adults close
+  [MS4] 0 mo – 1 mo: Crying and grasping bring adults close
          Source label: Bowlby · pre-attachment    Check: [ ] OK  [ ] FIX
-  [MS3] 1 mo – 4 mo: Repeats actions on own body, such as thumb sucking
+  [MS5] 1 mo – 4 mo: Repeats actions on own body, such as thumb sucking
          Source label: Piaget · primary circular reactions    Check: [ ] OK  [ ] FIX
-  [MS4] 1 mo – 7 mo: Smiles more at familiar people
+  [MS6] 1 mo – 7 mo: Smiles more at familiar people
          Source label: Bowlby · attachment-in-the-making    Check: [ ] OK  [ ] FIX
-  [MS5] 4 mo – 8 mo: Repeats actions for an effect, such as shaking a rattle
+  [MS7] 4 mo – 8 mo: Repeats actions for an effect, such as shaking a rattle
          Source label: Piaget · secondary circular reactions    Check: [ ] OK  [ ] FIX
-  [MS6] 5 mo – 10 mo: 'Hatching': more alert, compares caregiver with others
+  [MS8] 5 mo – 10 mo: 'Hatching': more alert, compares caregiver with others
          Source label: Mahler · differentiation    Check: [ ] OK  [ ] FIX
-  [MS7] 7 mo – 16 mo: Stranger and separation anxiety; secure base
+  [MS9] 7 mo – 16 mo: Stranger and separation anxiety; secure base
          Source label: Bowlby · clear-cut attachment    Check: [ ] OK  [ ] FIX
-  [MS8] 8 mo – 12 mo: Searches for a hidden toy; A-not-B error
+  [MS10] 8 mo – 12 mo: Searches for a hidden toy; A-not-B error
          Source label: Piaget · object permanence    Check: [ ] OK  [ ] FIX
-  [MS9] 9 mo – 15 mo: Joint attention: points and follows gaze
+  [MS11] 9 mo – 15 mo: Joint attention: points and follows gaze
          Source label: Theory of Mind · precursors    Check: [ ] OK  [ ] FIX
-  [MS10] 10 mo – 16 mo: Walks off to explore, returns to 'refuel'
+  [MS12] 10 mo – 16 mo: Walks off to explore, returns to 'refuel'
          Source label: Mahler · practicing    Check: [ ] OK  [ ] FIX
-  [MS11] 12 mo – 18 mo: Experiments with objects: 'little scientist'
+  [MS13] 12 mo – 2 yr: Comforts a friend with their own teddy
+         Source label: Hoffman · egocentric empathy    Check: [ ] OK  [ ] FIX
+  [MS14] 12 mo – 18 mo: Experiments with objects: 'little scientist'
          Source label: Piaget · tertiary circular reactions    Check: [ ] OK  [ ] FIX
-  [MS12] 16 mo – 2 yr: Clings, then pushes away: rapprochement crisis
+  [MS15] 16 mo – 2 yr: Clings, then pushes away: rapprochement crisis
          Source label: Mahler · rapprochement    Check: [ ] OK  [ ] FIX
-  [MS13] 18 mo – 2.2 yr: Deferred imitation and first pretend play
+  [MS16] 18 mo – 2.5 yr: First pretend play: drinking from an empty cup
+         Source label: Piaget & Smilansky · symbolic play    Check: [ ] OK  [ ] FIX
+  [MS17] 18 mo – 2.2 yr: Deferred imitation and first pretend play
          Source label: Piaget · mental representation    Check: [ ] OK  [ ] FIX
-  [MS14] 18 mo – 3 yr: Understands others can want different things
+  [MS18] 18 mo – 3 yr: Understands others can want different things
          Source label: Theory of Mind · diverse desires    Check: [ ] OK  [ ] FIX
-  [MS15] 18 mo – 3 yr: 'Me do it!' and 'No!'
+  [MS19] 18 mo – 3 yr: 'Me do it!' and 'No!'
          Source label: Erikson · autonomy    Check: [ ] OK  [ ] FIX
-  [MS16] 18 mo – 3 yr: Toilet training
+  [MS20] 18 mo – 3 yr: Toilet training
          Source label: Freud · anal stage    Check: [ ] OK  [ ] FIX
-  [MS17] 2 yr – 3 yr: Keeps a steady inner image of the caregiver
+  [MS21] 2 yr – 3 yr: Keeps a steady inner image of the caregiver
          Source label: Mahler · object constancy    Check: [ ] OK  [ ] FIX
-  [MS18] 2 yr – 4 yr: Symbolic play; animism ('the sun is following me')
+  [MS22] 2 yr – 4 yr: Symbolic play; animism ('the sun is following me')
          Source label: Piaget · preoperational    Check: [ ] OK  [ ] FIX
-  [MS19] 3 yr – 5 yr: Endless 'why?' questions; plans games
+  [MS23] 2.5 yr – 3.5 yr: Plays beside other children with similar toys
+         Source label: Parten · parallel play    Check: [ ] OK  [ ] FIX
+  [MS24] 3 yr – 5 yr: Tells moral rules (hitting) from conventions (dress code)
+         Source label: Turiel · social domains    Check: [ ] OK  [ ] FIX
+  [MS25] 3 yr – 5 yr: Endless 'why?' questions; plans games
          Source label: Erikson · initiative    Check: [ ] OK  [ ] FIX
-  [MS20] 3 yr – 6 yr: Egocentrism: the three mountains task
+  [MS26] 3 yr – 6 yr: Egocentrism: the three mountains task
          Source label: Piaget · preoperational    Check: [ ] OK  [ ] FIX
-  [MS21] 3 yr – 4 yr: 'She didn't see, so she doesn't know'
+  [MS27] 3 yr – 4 yr: 'She didn't see, so she doesn't know'
          Source label: Theory of Mind · knowledge access    Check: [ ] OK  [ ] FIX
-  [MS22] 4 yr – 5 yr: Passes false-belief tasks (Sally–Anne)
+  [MS28] 3.5 yr – 4.5 yr: Shares toys and talks, but no shared goal
+         Source label: Parten · associative play    Check: [ ] OK  [ ] FIX
+  [MS29] 4 yr – 5 yr: Passes false-belief tasks (Sally–Anne)
          Source label: Theory of Mind · false belief    Check: [ ] OK  [ ] FIX
-  [MS23] 4 yr – 7 yr: Right = what avoids punishment
+  [MS30] 4 yr – 7 yr: Right = what avoids punishment
          Source label: Kohlberg · stage 1    Check: [ ] OK  [ ] FIX
-  [MS24] 5 yr – 7 yr: Understands hidden emotions and polite lies
+  [MS31] 4.5 yr – 7 yr: Cooperative and pretend play with roles
+         Source label: Parten · cooperative play    Check: [ ] OK  [ ] FIX
+  [MS32] 5 yr – 9 yr: Rules are fixed; judges by damage, not intent
+         Source label: Piaget · heteronomous morality    Check: [ ] OK  [ ] FIX
+  [MS33] 5 yr – 7 yr: Understands hidden emotions and polite lies
          Source label: Theory of Mind · hidden emotion    Check: [ ] OK  [ ] FIX
-  [MS25] 5 yr – 12 yr: Pride in skills; compares self with peers
+  [MS34] 5 yr – 12 yr: Pride in skills; compares self with peers
          Source label: Erikson · industry    Check: [ ] OK  [ ] FIX
-  [MS26] 6 yr – 7.5 yr: Conserves number
+  [MS35] 6 yr – 7.5 yr: Conserves number
          Source label: Piaget · horizontal décalage    Check: [ ] OK  [ ] FIX
-  [MS27] 7 yr – 8.5 yr: Conserves mass; seriation and classification
+  [MS36] 7 yr – 12 yr: Games with rules: marbles, hopscotch, cricket
+         Source label: Piaget & Smilansky · games with rules    Check: [ ] OK  [ ] FIX
+  [MS37] 7 yr – 8.5 yr: Conserves mass; seriation and classification
          Source label: Piaget · concrete operational    Check: [ ] OK  [ ] FIX
-  [MS28] 7 yr – 10 yr: Fair deals: 'you help me, I help you'
+  [MS38] 7 yr – 10 yr: Fair deals: 'you help me, I help you'
          Source label: Kohlberg · stage 2    Check: [ ] OK  [ ] FIX
-  [MS29] 9 yr – 10.5 yr: Conserves weight
+  [MS39] 9 yr – 10.5 yr: Conserves weight
          Source label: Piaget · horizontal décalage    Check: [ ] OK  [ ] FIX
-  [MS30] 9 yr – 11 yr: Recognises a social faux pas
+  [MS40] 9 yr – 11 yr: Recognises a social faux pas
          Source label: Theory of Mind · advanced    Check: [ ] OK  [ ] FIX
-  [MS31] 9 yr – 14 yr: 'Good children' reasoning: approval matters
+  [MS41] 9 yr – 14 yr: 'Good children' reasoning: approval matters
          Source label: Kohlberg · stage 3    Check: [ ] OK  [ ] FIX
-  [MS32] 11 yr – 12.5 yr: Conserves volume; abstract thought begins
+  [MS42] 10 yr – 14 yr: Judges by intention; rules can change by agreement
+         Source label: Piaget · autonomous morality    Check: [ ] OK  [ ] FIX
+  [MS43] 11 yr – 12.5 yr: Conserves volume; abstract thought begins
          Source label: Piaget · formal operational    Check: [ ] OK  [ ] FIX
-  [MS33] 12 yr – 16 yr: Imaginary audience and personal fable
+  [MS44] 12 yr – 16 yr: Imaginary audience and personal fable
          Source label: Elkind · adolescent egocentrism    Check: [ ] OK  [ ] FIX
-  [MS34] 12 yr – 18 yr: Tries out roles and values
+  [MS45] 12 yr – 18 yr: Tries out roles and values
          Source label: Erikson · identity    Check: [ ] OK  [ ] FIX
-  [MS35] 13 yr – 22 yr: Exploring options: moratorium is common
+  [MS46] 13 yr – 22 yr: Exploring options: moratorium is common
          Source label: Marcia · identity statuses    Check: [ ] OK  [ ] FIX
-  [MS36] 14 yr – 25 yr: Identity shaped by belonging and roles
+  [MS47] 14 yr – 25 yr: Identity shaped by belonging and roles
          Source label: Kegan · socialised mind    Check: [ ] OK  [ ] FIX
-  [MS37] 15 yr – 30 yr: 'Laws keep society running'
+  [MS48] 15 yr – 30 yr: 'Laws keep society running'
          Source label: Kohlberg · stage 4    Check: [ ] OK  [ ] FIX
-  [MS38] 18 yr – 40 yr: Close relationships without losing self
+  [MS49] 18 yr – 40 yr: Close relationships without losing self
          Source label: Erikson · intimacy    Check: [ ] OK  [ ] FIX
-  [MS39] 25 yr – 60 yr: Some adults build an internal value system
+  [MS50] 25 yr – 60 yr: Some adults build an internal value system
          Source label: Kegan · self-authoring    Check: [ ] OK  [ ] FIX
-  [MS40] 40 yr – 65 yr: Guiding the next generation
+  [MS51] 40 yr – 65 yr: Guiding the next generation
          Source label: Erikson · generativity    Check: [ ] OK  [ ] FIX
-  [MS41] 65 yr – 86 yr: Life review: integrity or despair
+  [MS52] 65 yr – 86 yr: Life review: integrity or despair
          Source label: Erikson · integrity    Check: [ ] OK  [ ] FIX
 
 ========================================================================
-PART 4 — STATUS OF THE ITEMS FLAGGED EARLIER
+PART 4: STATUS OF THE ITEMS FLAGGED EARLIER
 ========================================================================
 Status: 'AI-checked' means another AI agreed (not verification).
 'Web-sourced' means I checked a published source on 17 Dec 2026.
@@ -1167,6 +1590,21 @@ Every item still needs a textbook page number before you treat it as verified.
   - F3.2  Electra complex: Freud rejected the term (1931) ... Web-sourced, REVISED
   - E8.3  Joan Erikson's ninth stage (1997) ................. AI-checked
   - P1.3  Piaget's six substages ............................ REVISED (now complete)
+  - NEW 18 Dec 2026 (not yet checked; verify these first):
+  - PM    Piaget moral stage ages (sources give 4–10 or 5–9 for heteronomous)
+  - PM2.2 John (15 cups) and Henry (1 cup) story details
+  - H     Hoffman's four stages and their ages (sources differ)
+  - PL    Smilansky (1968): constructive and sociodramatic play
+  - PA    Parten (1932): age ranges are from later textbooks
+  - PA1.2 Rubin's finding that solitary play is not always immature
+  - G     Gilligan's three levels and the abortion decision study
+  - G.6   Small sex differences in later reviews
+  - TU.4  Children of 3–4 distinguish moral and conventional rules
+  - EI    Eisenberg's five orientations and their typical ages
+  - CP    Classical theories: who proposed which (Schiller, Spencer, Lazarus, Patrick, Groos, Hall)
+  - CP.5  Freud's fort–da game (1920)
+  - CP.6  Erikson's play spheres (autosphere, microsphere, macrosphere)
+  - V.7   Vygotsky's 'a head taller than himself' quote and its source
   - All   Stage age ranges ................................. vary by source
 
-Total concepts: 156
+Total concepts: 216

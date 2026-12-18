@@ -187,6 +187,10 @@
   footer b{color:#fff;font-family:var(--serif);font-style:italic;font-size:16px}
 
   .swipe{display:none}
+  .domain-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:22px}
+  .domain-label{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .domains{display:flex;flex-wrap:wrap;gap:6px}
+  details.theory[hidden],#stageCards[hidden],#processCards[hidden],h3[hidden]{display:none}
   @media (max-width:820px){
     .explore-top,.two{grid-template-columns:1fr}
     .explore-top{gap:12px}
@@ -291,6 +295,7 @@
       <svg id="strip" viewBox="0 0 1000 160" role="img" aria-label="A person growing from infancy to old age; click a figure to jump to that age"></svg>
     </div>
 
+    <div class="domain-bar"><span class="domain-label">Show area</span><div class="domains" role="group" aria-label="Filter theories by area of development"></div></div>
     <p class="swipe">Swipe the timeline sideways; tap a card below it for full details →</p>
     <div class="timeline-box">
       <svg id="timeline" viewBox="0 0 1000 494" role="img" aria-label="Timeline of developmental stages by theory, from birth to old age. Drag the handle to change age."></svg>
@@ -314,9 +319,10 @@
   <div class="wrap">
     <h2>The theories, stage by stage</h2>
     <p class="sub">Open a theory, then open a stage to see its key concepts. The first group has age-based stages. The second group explains how development happens at any age.</p>
-    <h3 style="margin-top:8px">Stage theories</h3>
+    <div class="domain-bar"><span class="domain-label">Show area</span><div class="domains" role="group" aria-label="Filter theories by area of development"></div></div>
+    <h3 style="margin-top:20px" id="stageHead">Stage theories</h3>
     <div class="theories" id="stageCards"></div>
-    <h3 style="margin-top:28px">Process and context theories</h3>
+    <h3 style="margin-top:28px" id="processHead">Process and context theories</h3>
     <div class="theories" id="processCards"></div>
   </div>
 </section>
@@ -398,6 +404,7 @@
       <div class="card"><h3>Weak evidence for Freud</h3><p>The psychosexual stages are hard to test and have little empirical support. They are included because Erikson and Mahler built on them.</p></div>
       <div class="card"><h3>Sample and cultural bias</h3><p>Most theories came from Western, often middle-class samples. Kohlberg's first study followed only boys, and Gilligan argued it underrated an ethic of care. "Autonomy" carries different weight in families that value interdependence.</p></div>
       <div class="card"><h3>Ethics of classic studies</h3><p>Watson's "Little Albert" study conditioned fear in an infant and would not be allowed today. Teach it as history, not as a model.</p></div>
+      <div class="card"><h3>Play stages overlap</h3><p>Parten and Smilansky describe which kinds of play become more common with age. Children keep using earlier types, and solitary play is not always a sign of immaturity.</p></div>
       <div class="card"><h3>Attachment is not destiny</h3><p>Early attachment shapes later relationships, but later caregiving and life events can change it.</p></div>
       <div class="card"><h3>Popular figures need checking</h3><p>Percentages often quoted for Kegan's orders come from secondary sources and vary between studies. Treat them as rough, not fixed.</p></div>
     </div>
@@ -410,7 +417,17 @@
       <li>Piaget, J., &amp; Inhelder, B. (1969). <i>The Psychology of the Child</i>. Basic Books.</li>
       <li>Baillargeon, R. (1987). Object permanence in 3½- and 4½-month-old infants. <i>Developmental Psychology, 23</i>, 655–664.</li>
       <li>Elkind, D. (1967). Egocentrism in adolescence. <i>Child Development, 38</i>, 1025–1034.</li>
+      <li>Piaget, J. (1932). <i>The Moral Judgment of the Child</i>. Kegan Paul.</li>
       <li>Kohlberg, L. (1984). <i>The Psychology of Moral Development</i>. Harper &amp; Row.</li>
+      <li>Turiel, E. (1983). <i>The Development of Social Knowledge: Morality and Convention</i>. Cambridge University Press.</li>
+      <li>Eisenberg, N. (1986). <i>Altruistic Emotion, Cognition, and Behavior</i>. Erlbaum.</li>
+      <li>Hoffman, M. L. (2000). <i>Empathy and Moral Development: Implications for Caring and Justice</i>. Cambridge University Press.</li>
+      <li>Parten, M. B. (1932). Social participation among pre-school children. <i>Journal of Abnormal and Social Psychology, 27</i>, 243–269.</li>
+      <li>Smilansky, S. (1968). <i>The Effects of Sociodramatic Play on Disadvantaged Preschool Children</i>. Wiley.</li>
+      <li>Piaget, J. (1962). <i>Play, Dreams and Imitation in Childhood</i>. Norton.</li>
+      <li>Vygotsky, L. S. (1967). Play and its role in the mental development of the child. <i>Soviet Psychology, 5</i>(3), 6–18.</li>
+      <li>Groos, K. (1901). <i>The Play of Man</i>. Appleton.</li>
+      <li>Erikson, E. H. (1977). <i>Toys and Reasons</i>. Norton.</li>
       <li>Gilligan, C. (1982). <i>In a Different Voice</i>. Harvard University Press.</li>
       <li>Bowlby, J. (1969). <i>Attachment and Loss, Vol. 1</i>. Basic Books.</li>
       <li>Robertson, J., &amp; Bowlby, J. (1952). Responses of young children to separation from their mothers. <i>Courrier du Centre International de l'Enfance, 2</i>, 131–142.</li>
@@ -504,6 +521,26 @@ const THEORIES = [
   {from:20,to:85,name:"Postconventional",ages:"Reached by a minority of adults",core:"Morality is based on principles that can override laws.",look:"Laws judged against principles of justice.",help:"Kohlberg later questioned whether stage 6 can be measured.",
    concepts:[C("Stage 5: Social contract and rights","Laws are agreements that should protect rights; unjust laws can be changed."),C("Stage 6: Universal principles","Following self-chosen principles of justice and dignity, even against the law. Rarely observed."),C("Ethic of care","Gilligan (1982) argued that reasoning based on care and relationships was underrated by Kohlberg's justice focus.")]}
   ]},
+{ id:"pmoral", name:"Piaget (moral)", full:"Jean Piaget · moral judgement", focus:"How children's understanding of rules, fairness and punishment changes. Piaget watched children play marbles and asked them about short moral stories.",
+  stages:[
+  {from:0,to:5,name:"Premoral",ages:"Before ~5 years",core:"Little understanding of rules as rules.",look:"Plays with marbles or toys in own way; rules not followed consistently.",help:"Keep rules few, simple and consistent.",
+   concepts:[C("Motor rules","Very young children follow their own habits with materials rather than shared rules.")]},
+  {from:5,to:10,name:"Heteronomous morality",ages:"~5 – 9/10 years",core:"Rules come from authority and cannot change.",look:"'You must, because Papa said so'; judges by damage, not intent.",help:"Talk about why rules exist and about intentions.",
+   concepts:[C("Moral realism","Rules are seen as fixed, sacred and made by adults (or God)."),C("Objective responsibility","Judging an act by its consequences, not the intention behind it.","Piaget (1932), The Moral Judgment of the Child: John broke 15 cups by accident, Henry broke 1 while sneaking jam. Younger children say John is naughtier."),C("Immanent justice","Belief that wrongdoing is automatically punished, for example falling off a bridge after stealing."),C("Expiatory punishment","Punishment should hurt and be severe, whether or not it fits the act."),C("Unilateral respect","Obedience flows one way, from child to adult."),C("Studying rules through play","Piaget asked children to explain the rules of marbles, and whether the rules could be changed.")]},
+  {from:10,to:85,name:"Autonomous morality",ages:"~10 years onward",core:"Rules are agreements and can change by consent.",look:"Judges by intentions; argues about fairness.",help:"Let children make and revise group rules.",
+   concepts:[C("Moral relativism","Rules are social agreements, changeable if everyone agrees."),C("Subjective responsibility","Intentions matter more than consequences."),C("Reciprocal punishment","Punishment should fit the wrong and put things right (restitution)."),C("Mutual respect","Cooperation among equals, especially peers, drives the change from heteronomy to autonomy."),C("Link to Kohlberg","Kohlberg extended this two-stage account into his six-stage theory.")]}
+  ]},
+{ id:"hoffman", name:"Hoffman", full:"Martin Hoffman · development of empathy", focus:"How children come to feel for others. Empathy grows as children learn to tell self from other and to take another's perspective.",
+  stages:[
+  {from:0,to:1,name:"Global empathy",ages:"First year",core:"Distress spreads from one baby to another.",look:"Cries when another baby cries.",help:"Comfort calmly; babies pick up adults' emotions.",
+   concepts:[C("Emotional contagion","An automatic, reactive cry in response to another's distress, before the infant clearly separates self from other.")]},
+  {from:1,to:2,name:"Egocentric empathy",ages:"~1 – 2 years",core:"Knows someone else is upset, but helps in the way they themselves like.",look:"Offers their own teddy or brings their own mother to comfort a crying friend.",help:"Name the other child's feeling and what might help them.",
+   concepts:[C("Self–other differentiation","The toddler now knows the distress is someone else's, but assumes others feel and want what they do.")]},
+  {from:2,to:7,name:"Empathy for another's feelings",ages:"~2 – 3 years onward",core:"Others' feelings and needs can differ from mine.",look:"Uses emotion words; tries comfort suited to the other person.",help:"Read stories and ask how characters feel.",
+   concepts:[C("Role-taking","With language and perspective-taking, children can respond to a wider range of others' emotions, even from a description."),C("Link to Theory of Mind","Grows alongside understanding of desires and beliefs.")]},
+  {from:7,to:85,name:"Empathy for another's life condition",ages:"Late childhood onward",core:"Feels for people's ongoing situation, not only the moment.",look:"Concern for poor, ill or excluded groups.",help:"Discuss fairness and others' circumstances.",
+   concepts:[C("Beyond the situation","Empathy extends to a person's general life and to whole groups, a basis for social and moral concern."),C("Empathy and morality","Hoffman (2000) argued empathy is a main motive for moral action; he linked it to justice and caring.")]}
+  ]},
 { id:"bowlby", name:"Bowlby", full:"John Bowlby · phases of attachment", focus:"How the bond with a caregiver forms. Attachment is an evolved system that keeps infants close to protection.",
   stages:[
   {from:0,to:0.12,name:"Pre-attachment",ages:"Birth – ~6 weeks",core:"Crying and grasping bring adults close.",look:"Does not yet mind who comforts them.",help:"Prompt, warm responses.",
@@ -545,6 +582,26 @@ const THEORIES = [
   {from:7,to:12,name:"Advanced social understanding",ages:"~7 – 12 years",core:"Understands sarcasm, irony and social mistakes.",look:"Spots when someone 'put their foot in it'.",help:"Talk through social mix-ups.",
    concepts:[C("Faux pas recognition","Noticing when someone says something they shouldn't have, typically by 9–11 years."),C("Sarcasm","Understanding that words can mean the opposite; added as a further step to the scale.")]}
   ]},
+{ id:"playcog", name:"Play types", full:"Piaget & Smilansky · cognitive levels of play", focus:"What kind of thinking a child's play shows. Smilansky (1968) built on Piaget's three types by adding constructive play. Earlier types continue as new ones appear.",
+  stages:[
+  {from:0,to:2,name:"Functional (practice) play",ages:"Birth – 2 years",core:"Repeating actions for the pleasure of doing them.",look:"Banging, shaking, dropping, filling and emptying, running.",help:"Offer safe objects and space to move.",
+   concepts:[C("Practice play","Piaget's term for play that repeats newly learned actions; it belongs to the sensorimotor stage."),C("Continues lifelong","Functional play doesn't stop; older children and adults still run, swing and fiddle for pleasure.")]},
+  {from:2,to:7,name:"Constructive & symbolic play",ages:"~2 – 7 years",core:"Making things and pretending.",look:"Building with blocks; playing house, doctor, shop.",help:"Provide open-ended materials and time for pretend.",
+   concepts:[C("Constructive play","Using materials to make something: towers, sandcastles, drawings. Added by Smilansky (1968)."),C("Symbolic (pretend) play","Using one thing to stand for another; begins around 18 months, as an empty cup becomes a drink."),C("Sociodramatic play","Pretend play with other children and shared roles; Smilansky saw it as especially valuable for language and social skills.","Smilansky (1968) studied sociodramatic play in Israeli preschools and trained children who rarely did it."),C("Link to Piaget","Symbolic play reflects the symbolic function of the preoperational stage.")]},
+  {from:7,to:14,name:"Games with rules",ages:"~7 years onward",core:"Play governed by agreed rules.",look:"Marbles, hopscotch, kho-kho, cricket, board games.",help:"Let children negotiate and adapt the rules themselves.",
+   concepts:[C("Rules as social agreements","Accepting and negotiating rules links to concrete operations and to Piaget's autonomous morality."),C("Competition and cooperation","Children learn to win, lose, take turns and settle disputes.")]}
+  ]},
+{ id:"parten", name:"Parten", full:"Mildred Parten · stages of social play", focus:"How social a child's play is. Parten (1932) observed children aged 2–5 in a nursery school and described six types, from non-social to cooperative.",
+  stages:[
+  {from:0,to:2.5,name:"Unoccupied & solitary play",ages:"Infancy – ~2½ years",core:"Not yet playing with others.",look:"Wanders, watches or plays alone with own toys.",help:"Play alongside; let them explore.",
+   concepts:[C("Unoccupied behaviour","Not really playing: standing, looking around, random movements."),C("Solitary play","Playing alone and independently, with no interest in what others do.",null,"Later research (e.g. Rubin) found that solitary play is not always immature; older children choose it for construction and reading.")]},
+  {from:2.5,to:3.5,name:"Onlooker & parallel play",ages:"~2½ – 3½ years",core:"Close to other children, but not playing together.",look:"Watches others; plays beside them with similar toys.",help:"Offer duplicate toys; don't force sharing too early.",
+   concepts:[C("Onlooker behaviour","Watching others play and perhaps talking to them, without joining in."),C("Parallel play","Playing beside others with similar materials, without trying to influence them; a bridge to social play.")]},
+  {from:3.5,to:4.5,name:"Associative play",ages:"~3½ – 4½ years",core:"Playing with others, but without a shared goal.",look:"Shares materials and talks, but each child follows their own plan.",help:"Encourage turn-taking and talk.",
+   concepts:[C("Associative play","Children interact, borrow and lend, but there is no division of roles or shared aim.")]},
+  {from:4.5,to:12,name:"Cooperative play",ages:"~4½ years onward",core:"Playing together towards a shared goal.",look:"Organised games, building a fort together, pretend play with assigned roles.",help:"Support group projects and fair ways to share roles.",
+   concepts:[C("Cooperative play","Organised group play with a shared purpose, roles and often a leader."),C("Types coexist","Older children still use all six types; Parten's sequence shows which types become more common with age.","Parten (1932) observed 2- to 5-year-olds at the University of Minnesota nursery school.","The age ranges given for each type come from later textbooks, not from Parten herself.")]}
+  ]},
 { id:"marcia", name:"Marcia", full:"James Marcia · identity statuses", focus:"Measures Erikson's identity stage by exploration and commitment. The statuses are states, not a fixed sequence.",
   stages:[
   {from:12,to:25,name:"Identity statuses",ages:"~12 – 25 years",core:"Diffusion, foreclosure, moratorium, achievement.",look:"A person can be in different statuses for career, religion or relationships.",help:"See the identity grid further down the page.",
@@ -565,20 +622,32 @@ const THEORIES = [
   ]}
 ];
 
+const DOMAIN_OF = {erikson:["psychosocial"],freud:["psychosocial","moral"],piaget:["cognitive","play"],kohlberg:["moral"],pmoral:["moral"],hoffman:["moral"],bowlby:["attachment"],mahler:["attachment"],tom:["cognitive"],playcog:["play"],parten:["play"],marcia:["psychosocial"],kegan:["cognitive"],
+  ainsworth:["attachment"],vygotsky:["learning","play"],bronfenbrenner:["learning"],bandura:["learning","moral"],behaviour:["learning"],gilligan:["moral"],turiel:["moral"],eisenberg:["moral"],playclassic:["play"]};
 const OUTSIDE = {
   bowlby:"After early childhood: the internal working model built in infancy shapes later relationships.",
   kohlberg:"Before ~3 years: no moral reasoning in Kohlberg's sense yet.",
   marcia:"Marcia's statuses apply mainly to adolescence and young adulthood.",
   mahler:"Mahler's phases cover the first three years.",
+  playcog:"After childhood, earlier play types continue but no new type is added.",
+  parten:"Parten studied children aged 2–5; her types describe early childhood.",
   tom:"Before ~9 months: precursors such as attention to faces. After childhood, understanding of minds keeps refining but has no stages here."
 };
 
 /* ===== PROCESS & CONTEXT THEORIES (no age stages) ===== */
 const PROCESS = [
+ { id:"gilligan", name:"Gilligan", full:"Carol Gilligan · ethic of care", focus:"A critique of Kohlberg. Gilligan argued that moral reasoning based on care and relationships is as mature as reasoning based on justice.",
+   concepts:[C("Justice vs care","Kohlberg's scoring rewarded abstract rights and rules; Gilligan described a second voice focused on relationships, responsibility and not causing harm."),C("Level 1: Individual survival","Concern for one's own needs and survival."),C("Level 2: Goodness as self-sacrifice","Being good means caring for others, even at a cost to oneself."),C("Level 3: Morality of non-violence","Care for both self and others; avoiding harm to anyone, including oneself."),C("The abortion decision study","Gilligan interviewed women facing a real decision about abortion, rather than using hypothetical dilemmas.","Gilligan (1982), In a Different Voice."),C("Evidence on gender","Later reviews found only small sex differences in moral reasoning; both justice and care orientations are used by men and women.",null,"Teach Gilligan as widening what counts as moral reasoning, not as proof that men and women reason differently.")]},
+ { id:"turiel", name:"Turiel", full:"Elliot Turiel · social domain theory", focus:"Children judge different kinds of rules differently. Morality is one domain among several, not a single ladder.",
+   concepts:[C("Moral domain","Rules about harm, fairness and rights. Wrong even if no rule forbids it ('hitting is wrong even if the teacher allows it')."),C("Conventional domain","Agreed social customs, such as dress codes or forms of address. Acceptable to change if the group agrees."),C("Personal domain","Choices that are the individual's own business, such as friends or hobbies; a common source of adolescent–parent conflict."),C("Early understanding","Children as young as 3–4 years distinguish moral from conventional rules, earlier than Piaget and Kohlberg suggested.","Turiel (1983); Smetana's research with preschoolers.")]},
+ { id:"eisenberg", name:"Eisenberg", full:"Nancy Eisenberg · prosocial moral reasoning", focus:"How children reason about helping others when it costs them something. Kohlberg studied prohibitions; Eisenberg studied prosocial dilemmas.",
+   concepts:[C("Prosocial dilemma","A story in which helping someone conflicts with one's own wants, such as going to a party versus helping an injured child.","Eisenberg's longitudinal studies, beginning with preschoolers in the late 1970s."),C("Hedonistic orientation","Help if I gain something. Common in preschool and early primary years."),C("Needs-oriented orientation","Concern for the other's needs, stated simply ('He's hurt'). Grows through the primary years."),C("Approval and stereotyped orientation","Help because it earns approval, or because 'good people help'. Common in primary and early secondary years."),C("Empathic orientation","Sympathy and perspective-taking ('I'd feel sorry for her'). Emerges in late childhood and adolescence."),C("Internalised orientation","Helping based on internalised values, duties and self-respect. Seen in a minority of older adolescents and adults."),C("Not a strict sequence","Hedonistic reasoning declines with age and later rises slightly in some adolescents, so these are orientations that shift in frequency, not fixed stages.")]},
+ { id:"playclassic", name:"Classical & psychoanalytic play", full:"Classical and psychoanalytic theories · why children play", focus:"Early explanations of why play exists at all, before stage theories described its forms.",
+   concepts:[C("Surplus energy theory","Play uses up energy not needed for survival (Schiller; Spencer).",null,"It does not explain why tired children still play."),C("Relaxation (recreation) theory","Play restores energy used up in work (Lazarus; Patrick)."),C("Pre-exercise (practice) theory","Play practises the skills needed in adult life, like kittens practising hunting.","Groos (1898), The Play of Animals; (1901), The Play of Man."),C("Recapitulation theory","Play repeats the stages of human evolution, from climbing to hunting games (G. Stanley Hall).",null,"Now rejected; it rests on an outdated idea of evolution."),C("Play as mastery (Freud)","Children replay upsetting events in play to gain control over them, for example the 'fort–da' game with a cotton reel.","Freud (1920), Beyond the Pleasure Principle."),C("Erikson's play spheres","Play moves from the autosphere (the child's own body) to the microsphere (small toys) to the macrosphere (play shared with others).","Erikson (1950), Childhood and Society; (1977), Toys and Reasons."),C("Play therapy","Psychoanalytic ideas led to play therapy, in which children express feelings through toys (Anna Freud, Melanie Klein, later Axline's non-directive approach).")]},
  { id:"ainsworth", name:"Ainsworth", full:"Mary Ainsworth · attachment patterns", focus:"Measured Bowlby's ideas with the Strange Situation at 12–18 months.",
    concepts:[C("Strange Situation","Eight short episodes: caregiver and infant in a playroom, a stranger enters, the caregiver leaves and returns twice. The reunion matters most.","Ainsworth et al. (1978), Baltimore study; earlier field work in Uganda."),C("Secure (Type B)","Upset when the caregiver leaves, comforted quickly on return, then goes back to play."),C("Insecure-avoidant (Type A)","Shows little distress and ignores or avoids the caregiver on return."),C("Insecure-ambivalent/resistant (Type C)","Very distressed; seeks comfort but resists it, hard to settle."),C("Disorganised (Type D)","Confused or contradictory behaviour; added by Main & Solomon (1990)."),C("Maternal sensitivity","Ainsworth linked secure attachment to caregivers who notice and respond to signals promptly and appropriately."),C("Cross-cultural differences","Proportions of each pattern differ between countries; the procedure may not mean the same everywhere.")]},
  { id:"vygotsky", name:"Vygotsky", full:"Lev Vygotsky · sociocultural theory", focus:"Not a stage theory. Learning with others, through language and cultural tools, drives development.",
-   concepts:[C("Zone of proximal development","The gap between what a child can do alone and what they can do with guidance."),C("More knowledgeable other","Anyone with more skill for the task: parent, teacher, older sibling or peer."),C("Scaffolding","Support adjusted to the learner and removed as skill grows.","Wood, Bruner & Ross (1976) coined the term studying tutoring with blocks."),C("Private speech","Children talk aloud to guide themselves; it becomes inner speech. Piaget saw it as egocentric, Vygotsky as a thinking tool."),C("Internalisation","Skills first done with others are taken in and done alone."),C("Cultural tools","Language, number systems and writing shape how children think.")]},
+   concepts:[C("Zone of proximal development","The gap between what a child can do alone and what they can do with guidance."),C("More knowledgeable other","Anyone with more skill for the task: parent, teacher, older sibling or peer."),C("Scaffolding","Support adjusted to the learner and removed as skill grows.","Wood, Bruner & Ross (1976) coined the term studying tutoring with blocks."),C("Private speech","Children talk aloud to guide themselves; it becomes inner speech. Piaget saw it as egocentric, Vygotsky as a thinking tool."),C("Internalisation","Skills first done with others are taken in and done alone."),C("Cultural tools","Language, number systems and writing shape how children think."),C("Play creates a ZPD","In pretend play a child acts 'a head taller than himself': more self-controlled and capable than in everyday life.","Vygotsky (1933/1967), Play and its role in the mental development of the child."),C("Imaginary situation and rules","Every pretend game has hidden rules (a child playing 'mother' follows the rules of mothering), so play builds self-regulation."),C("Object substitution","Using a stick as a horse separates meaning from objects, a step toward abstract thought.")]},
  { id:"bronfenbrenner", name:"Bronfenbrenner", full:"Urie Bronfenbrenner · ecological systems", focus:"Not a stage theory. Describes the settings that shape every stage.",
    concepts:[C("Microsystem","Settings with direct contact: family, school, peers."),C("Mesosystem","Links between microsystems, such as home–school communication."),C("Exosystem","Settings that affect the child indirectly, such as a parent's workplace."),C("Macrosystem","Culture, values, laws and economic conditions."),C("Chronosystem","Change over time, in the child and in history."),C("Bioecological model (PPCT)","The later model: Process, Person, Context and Time. Proximal processes, everyday interactions, drive development.")]},
  { id:"bandura", name:"Bandura", full:"Albert Bandura · social learning", focus:"People learn by watching others, not only by their own rewards and punishments. Applies at every age.",
@@ -589,6 +658,17 @@ const PROCESS = [
 
 /* ===== MILESTONES for "Around this age" ===== */
 const MILESTONES = [
+ [0,1,"Cries when another baby cries","Hoffman · global empathy"],
+ [0,1.5,"Functional play: banging, shaking, dropping","Piaget & Smilansky · play"],
+ [1,2,"Comforts a friend with their own teddy","Hoffman · egocentric empathy"],
+ [1.5,2.5,"First pretend play: drinking from an empty cup","Piaget & Smilansky · symbolic play"],
+ [2.5,3.5,"Plays beside other children with similar toys","Parten · parallel play"],
+ [3,5,"Tells moral rules (hitting) from conventions (dress code)","Turiel · social domains"],
+ [3.5,4.5,"Shares toys and talks, but no shared goal","Parten · associative play"],
+ [4.5,7,"Cooperative and pretend play with roles","Parten · cooperative play"],
+ [5,9,"Rules are fixed; judges by damage, not intent","Piaget · heteronomous morality"],
+ [7,12,"Games with rules: marbles, hopscotch, cricket","Piaget & Smilansky · games with rules"],
+ [10,14,"Judges by intention; rules can change by agreement","Piaget · autonomous morality"],
  [0,0.12,"Reflexes: sucking, grasping, rooting","Piaget · substage 1"],
  [0,0.12,"Crying and grasping bring adults close","Bowlby · pre-attachment"],
  [0.12,0.35,"Repeats actions on own body, such as thumb sucking","Piaget · primary circular reactions"],
@@ -740,14 +820,22 @@ addEventListener("scroll", hideTip, {passive:true});
 const TL = { x0:130, x1:985, top:40, rowH:44, rail:17 };
 const ax = a => TL.x0 + (TL.x1-TL.x0) * Math.sqrt(a)/Math.sqrt(MAXA);
 const tl = document.getElementById("timeline");
+const DOMAINS = [["all","All"],["psychosocial","Psychosocial"],["cognitive","Cognitive"],["moral","Moral"],["play","Play"],["attachment","Attachment"],["learning","Learning & context"]];
+let DOM = "all";
+const inDom = id => DOM==="all" || (DOMAIN_OF[id]||[]).includes(DOM);
+const visibleTheories = () => THEORIES.filter(t=>inDom(t.id));
 function drawTimeline(){
-  const ticks=[0,1,2,3,5,7,12,18,25,40,65,85], h = TL.top + THEORIES.length*TL.rowH;
+  tl.innerHTML = "";
+  const ROWS = visibleTheories();
+  const ticks=[0,1,2,3,5,7,12,18,25,40,65,85], h = TL.top + Math.max(ROWS.length,1)*TL.rowH;
+  tl.setAttribute("viewBox", `0 0 1000 ${h+54}`);
+  if (!ROWS.length) el("text",{x:(TL.x0+TL.x1)/2,y:TL.top+27,"text-anchor":"middle","font-size":13,fill:INK,"fill-opacity":.6},tl).textContent = "These theories describe processes, not age stages. See their cards in the Theories section.";
   ticks.forEach(t=>{
     el("line",{x1:ax(t),x2:ax(t),y1:TL.top-6,y2:h,stroke:INK,"stroke-opacity":.07},tl);
     el("text",{x:ax(t),y:h+20,"text-anchor":"middle","font-size":12,fill:INK,"fill-opacity":.6},tl).textContent = t===0?"birth":t;
   });
   el("text",{x:TL.x1,y:h+40,"text-anchor":"end","font-size":11,fill:INK,"fill-opacity":.5},tl).textContent = "age in years";
-  THEORIES.forEach((th,i)=>{
+  ROWS.forEach((th,i)=>{
     const y = TL.top + i*TL.rowH;
     el("text",{x:10,y:y+25,"font-size":13.5,"font-weight":700,fill:INK},tl).textContent = th.name;
     th.stages.forEach((s,j)=>{
@@ -782,6 +870,8 @@ function drawTimeline(){
     if (e.key==="ArrowRight"||e.key==="ArrowUp"){ e.preventDefault(); slider.value = Math.min(1000,+slider.value+step); update(); }
     if (e.key==="ArrowLeft"||e.key==="ArrowDown"){ e.preventDefault(); slider.value = Math.max(0,+slider.value-step); update(); }
   });
+}
+function initDrag(){
   // pointer dragging: handle/rail start at once; elsewhere (mouse) after a 5px move, so clicks on bars still open details
   const toAge = clientX => {
     const pt = tl.createSVGPoint(); pt.x = clientX; pt.y = 0;
@@ -819,14 +909,14 @@ function update(){
   const hd = document.getElementById("cursorDot"); hd.setAttribute("transform",`translate(${x} 0)`); hd.setAttribute("aria-valuenow", Math.round(a)); hd.setAttribute("aria-valuetext", `${n} ${u}`);
   updateFigure(a); updateStrip(a);
 
-  const ms = MILESTONES.filter(m => a >= m[0] && a < m[1]).slice(0,5);
+  const ms = MILESTONES.filter(m => a >= m[0] && a < m[1]).slice(0,7);
   document.getElementById("milestones").innerHTML = ms.length
     ? ms.map(m=>`<li>${esc(m[2])}<small>${esc(m[3])}</small></li>`).join("")
     : `<li>No specific milestone listed for this exact age. Try a nearby preset.<small>Tip</small></li>`;
 
   tl.querySelectorAll("rect[data-k]").forEach(r=>r.setAttribute("fill",BG)); tl.querySelectorAll("text[data-t]").forEach(t=>t.setAttribute("fill",INK));
   const frag = document.createDocumentFragment();
-  THEORIES.forEach(th=>{
+  visibleTheories().forEach(th=>{
     const s = stageAt(th,a);
     if (s){
       const r = tl.querySelector(`rect[data-k="${th.id}-${th.stages.indexOf(s)}"]`);
@@ -880,7 +970,7 @@ document.getElementById("closeDetail").addEventListener("click",()=>{ detail.hid
 const titleOf = f=>f.split(" · ")[0], kindOf = f=>f.split(" · ")[1];
 const stageCards = document.getElementById("stageCards");
 THEORIES.forEach(th=>{
-  const d = document.createElement("details"); d.className="theory";
+  const d = document.createElement("details"); d.className="theory"; d.dataset.id = th.id;
   d.innerHTML = `<summary><div class="row"><h3>${esc(titleOf(th.full))}</h3><span class="plus" aria-hidden="true">+</span></div>
     <span class="tag">${esc(kindOf(th.full))}</span><p class="focus">${esc(th.focus)}</p></summary>
     <div class="body">${th.stages.map(s=>`<details class="stage"><summary><span class="ages">${esc(s.ages)}</span><div class="row"><b>${esc(s.name)}${s.virtue?` · <span style="font-weight:600;color:var(--muted)">${esc(s.virtue)}</span>`:""}</b><span class="plus" aria-hidden="true">+</span></div>${esc(s.core)}</summary><div class="concepts">${(s.concepts||[]).map(c=>conceptHTML(c)).join("")}</div></details>`).join("")}</div>`;
@@ -888,12 +978,28 @@ THEORIES.forEach(th=>{
 });
 const processCards = document.getElementById("processCards");
 PROCESS.forEach(p=>{
-  const d = document.createElement("details"); d.className="theory";
+  const d = document.createElement("details"); d.className="theory"; d.dataset.id = p.id;
   d.innerHTML = `<summary><div class="row"><h3>${esc(titleOf(p.full))}</h3><span class="plus" aria-hidden="true">+</span></div>
     <span class="tag">${esc(kindOf(p.full))}</span><p class="focus">${esc(p.focus)}</p></summary>
     <div class="body"><div class="concepts" style="grid-template-columns:1fr">${p.concepts.map(c=>conceptHTML(c)).join("")}</div></div>`;
   processCards.appendChild(d);
 });
+
+/* ===== DOMAIN FILTER ===== */
+function renderDomains(){
+  document.querySelectorAll(".domains").forEach(box=>{
+    box.innerHTML = DOMAINS.map(([k,l])=>`<button class="chip" data-d="${k}" aria-pressed="${k===DOM}">${esc(l)}</button>`).join("");
+  });
+}
+function setDomain(d){
+  DOM = d; renderDomains(); drawTimeline(); update();
+  document.querySelectorAll("details.theory").forEach(x=>{ x.hidden = !inDom(x.dataset.id); });
+  [["stageCards","stageHead"],["processCards","processHead"]].forEach(([c,h])=>{
+    const any = [...document.getElementById(c).children].some(x=>!x.hidden);
+    document.getElementById(c).hidden = !any; document.getElementById(h).hidden = !any;
+  });
+}
+document.addEventListener("click", e => { const b = e.target.closest(".domains .chip"); if (b) setDomain(b.dataset.d); });
 
 /* ===== CONCEPT FINDER ===== */
 const INDEX = [];
@@ -1053,7 +1159,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape" && menuList.c
 addEventListener("resize", () => { if (innerWidth > 820) setMenu(false); });
 
 /* ===== INIT ===== */
-drawFigureFrame(); drawStrip(); drawTimeline(); update();
+renderDomains(); drawFigureFrame(); drawStrip(); drawTimeline(); initDrag(); update();
 drawNet(); drawEco(); drawZpd(); updZpd();
 })();
 </script>
